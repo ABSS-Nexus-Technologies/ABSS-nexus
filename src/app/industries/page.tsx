@@ -18,6 +18,7 @@ const industries = [
     description: 'Compliant patient portals, real-time doctor appointment engines, encrypted diagnostic lockers, and high-security telemedicine architectures.',
     technologies: ['WebRTC', 'Cloudflare D1', 'HIPAA Hardening', 'SMS Gateways'],
     caseStudy: '/work/healthcare-telemedicine-platform',
+    caseStudyTitle: 'Healthcare Telemedicine & Doctor Scheduling Hub',
   },
   {
     id: 'fintech',
@@ -27,6 +28,7 @@ const industries = [
     description: 'High-throughput payment gateway middleware, idempotent webhook event consumers, automated bank settlement reconciliation, and fraud telemetry.',
     technologies: ['Node.js', 'PostgreSQL', 'Razorpay / Stripe', 'Zod'],
     caseStudy: '/work/fintech-payment-gateway',
+    caseStudyTitle: 'Fintech Payment Gateway & Transaction Reconciliation Engine',
   },
   {
     id: 'ecommerce',
@@ -36,33 +38,57 @@ const industries = [
     description: 'Sub-second mobile catalogs, 1-tap WhatsApp checkout paths, inventory synchronization, and omnichannel customer communication hubs.',
     technologies: ['Next.js', 'Shopify Storefront API', 'Redis Cache', 'Tailwind'],
     caseStudy: '/work/ecommerce-headless-storefront',
+    caseStudyTitle: 'Heritage Crafts - Headless D2C Commerce & 1-Tap Checkout',
   },
   {
     id: 'education',
     title: 'Education & Institutional Academies',
     icon: 'book-open',
-    badge: 'High Concurrency',
-    description: 'Scalable campus portals, online course delivery architectures, verified digital credential verification engines, and instant notification systems.',
-    technologies: ['React', 'Next.js', 'Edge Rendering', 'Analytics'],
-    caseStudy: '/contact?service=Custom%20Software%20Development#project-inquiry',
+    badge: 'High Concurrency & LMS',
+    description: 'Scalable campus portals, online course delivery architectures, verified digital credential verification engines, and organic SEO accelerators.',
+    technologies: ['Next.js App Router', 'Edge Rendering', 'Core Web Vitals', 'Structured Data'],
+    caseStudy: '/work/seo-accelerator-edtech-organic-growth',
+    caseStudyTitle: 'SEOAccelerator - National EdTech Platform Organic Search Engine',
   },
   {
     id: 'real-estate',
-    title: 'Real Estate & Property Development',
+    title: 'Real Estate & Multi-Location Commercial',
     icon: 'home',
-    badge: 'Interactive & Visual',
-    description: 'High-conversion property showcase platforms, interactive unit floorplans, automated inquiry routing to sales agents, and virtual tour embeddings.',
-    technologies: ['Figma UI/UX', 'Cloudflare CDN', 'Lead Workflows', 'REST APIs'],
-    caseStudy: '/contact?service=Website%20Development#project-inquiry',
+    badge: 'Multi-Location Lead Engine',
+    description: 'High-conversion property showcase platforms, multi-city localized search engines, automated inquiry routing to sales desks, and interactive floorplan portals.',
+    technologies: ['Figma UI/UX', 'Cloudflare CDN', 'Multi-Location SEO', 'REST APIs'],
+    caseStudy: '/work/localrank-dental-multi-location-seo',
+    caseStudyTitle: 'LocalRank 360 - Multi-Location High-Conversion Search & Lead Engine',
   },
   {
     id: 'logistics',
     title: 'Manufacturing & Supply Chain',
     icon: 'truck',
-    badge: 'Process Automation',
-    description: 'Custom warehouse management portals, supplier dispatch tracking, automated PO generation, and production telemetry monitoring hubs.',
+    badge: 'Warehouse ERP & Automation',
+    description: 'Custom multi-warehouse inventory ERPs, supplier dispatch tracking, automated PO & GST invoice generation, and production telemetry monitoring hubs.',
     technologies: ['TypeScript', 'Cloud D1 SQL', 'Docker', 'Role Auth'],
-    caseStudy: '/solutions#automation',
+    caseStudy: '/work/warehouse-supply-chain-erp',
+    caseStudyTitle: 'Multi-Warehouse Supply Chain & Inventory ERP',
+  },
+  {
+    id: 'transportation',
+    title: 'Logistics, Freight & Fleet Mobility',
+    icon: 'navigation',
+    badge: 'Telematics & Driver Dispatch',
+    description: 'Real-time driver dispatch applications, cross-border freight rate calculators, telematics tracking dashboards, and proof-of-delivery signatures.',
+    technologies: ['React Native', 'WebSockets', 'Geo-Fencing', 'Edge Cloud'],
+    caseStudy: '/work/global-freight-corporate-portal',
+    caseStudyTitle: 'Nexus Global Freight & Logistics Corporate Portal',
+  },
+  {
+    id: 'saas-platforms',
+    title: 'Enterprise SaaS & Cloud Infrastructure',
+    icon: 'cloud',
+    badge: 'Multi-Tenant Architecture',
+    description: 'Multi-tenant cloud architectures with isolated tenant schemas, real-time KPI intelligence, automated billing pipelines, and zero-trust security postures.',
+    technologies: ['Next.js 16', 'PostgreSQL', 'Zero-Trust WAF', 'Edge Workers'],
+    caseStudy: '/work/taskmatrix-multitenant-project-saas',
+    caseStudyTitle: 'TaskMatrix - Multi-Tenant Team Project & Resource Management SaaS',
   },
 ];
 
@@ -160,12 +186,16 @@ export default function IndustriesPage() {
                   </div>
                 </div>
 
-                <div style={{ paddingTop: '18px', borderTop: '1px solid var(--border-subtle)' }}>
+                <div style={{ paddingTop: '18px', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  <span style={{ fontSize: '0.78rem', color: 'var(--color-text-dim)', textTransform: 'uppercase', letterSpacing: '0.04em', fontWeight: 600 }}>
+                    Featured Live Case Study:
+                  </span>
                   <Link
                     href={ind.caseStudy}
-                    style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--color-blue)', textDecoration: 'none' }}
+                    style={{ fontSize: '0.92rem', fontWeight: 700, color: 'var(--color-blue)', textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}
                   >
-                    Explore Related Project &rarr;
+                    <span>{ind.caseStudyTitle}</span>
+                    <span aria-hidden="true">&rarr;</span>
                   </Link>
                 </div>
               </div>
