@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABSS Nexus Technologies — Visual Asset & Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07090e;
+      --card-bg: rgba(15, 23, 42, 0.75);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --cyan: #00d4ff;
+      --cyan-glow: rgba(0, 212, 255, 0.25);
+      --font-heading: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      padding: 40px 24px 80px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 20px;
+      background: rgba(0, 212, 255, 0.12);
+      border: 1px solid rgba(0, 212, 255, 0.35);
+      color: var(--cyan);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: var(--font-heading);
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+    }
+    p.sub {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .category-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: var(--cyan);
+      margin: 48px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--card-border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--cyan);
+      box-shadow: 0 12px 30px rgba(0, 212, 255, 0.15);
+    }
+    .img-box {
+      width: 100%;
+      height: 220px;
+      border-radius: 12px;
+      background: #0d1322;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+    }
+    .img-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    .img-box.contain-white {
+      background: #ffffff;
+      padding: 16px;
+    }
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+    .card-role {
+      font-size: 0.82rem;
+      color: var(--cyan);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .card-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .filename {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: #94a3b8;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-top: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Live Asset Viewer &bull; ABSS Nexus</span>
+      <h1>Executive Leadership, Trust &amp; Project Images</h1>
+      <p class="sub">Yahan aap hamari sabhi core images, executive team members, government MSME badges, aur 33 project case studies live dekh sakte hain.</p>
+    </header>
+
+    <!-- SECTION 1: LEADERSHIP & TEAM -->
+    <h2 class="category-title">👥 Executive Leadership &amp; Team Members</h2>
+    <div class="grid">
+      <!-- Marketing Lead -->
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/marketing-lead.jpg" alt="Marketing & Growth Lead" style="object-fit: cover; width: 100%; height: 100%;">
+        </div>
+        <div class="card-title">Marketing &amp; Growth Lead</div>
+        <div class="card-role">Head of Marketing &amp; Brand Strategy</div>
+        <p class="card-desc">Oversees client outreach, brand positioning, and digital partnerships across domestic and international accounts.</p>
+        <span class="filename">marketing-lead.jpg (formerly ceo.jpg)</span>
+      </div>
+
+      <!-- Management Head -->
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/management-head.jpg" alt="Corporate Management Head" style="object-fit: cover; width: 100%; height: 100%;">
+        </div>
+        <div class="card-title">Corporate Management Head</div>
+        <div class="card-role">Head of Operations &amp; Delivery</div>
+        <p class="card-desc">Leads operational governance, agile software sprint deliveries, and multi-departmental client SLA fulfillment.</p>
+        <span class="filename">management-head.jpg</span>
+      </div>
+
+      <!-- Founder Signature -->
+      <div class="card">
+        <div class="img-box contain-white">
+          <img src="/assets/images/shubham-signature.png" alt="Shubham Kumar Verified Executive Signature">
+        </div>
+        <div class="card-title">Shubham Kumar (Signature)</div>
+        <div class="card-role">Founder &amp; Principal Solutions Architect</div>
+        <p class="card-desc">Official verified executive signature used on client SLAs, IP assignments, and corporate audit approvals.</p>
+        <span class="filename">shubham-signature.png</span>
+      </div>
+    </div>
+
+    <!-- SECTION 2: GOVT & TRUST CREDENTIALS -->
+    <h2 class="category-title">🏛️ Government MSME &amp; Corporate Trust Seals</h2>
+    <div class="grid">
+      <!-- MSME Logo -->
+      <div class="card">
+        <div class="img-box contain-white">
+          <img src="/assets/images/msme-logo.png" alt="Ministry of MSME Govt. of India">
+        </div>
+        <div class="card-title">Ministry of MSME</div>
+        <div class="card-role">Government of India Registered</div>
+        <p class="card-desc">Official verification credential: UDYAM-RJ-17-0245464. Digital India &amp; Startup India aligned.</p>
+        <span class="filename">msme-logo.png</span>
+      </div>
+
+      <!-- ABSS Corporate Seal -->
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/abss-seal.png" alt="ABSS Nexus Official Corporate Seal">
+        </div>
+        <div class="card-title">ABSS Corporate Seal</div>
+        <div class="card-role">Official Corporate Emblem</div>
+        <p class="card-desc">Official certified seal of ABSS Nexus Technologies, Jaipur, Rajasthan.</p>
+        <span class="filename">abss-seal.png</span>
+      </div>
+
+      <!-- Gold Seal -->
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/gold-seal.png" alt="Gold Quality Seal">
+        </div>
+        <div class="card-title">Verified Quality Seal</div>
+        <div class="card-role">Enterprise SLA Certification</div>
+        <p class="card-desc">Production benchmark certification seal for 99.9% uptime and zero-vulnerability security.</p>
+        <span class="filename">gold-seal.png</span>
+      </div>
+
+      <!-- Verification QR -->
+      <div class="card">
+        <div class="img-box contain-white">
+          <img src="/assets/images/verification-qr.png" alt="Corporate Verification QR">
+        </div>
+        <div class="card-title">Authenticity QR Code</div>
+        <div class="card-role">Public Certificate Verification</div>
+        <p class="card-desc">Scannable QR code resolving to official corporate registration and credential verification.</p>
+        <span class="filename">verification-qr.png</span>
+      </div>
+    </div>
+
+    <!-- SECTION 3: 3D BRAND RENDERS & MOCKUPS -->
+    <h2 class="category-title">🏢 3D Office Mockups &amp; Brand Renders</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/abss-nexus-3d-branding-mockup.jpg" alt="3D Office Brand Wall">
+        </div>
+        <div class="card-title">3D Brand Wall Mockup</div>
+        <div class="card-role">Corporate HQ Identity</div>
+        <p class="card-desc">3D architectural render of ABSS Nexus crystalline branding on corporate headquarters wall.</p>
+        <span class="filename">abss-nexus-3d-branding-mockup.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/apex-prism/abss-nexus-lobby-mockup.jpg" alt="Executive Lobby Render">
+        </div>
+        <div class="card-title">Executive Lobby Render</div>
+        <div class="card-role">Apex Prism 3D Pack</div>
+        <p class="card-desc">High-resolution lobby environment render with dimensional brand signage.</p>
+        <span class="filename">apex-prism/abss-nexus-lobby-mockup.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/apex-prism/abss-nexus-stationery-mockup.jpg" alt="Corporate Stationery">
+        </div>
+        <div class="card-title">Corporate Stationery Mockup</div>
+        <div class="card-role">Apex Prism 3D Pack</div>
+        <p class="card-desc">Bespoke letterheads, business cards, and corporate print identity.</p>
+        <span class="filename">apex-prism/abss-nexus-stationery-mockup.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/crystalline-apex/abss-nexus-card-mockup.jpg" alt="Luxury Metal Cards">
+        </div>
+        <div class="card-title">Luxury Metal Card Mockup</div>
+        <div class="card-role">Crystalline Apex Pack</div>
+        <p class="card-desc">Matte black &amp; brushed steel executive visiting cards with engraved crest.</p>
+        <span class="filename">crystalline-apex/abss-nexus-card-mockup.jpg</span>
+      </div>
+    </div>
+
+    <!-- SECTION 4: INTERNNEXUS & EDUCATION -->
+    <h2 class="category-title">🎓 InternNexus Talent Portal Assets</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/internship-certificate-sample.jpg" alt="Internship Certificate">
+        </div>
+        <div class="card-title">Verified Internship Certificate</div>
+        <div class="card-role">Graduate Credential</div>
+        <p class="card-desc">Sample verifiable certificate awarded to engineering interns upon successful production code delivery.</p>
+        <span class="filename">internship-certificate-sample.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/internship-offer-letter-sample.jpg" alt="Offer Letter Sample">
+        </div>
+        <div class="card-title">Formal Offer Letter</div>
+        <div class="card-role">Student Onboarding</div>
+        <p class="card-desc">Official appointment documentation for accepted interns entering the InternNexus program.</p>
+        <span class="filename">internship-offer-letter-sample.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/internship-students-collab.jpg" alt="Students Collaboration">
+        </div>
+        <div class="card-title">Developer Collaboration</div>
+        <div class="card-role">Mentorship Culture</div>
+        <p class="card-desc">Real-world collaborative development sessions at InternNexus hub.</p>
+        <span class="filename">internship-students-collab.jpg</span>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="/assets/images/internship-success-badge.png" alt="Success Badge">
+        </div>
+        <div class="card-title">Excellence Badge</div>
+        <div class="card-role">Talent Recognition</div>
+        <p class="card-desc">Verified digital badge for top-performing junior software engineers.</p>
+        <span class="filename">internship-success-badge.png</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

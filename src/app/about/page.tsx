@@ -231,75 +231,71 @@ export default function AboutPage() {
             }}
           >
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '40px', alignItems: 'start' }}>
-              {/* Founder Portrait Column */}
+              {/* Founder Monogram / Crest Column */}
               <div style={{ textAlign: 'center' }}>
                 <div
                   style={{
                     position: 'relative',
                     width: '100%',
-                    maxWidth: '320px',
+                    maxWidth: '300px',
                     margin: '0 auto',
-                    borderRadius: '20px',
-                    overflow: 'hidden',
-                    border: '2px solid rgba(0, 194, 255, 0.35)',
-                    boxShadow: '0 16px 40px rgba(0,0,0,0.35)',
-                    aspectRatio: '853/1100',
-                    background: 'var(--bg-card)',
+                    borderRadius: '24px',
+                    padding: '36px 20px',
+                    border: '2px solid rgba(0, 194, 255, 0.45)',
+                    boxShadow: '0 16px 45px rgba(0, 194, 255, 0.2)',
+                    background: 'linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(7, 10, 19, 0.95))',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
                   }}
                 >
-                  <img
-                    src="/assets/images/ceo.webp"
-                    alt="Shubham Kumar - Founder & Principal Solutions Architect at ABSS Nexus Technologies"
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      objectPosition: 'center top',
-                      display: 'block',
-                    }}
-                    loading="lazy"
-                  />
                   <div
                     style={{
-                      position: 'absolute',
-                      bottom: 0,
-                      left: 0,
-                      right: 0,
-                      padding: '16px 12px 14px',
-                      background: 'linear-gradient(to top, rgba(10, 15, 29, 0.95), rgba(10, 15, 29, 0))',
-                      textAlign: 'center',
+                      width: '110px',
+                      height: '110px',
+                      borderRadius: '50%',
+                      background: 'linear-gradient(135deg, rgba(0, 194, 255, 0.25), rgba(168, 85, 247, 0.25))',
+                      border: '2px solid rgba(0, 194, 255, 0.6)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontFamily: 'var(--font-heading)',
+                      fontSize: '2.5rem',
+                      fontWeight: 800,
+                      color: 'var(--accent-cyan)',
+                      boxShadow: '0 0 35px rgba(0, 194, 255, 0.35)',
+                      marginBottom: '18px',
                     }}
                   >
-                    <span
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: '6px',
-                        background: 'rgba(0, 194, 255, 0.2)',
-                        border: '1px solid rgba(0, 194, 255, 0.5)',
-                        borderRadius: '20px',
-                        padding: '4px 12px',
-                        fontSize: '0.78rem',
-                        fontWeight: 700,
-                        color: '#ffffff',
-                      }}
-                    >
-                      <span className="live-pulse-dot" aria-hidden="true" />
-                      Active Principal Architect
-                    </span>
+                    SK
                   </div>
-                </div>
-
-                <div style={{ marginTop: '16px' }}>
-                  <div style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-main)', fontFamily: 'var(--font-heading)' }}>
+                  <div style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-main)', fontFamily: 'var(--font-heading)', marginBottom: '4px' }}>
                     Shubham Kumar
                   </div>
-                  <div style={{ fontSize: '0.85rem', color: 'var(--accent-cyan)', fontWeight: 600 }}>
-                    Founder &amp; Chief Executive Officer
+                  <div style={{ fontSize: '0.85rem', color: 'var(--accent-cyan)', fontWeight: 700, marginBottom: '6px' }}>
+                    Founder &amp; Principal Solutions Architect
                   </div>
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '4px' }}>
-                    Jaipur, Rajasthan, India
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginBottom: '16px' }}>
+                    Jaipur Headquarters &bull; Rajasthan, India
                   </div>
+                  <span
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '6px',
+                      background: 'rgba(16, 185, 129, 0.15)',
+                      border: '1px solid rgba(16, 185, 129, 0.4)',
+                      borderRadius: '20px',
+                      padding: '4px 14px',
+                      fontSize: '0.76rem',
+                      fontWeight: 700,
+                      color: '#10b981',
+                    }}
+                  >
+                    <span className="live-pulse-dot" aria-hidden="true" />
+                    Verified Principal Leadership
+                  </span>
                 </div>
               </div>
 
@@ -402,6 +398,95 @@ export default function AboutPage() {
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ====================================================================
+          3B. EXECUTIVE MANAGEMENT & DEPARTMENT HEADS
+          ==================================================================== */}
+      <section className="bento-section" style={{ paddingTop: '20px' }}>
+        <div className="bento-container" style={{ maxWidth: '1060px' }}>
+          <div className="bento-section-header" style={{ textAlign: 'left', marginBottom: '24px' }}>
+            <span className="bento-section-eyebrow">Executive Management</span>
+            <h3 className="bento-section-title" style={{ fontSize: '1.8rem' }}>Strategic Leadership &amp; Operational Governance</h3>
+            <p className="bento-section-subtitle" style={{ margin: 0 }}>
+              Experienced leaders guiding growth, brand strategy, and multi-team delivery excellence.
+            </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px' }}>
+            {/* Marketing & Growth Lead */}
+            <div className="bento-card" style={{ padding: '28px', display: 'flex', gap: '22px', alignItems: 'center' }}>
+              <div
+                style={{
+                  width: '110px',
+                  height: '130px',
+                  borderRadius: '14px',
+                  overflow: 'hidden',
+                  flexShrink: 0,
+                  border: '1px solid rgba(0, 194, 255, 0.3)',
+                  background: 'var(--bg-card)',
+                }}
+              >
+                <img
+                  src="/assets/images/marketing-lead.webp"
+                  alt="Head of Marketing &amp; Brand Strategy at ABSS Nexus Technologies"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '6px', color: 'var(--accent-cyan)' }}>
+                  Marketing &amp; Growth
+                </span>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '4px 0 2px' }}>
+                  Head of Marketing &amp; Brand Strategy
+                </h4>
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+                  Growth Partnerships &bull; Client Acquisition
+                </div>
+                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5, margin: 0 }}>
+                  Drives brand positioning, omnichannel awareness, and strategic enterprise growth pipelines for ABSS Nexus Technologies.
+                </p>
+              </div>
+            </div>
+
+            {/* Management & Operations Head */}
+            <div className="bento-card" style={{ padding: '28px', display: 'flex', gap: '22px', alignItems: 'center' }}>
+              <div
+                style={{
+                  width: '110px',
+                  height: '130px',
+                  borderRadius: '14px',
+                  overflow: 'hidden',
+                  flexShrink: 0,
+                  border: '1px solid rgba(16, 185, 129, 0.3)',
+                  background: 'var(--bg-card)',
+                }}
+              >
+                <img
+                  src="/assets/images/management-head.webp"
+                  alt="Head of Corporate Operations &amp; Delivery at ABSS Nexus Technologies"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '6px', color: '#10b981', borderColor: 'rgba(16, 185, 129, 0.4)' }}>
+                  Operations &amp; Delivery
+                </span>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '4px 0 2px' }}>
+                  Head of Corporate Operations &amp; Delivery
+                </h4>
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+                  Agile Sprint Governance &bull; Quality SLAs
+                </div>
+                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5, margin: 0 }}>
+                  Oversees engineering sprint delivery, cross-team milestone management, and strict SLA fulfillment across all enterprise clients.
+                </p>
               </div>
             </div>
           </div>
