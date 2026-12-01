@@ -20,19 +20,19 @@
   --bg-surface-glass: rgba(14, 14, 18, 0.72);
   --bg-card: rgba(17, 17, 21, 0.85);
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(239, 68, 68, 0.4);
-  --border-glow: rgba(239, 68, 68, 0.65);
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  --border-hover: rgba(245, 158, 11, 0.4);
+  --border-glow: rgba(245, 158, 11, 0.65);
+  --text-main: #fafafa;
+  --text-muted: #a1a1aa;
+  --text-dim: #71717a;
 
   /* Accents & Gradients */
-  --accent-cyan: #ef4444;
-  --accent-blue: #dc2626;
-  --accent-violet: #8b5cf6;
+  --accent-cyan: #f59e0b;
+  --accent-blue: #d97706;
+  --accent-violet: #d4d4d8;
   --accent-emerald: #10b981;
-  --glow-cyan: 0 0 35px rgba(239, 68, 68, 0.3);
-  --glow-violet: 0 0 35px rgba(139, 92, 246, 0.25);
+  --glow-cyan: 0 0 35px rgba(245, 158, 11, 0.3);
+  --glow-violet: 0 0 35px rgba(212, 212, 216, 0.25);
   --glow-subtle: 0 10px 30px rgba(0, 0, 0, 0.4);
 
   /* Layout Spacing & Geometry */
@@ -46,19 +46,21 @@
 
 /* Light Theme Overrides */
 [data-theme="light"] {
-  --bg-page: #f8fafc;
+  --bg-page: #fafafa;
   --bg-surface: rgba(255, 255, 255, 0.9);
   --bg-surface-hover: #ffffff;
   --bg-surface-glass: rgba(255, 255, 255, 0.85);
   --bg-card: rgba(255, 255, 255, 0.95);
   --border-subtle: rgba(0, 0, 0, 0.08);
-  --border-hover: rgba(220, 38, 38, 0.35);
-  --border-glow: rgba(220, 38, 38, 0.5);
-  --text-main: #0f172a;
-  --text-muted: #475569;
-  --text-dim: #94a3b8;
-  --glow-cyan: 0 10px 30px rgba(220, 38, 38, 0.12);
-  --glow-violet: 0 10px 30px rgba(139, 92, 246, 0.1);
+  --border-hover: rgba(180, 83, 9, 0.35);
+  --border-glow: rgba(180, 83, 9, 0.5);
+  --text-main: #18181b;
+  --text-muted: #52525b;
+  --text-dim: #71717a;
+  --accent-cyan: #b45309;
+  --accent-blue: #92400e;
+  --glow-cyan: 0 10px 30px rgba(180, 83, 9, 0.12);
+  --glow-violet: 0 10px 30px rgba(212, 212, 216, 0.1);
   --glow-subtle: 0 8px 30px rgba(0, 0, 0, 0.06);
 }
 
@@ -97,16 +99,16 @@ body {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(circle 800px at 50% -120px, rgba(239, 68, 68, 0.14), transparent 70%),
-    radial-gradient(circle 600px at 85% 15%, rgba(139, 92, 246, 0.1), transparent 60%),
-    radial-gradient(circle 700px at 15% 45%, rgba(220, 38, 38, 0.09), transparent 65%);
+    radial-gradient(circle 800px at 50% -120px, rgba(245, 158, 11, 0.14), transparent 70%),
+    radial-gradient(circle 600px at 85% 15%, rgba(212, 212, 216, 0.1), transparent 60%),
+    radial-gradient(circle 700px at 15% 45%, rgba(217, 119, 6, 0.09), transparent 65%);
 }
 
 [data-theme="light"] .ambient-mesh-glow {
   background:
-    radial-gradient(circle 800px at 50% -120px, rgba(239, 68, 68, 0.06), transparent 70%),
-    radial-gradient(circle 600px at 85% 15%, rgba(139, 92, 246, 0.04), transparent 60%),
-    radial-gradient(circle 700px at 15% 45%, rgba(220, 38, 38, 0.04), transparent 65%);
+    radial-gradient(circle 800px at 50% -120px, rgba(245, 158, 11, 0.06), transparent 70%),
+    radial-gradient(circle 600px at 85% 15%, rgba(212, 212, 216, 0.04), transparent 60%),
+    radial-gradient(circle 700px at 15% 45%, rgba(217, 119, 6, 0.04), transparent 65%);
 }
 
 .ambient-grid-pattern {
@@ -147,8 +149,8 @@ body {
 .bento-announcement {
   text-align: center;
   padding: 8px 16px;
-  background: rgba(239, 68, 68, 0.06);
-  border-bottom: 1px solid rgba(239, 68, 68, 0.15);
+  background: rgba(245, 158, 11, 0.06);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.15);
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -234,24 +236,24 @@ body {
   font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: -0.01em;
-  color: #f8fafc;
+  color: #fafafa;
   white-space: nowrap;
 }
 
 [data-theme="light"] .bento-brand-top {
-  color: #0f172a;
+  color: #18181b;
 }
 
 .brand-coral-nexus {
-  color: #ef4444;
-  -webkit-text-fill-color: #ef4444 !important;
+  color: #fbbf24;
+  -webkit-text-fill-color: #fbbf24 !important;
   font-weight: 800;
-  text-shadow: 0 0 16px rgba(239, 68, 68, 0.4);
+  text-shadow: 0 0 16px rgba(245, 158, 11, 0.35);
 }
 
 [data-theme="light"] .brand-coral-nexus {
-  color: #ef4444;
-  -webkit-text-fill-color: #ef4444 !important;
+  color: #b45309;
+  -webkit-text-fill-color: #b45309 !important;
   text-shadow: none;
 }
 
@@ -261,13 +263,13 @@ body {
   font-weight: 700;
   letter-spacing: 0.26em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: #a1a1aa;
   white-space: nowrap;
   margin-top: 1px;
 }
 
 [data-theme="light"] .bento-brand-bottom {
-  color: #475569;
+  color: #52525b;
 }
 
 @media (max-width: 480px) {
@@ -321,17 +323,17 @@ body {
   padding: 9px 20px;
   border-radius: var(--radius-pill);
   font-size: 0.88rem;
-  font-weight: 600;
-  color: #ffffff !important;
+  font-weight: 700;
+  color: #09090b !important;
   text-decoration: none;
-  background: linear-gradient(135deg, #ef4444, #dc2626);
-  box-shadow: 0 0 20px rgba(239, 68, 68, 0.35);
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
   transition: all 0.25s ease;
 }
 
 .bento-nav-cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(239, 68, 68, 0.55);
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.55);
 }
 
 /* Header Dropdowns (Services & Solutions) */
@@ -469,7 +471,7 @@ body {
 
 .bento-dropdown-card:hover {
   background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(239, 68, 68, 0.4);
+  border-color: rgba(245, 158, 11, 0.4);
   transform: translateY(-2px);
 }
 
@@ -480,7 +482,7 @@ body {
 
 [data-theme="light"] .bento-dropdown-card:hover {
   background: rgba(0, 0, 0, 0.04);
-  border-color: rgba(220, 38, 38, 0.3);
+  border-color: rgba(217, 119, 6, 0.3);
 }
 
 .bento-mobile-group-title {
@@ -640,7 +642,7 @@ body {
 
 .hero-quick-metrics:hover {
   border-color: var(--border-hover);
-  box-shadow: 0 8px 30px rgba(239, 68, 68, 0.12);
+  box-shadow: 0 8px 30px rgba(245, 158, 11, 0.12);
 }
 
 @media (max-width: 768px) {
@@ -731,13 +733,13 @@ body {
   left: 15%;
   width: 550px;
   height: 480px;
-  background: radial-gradient(circle, rgba(239, 68, 68, 0.26), transparent 70%);
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.26), transparent 70%);
   filter: blur(60px);
   animation: hero-glow-pulse 8s infinite alternate ease-in-out;
 }
 
 [data-theme="light"] .hero-backdrop-glow-cyan {
-  background: radial-gradient(circle, rgba(239, 68, 68, 0.08), transparent 70%) !important;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.08), transparent 70%) !important;
   filter: blur(65px);
   opacity: 0.5;
 }
@@ -748,46 +750,46 @@ body {
   right: 15%;
   width: 580px;
   height: 500px;
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.22), transparent 70%);
+  background: radial-gradient(circle, rgba(212, 212, 216, 0.22), transparent 70%);
   filter: blur(70px);
   animation: hero-glow-pulse 10s infinite alternate-reverse ease-in-out;
 }
 
 [data-theme="light"] .hero-backdrop-glow-purple {
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.06), transparent 70%) !important;
+  background: radial-gradient(circle, rgba(212, 212, 216, 0.06), transparent 70%) !important;
   filter: blur(75px);
   opacity: 0.5;
 }
 
 /* Page-Specific Primary Glows */
-.glow-primary-services { background: radial-gradient(circle, rgba(248, 113, 113, 0.28), transparent 70%) !important; }
+.glow-primary-services { background: radial-gradient(circle, rgba(251, 191, 36, 0.28), transparent 70%) !important; }
 .glow-primary-pricing { background: radial-gradient(circle, rgba(16, 185, 129, 0.28), transparent 70%) !important; }
 .glow-primary-about { background: radial-gradient(circle, rgba(245, 158, 11, 0.26), transparent 70%) !important; }
-.glow-primary-contact { background: radial-gradient(circle, rgba(244, 63, 94, 0.28), transparent 70%) !important; }
-.glow-primary-ecosystem { background: radial-gradient(circle, rgba(168, 85, 247, 0.30), transparent 70%) !important; }
-.glow-primary-work { background: radial-gradient(circle, rgba(244, 63, 94, 0.28), transparent 70%) !important; }
-.glow-primary-solutions { background: radial-gradient(circle, rgba(249, 115, 22, 0.28), transparent 70%) !important; }
-.glow-primary-industries { background: radial-gradient(circle, rgba(249, 115, 22, 0.28), transparent 70%) !important; }
-.glow-primary-blog { background: radial-gradient(circle, rgba(249, 115, 22, 0.26), transparent 70%) !important; }
-.glow-primary-careers { background: radial-gradient(circle, rgba(168, 85, 247, 0.28), transparent 70%) !important; }
-.glow-primary-brand { background: radial-gradient(circle, rgba(239, 68, 68, 0.30), transparent 70%) !important; }
-.glow-primary-legal { background: radial-gradient(circle, rgba(148, 163, 184, 0.24), transparent 70%) !important; }
-.glow-primary-faq { background: radial-gradient(circle, rgba(239, 68, 68, 0.26), transparent 70%) !important; }
+.glow-primary-contact { background: radial-gradient(circle, rgba(245, 158, 11, 0.28), transparent 70%) !important; }
+.glow-primary-ecosystem { background: radial-gradient(circle, rgba(212, 212, 216, 0.30), transparent 70%) !important; }
+.glow-primary-work { background: radial-gradient(circle, rgba(245, 158, 11, 0.28), transparent 70%) !important; }
+.glow-primary-solutions { background: radial-gradient(circle, rgba(228, 228, 231, 0.28), transparent 70%) !important; }
+.glow-primary-industries { background: radial-gradient(circle, rgba(228, 228, 231, 0.28), transparent 70%) !important; }
+.glow-primary-blog { background: radial-gradient(circle, rgba(228, 228, 231, 0.26), transparent 70%) !important; }
+.glow-primary-careers { background: radial-gradient(circle, rgba(212, 212, 216, 0.28), transparent 70%) !important; }
+.glow-primary-brand { background: radial-gradient(circle, rgba(245, 158, 11, 0.30), transparent 70%) !important; }
+.glow-primary-legal { background: radial-gradient(circle, rgba(161, 161, 170, 0.24), transparent 70%) !important; }
+.glow-primary-faq { background: radial-gradient(circle, rgba(245, 158, 11, 0.26), transparent 70%) !important; }
 
 /* Page-Specific Secondary Glows */
-.glow-secondary-services { background: radial-gradient(circle, rgba(249, 115, 22, 0.24), transparent 70%) !important; }
+.glow-secondary-services { background: radial-gradient(circle, rgba(228, 228, 231, 0.24), transparent 70%) !important; }
 .glow-secondary-pricing { background: radial-gradient(circle, rgba(52, 211, 153, 0.22), transparent 70%) !important; }
-.glow-secondary-about { background: radial-gradient(circle, rgba(168, 85, 247, 0.22), transparent 70%) !important; }
-.glow-secondary-contact { background: radial-gradient(circle, rgba(239, 68, 68, 0.24), transparent 70%) !important; }
-.glow-secondary-ecosystem { background: radial-gradient(circle, rgba(236, 72, 153, 0.25), transparent 70%) !important; }
-.glow-secondary-work { background: radial-gradient(circle, rgba(234, 88, 12, 0.22), transparent 70%) !important; }
-.glow-secondary-solutions { background: radial-gradient(circle, rgba(147, 51, 234, 0.22), transparent 70%) !important; }
-.glow-secondary-industries { background: radial-gradient(circle, rgba(249, 115, 22, 0.22), transparent 70%) !important; }
-.glow-secondary-blog { background: radial-gradient(circle, rgba(251, 146, 60, 0.22), transparent 70%) !important; }
+.glow-secondary-about { background: radial-gradient(circle, rgba(212, 212, 216, 0.22), transparent 70%) !important; }
+.glow-secondary-contact { background: radial-gradient(circle, rgba(245, 158, 11, 0.24), transparent 70%) !important; }
+.glow-secondary-ecosystem { background: radial-gradient(circle, rgba(245, 158, 11, 0.25), transparent 70%) !important; }
+.glow-secondary-work { background: radial-gradient(circle, rgba(217, 119, 6, 0.22), transparent 70%) !important; }
+.glow-secondary-solutions { background: radial-gradient(circle, rgba(161, 161, 170, 0.22), transparent 70%) !important; }
+.glow-secondary-industries { background: radial-gradient(circle, rgba(228, 228, 231, 0.22), transparent 70%) !important; }
+.glow-secondary-blog { background: radial-gradient(circle, rgba(245, 158, 11, 0.22), transparent 70%) !important; }
 .glow-secondary-careers { background: radial-gradient(circle, rgba(16, 185, 129, 0.22), transparent 70%) !important; }
-.glow-secondary-brand { background: radial-gradient(circle, rgba(249, 115, 22, 0.24), transparent 70%) !important; }
-.glow-secondary-legal { background: radial-gradient(circle, rgba(249, 115, 22, 0.18), transparent 70%) !important; }
-.glow-secondary-faq { background: radial-gradient(circle, rgba(251, 146, 60, 0.22), transparent 70%) !important; }
+.glow-secondary-brand { background: radial-gradient(circle, rgba(228, 228, 231, 0.24), transparent 70%) !important; }
+.glow-secondary-legal { background: radial-gradient(circle, rgba(228, 228, 231, 0.18), transparent 70%) !important; }
+.glow-secondary-faq { background: radial-gradient(circle, rgba(245, 158, 11, 0.22), transparent 70%) !important; }
 
 /* ==========================================================================
    Fluid Aurora Mesh Waves & Page-Specific Themes
@@ -801,9 +803,9 @@ body {
   height: 550px;
   pointer-events: none;
   z-index: 0;
-  background: radial-gradient(circle at 30% 40%, rgba(239, 68, 68, 0.28) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(168, 85, 247, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(220, 38, 38, 0.20) 0%, transparent 70%);
+  background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.28) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(212, 212, 216, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(217, 119, 6, 0.20) 0%, transparent 70%);
   filter: blur(80px);
   animation: aurora-mesh-float 14s infinite alternate ease-in-out;
 }
@@ -811,16 +813,16 @@ body {
 [data-theme="light"] .hero-aurora-mesh {
   width: 850px;
   height: 440px;
-  background: radial-gradient(circle at 50% 30%, rgba(239, 68, 68, 0.09) 0%, rgba(168, 85, 247, 0.05) 50%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(212, 212, 216, 0.05) 50%, transparent 75%) !important;
   filter: blur(55px);
   opacity: 0.75;
 }
 
 /* Variant Aurora Waves (Dark Mode) */
 .aurora-services {
-  background: radial-gradient(circle at 30% 40%, rgba(248, 113, 113, 0.30) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(249, 115, 22, 0.26) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(220, 38, 38, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(251, 191, 36, 0.30) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(228, 228, 231, 0.26) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(217, 119, 6, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-pricing {
   background: radial-gradient(circle at 30% 40%, rgba(16, 185, 129, 0.30) 0%, transparent 60%),
@@ -829,99 +831,99 @@ body {
 }
 .aurora-about {
   background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.28) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(168, 85, 247, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(212, 212, 216, 0.24) 0%, transparent 60%),
               radial-gradient(circle at 50% 20%, rgba(217, 119, 6, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-contact {
-  background: radial-gradient(circle at 30% 40%, rgba(244, 63, 94, 0.30) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(239, 68, 68, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(251, 113, 133, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.30) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(245, 158, 11, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(251, 191, 36, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-ecosystem {
-  background: radial-gradient(circle at 30% 40%, rgba(168, 85, 247, 0.32) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(236, 72, 153, 0.26) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(239, 68, 68, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(212, 212, 216, 0.32) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(245, 158, 11, 0.26) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-work {
-  background: radial-gradient(circle at 30% 40%, rgba(244, 63, 94, 0.30) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(234, 88, 12, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(249, 115, 22, 0.20) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.30) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(217, 119, 6, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(228, 228, 231, 0.20) 0%, transparent 70%) !important;
 }
 .aurora-solutions {
-  background: radial-gradient(circle at 30% 40%, rgba(249, 115, 22, 0.30) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(147, 51, 234, 0.25) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(239, 68, 68, 0.20) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(228, 228, 231, 0.30) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(161, 161, 170, 0.25) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.20) 0%, transparent 70%) !important;
 }
 .aurora-industries {
-  background: radial-gradient(circle at 30% 40%, rgba(249, 115, 22, 0.30) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(249, 115, 22, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(234, 88, 12, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(228, 228, 231, 0.30) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(228, 228, 231, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(217, 119, 6, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-blog {
-  background: radial-gradient(circle at 30% 40%, rgba(249, 115, 22, 0.28) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(251, 146, 60, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(251, 146, 60, 0.20) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(228, 228, 231, 0.28) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(245, 158, 11, 0.24) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.20) 0%, transparent 70%) !important;
 }
 .aurora-careers {
-  background: radial-gradient(circle at 30% 40%, rgba(168, 85, 247, 0.30) 0%, transparent 60%),
+  background: radial-gradient(circle at 30% 40%, rgba(212, 212, 216, 0.30) 0%, transparent 60%),
               radial-gradient(circle at 70% 60%, rgba(16, 185, 129, 0.24) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(239, 68, 68, 0.20) 0%, transparent 70%) !important;
+              radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.20) 0%, transparent 70%) !important;
 }
 .aurora-brand {
-  background: radial-gradient(circle at 30% 40%, rgba(239, 68, 68, 0.32) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(249, 115, 22, 0.26) 0%, transparent 60%),
-              radial-gradient(circle at 50% 20%, rgba(239, 68, 68, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.32) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(228, 228, 231, 0.26) 0%, transparent 60%),
+              radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.22) 0%, transparent 70%) !important;
 }
 .aurora-legal {
-  background: radial-gradient(circle at 30% 40%, rgba(148, 163, 184, 0.26) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(249, 115, 22, 0.20) 0%, transparent 60%),
+  background: radial-gradient(circle at 30% 40%, rgba(161, 161, 170, 0.26) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(228, 228, 231, 0.20) 0%, transparent 60%),
               radial-gradient(circle at 50% 20%, rgba(71, 85, 105, 0.18) 0%, transparent 70%) !important;
 }
 .aurora-faq {
-  background: radial-gradient(circle at 30% 40%, rgba(239, 68, 68, 0.28) 0%, transparent 60%),
-              radial-gradient(circle at 70% 60%, rgba(251, 146, 60, 0.24) 0%, transparent 60%),
+  background: radial-gradient(circle at 30% 40%, rgba(245, 158, 11, 0.28) 0%, transparent 60%),
+              radial-gradient(circle at 70% 60%, rgba(245, 158, 11, 0.24) 0%, transparent 60%),
               radial-gradient(circle at 50% 20%, rgba(52, 211, 153, 0.20) 0%, transparent 70%) !important;
 }
 
 /* Variant Aurora Waves (Light Mode - Soft Ethereal Halos) */
 [data-theme="light"] .aurora-services {
-  background: radial-gradient(circle at 50% 30%, rgba(239, 68, 68, 0.10) 0%, rgba(249, 115, 22, 0.06) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.10) 0%, rgba(228, 228, 231, 0.06) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-pricing {
   background: radial-gradient(circle at 50% 30%, rgba(16, 185, 129, 0.10) 0%, rgba(6, 214, 160, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-about {
-  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(168, 85, 247, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(212, 212, 216, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-contact {
-  background: radial-gradient(circle at 50% 30%, rgba(244, 63, 94, 0.09) 0%, rgba(239, 68, 68, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(245, 158, 11, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-ecosystem {
-  background: radial-gradient(circle at 50% 30%, rgba(168, 85, 247, 0.10) 0%, rgba(236, 72, 153, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(212, 212, 216, 0.10) 0%, rgba(245, 158, 11, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-work {
-  background: radial-gradient(circle at 50% 30%, rgba(244, 63, 94, 0.09) 0%, rgba(234, 88, 12, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(217, 119, 6, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-solutions {
-  background: radial-gradient(circle at 50% 30%, rgba(249, 115, 22, 0.09) 0%, rgba(147, 51, 234, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(228, 228, 231, 0.09) 0%, rgba(161, 161, 170, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-industries {
-  background: radial-gradient(circle at 50% 30%, rgba(249, 115, 22, 0.09) 0%, rgba(249, 115, 22, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(228, 228, 231, 0.09) 0%, rgba(228, 228, 231, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-blog {
-  background: radial-gradient(circle at 50% 30%, rgba(249, 115, 22, 0.09) 0%, rgba(251, 146, 60, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(228, 228, 231, 0.09) 0%, rgba(245, 158, 11, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-careers {
-  background: radial-gradient(circle at 50% 30%, rgba(168, 85, 247, 0.09) 0%, rgba(16, 185, 129, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(212, 212, 216, 0.09) 0%, rgba(16, 185, 129, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-brand {
-  background: radial-gradient(circle at 50% 30%, rgba(239, 68, 68, 0.10) 0%, rgba(249, 115, 22, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.10) 0%, rgba(228, 228, 231, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-legal {
-  background: radial-gradient(circle at 50% 30%, rgba(148, 163, 184, 0.08) 0%, rgba(249, 115, 22, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(161, 161, 170, 0.08) 0%, rgba(228, 228, 231, 0.05) 45%, transparent 75%) !important;
 }
 [data-theme="light"] .aurora-faq {
-  background: radial-gradient(circle at 50% 30%, rgba(239, 68, 68, 0.09) 0%, rgba(251, 146, 60, 0.05) 45%, transparent 75%) !important;
+  background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.09) 0%, rgba(245, 158, 11, 0.05) 45%, transparent 75%) !important;
 }
 
 @keyframes aurora-mesh-float {
@@ -950,8 +952,8 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(to right, rgba(239, 68, 68, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(168, 85, 247, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(245, 158, 11, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 212, 216, 0.05) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 75% 65% at 50% 25%, #000 35%, transparent 85%);
   -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 25%, #000 35%, transparent 85%);
@@ -959,8 +961,8 @@ body {
 
 [data-theme="light"] .hero-backdrop-grid {
   background-image:
-    linear-gradient(to right, rgba(220, 38, 38, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(220, 38, 38, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(217, 119, 6, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 119, 6, 0.05) 1px, transparent 1px);
   background-size: 36px 36px;
   mask-image: radial-gradient(ellipse 75% 65% at 50% 25%, #000 25%, transparent 80%);
   -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 25%, #000 25%, transparent 80%);
@@ -990,47 +992,49 @@ body {
 /* Light Mode Luxury Typography & Glass Cards */
 [data-theme="light"] .bento-hero-headline,
 [data-theme="light"] .site-hero__title {
-  color: #0F172A !important;
+  color: #18181b !important;
   font-weight: 800 !important;
 }
 
 [data-theme="light"] .bento-hero-subtitle,
 [data-theme="light"] .site-hero__description {
-  color: #475569 !important;
+  color: #52525b !important;
 }
 
 [data-theme="light"] .bento-pill-badge,
 [data-theme="light"] .section-badge-apple {
-  background: rgba(220, 38, 38, 0.06) !important;
-  color: #dc2626 !important;
-  border: 1px solid rgba(220, 38, 38, 0.18) !important;
-  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.06) !important;
+  background: rgba(217, 119, 6, 0.06) !important;
+  color: #d97706 !important;
+  border: 1px solid rgba(217, 119, 6, 0.18) !important;
+  box-shadow: 0 2px 8px rgba(217, 119, 6, 0.06) !important;
 }
 
 [data-theme="light"] .bento-btn-glass {
-  background: #18181b !important;
-  border: 1px solid #18181b !important;
-  color: #FFFFFF !important;
-  box-shadow: 0 4px 14px rgba(24, 24, 27, 0.15) !important;
+  background: #ffffff !important;
+  border: 1px solid #d4d4d8 !important;
+  color: #18181b !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05) !important;
 }
 
 [data-theme="light"] .bento-btn-glass:hover {
-  background: #27272a !important;
-  border-color: #27272a !important;
-  color: #FFFFFF !important;
-  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.25) !important;
+  background: #f4f4f5 !important;
+  border-color: #a1a1aa !important;
+  color: #09090b !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
   transform: translateY(-2px);
 }
 
 [data-theme="light"] .bento-btn-primary {
-  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%) !important;
-  color: #FFFFFF !important;
-  box-shadow: 0 6px 20px rgba(220, 38, 38, 0.35) !important;
+  background: linear-gradient(135deg, #18181b 0%, #09090b 100%) !important;
+  color: #fbbf24 !important;
+  border: 1px solid rgba(217, 119, 6, 0.45) !important;
+  box-shadow: 0 6px 20px rgba(24, 24, 27, 0.22) !important;
 }
 
 [data-theme="light"] .bento-btn-primary:hover {
-  background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%) !important;
-  box-shadow: 0 10px 30px rgba(220, 38, 38, 0.45) !important;
+  background: linear-gradient(135deg, #27272a 0%, #18181b 100%) !important;
+  color: #fde68a !important;
+  box-shadow: 0 10px 30px rgba(24, 24, 27, 0.3) !important;
   transform: translateY(-2px);
 }
 
@@ -1051,8 +1055,8 @@ body {
 
 .meta-hero-brand-pill:hover {
   transform: translateY(-2px);
-  border-color: rgba(239, 68, 68, 0.4);
-  box-shadow: 0 14px 40px rgba(239, 68, 68, 0.2);
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 14px 40px rgba(245, 158, 11, 0.2);
 }
 
 [data-theme="light"] .meta-hero-brand-pill {
@@ -1062,8 +1066,8 @@ body {
 }
 
 [data-theme="light"] .meta-hero-brand-pill:hover {
-  border-color: rgba(220, 38, 38, 0.3) !important;
-  box-shadow: 0 8px 25px rgba(220, 38, 38, 0.12) !important;
+  border-color: rgba(217, 119, 6, 0.3) !important;
+  box-shadow: 0 8px 25px rgba(217, 119, 6, 0.12) !important;
 }
 
 .bento-card,
@@ -1084,7 +1088,7 @@ body {
 [data-theme="light"] .bento-card:hover,
 [data-theme="light"] .ecosystem-card:hover,
 [data-theme="light"] .meta-screen-card:hover {
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(220, 38, 38, 0.25) !important;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(217, 119, 6, 0.25) !important;
   transform: translateY(-3px);
 }
 
@@ -1111,15 +1115,15 @@ body {
   gap: 8px;
   padding: 6px 18px;
   border-radius: var(--radius-pill);
-  background: rgba(239, 68, 68, 0.08);
-  border: 1px solid rgba(239, 68, 68, 0.25);
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.25);
   color: var(--accent-cyan);
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   margin-bottom: 24px;
-  box-shadow: 0 0 20px rgba(239, 68, 68, 0.15);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
 }
 
 .live-pulse-dot {
@@ -1149,7 +1153,13 @@ body {
 }
 
 .gradient-text-hero {
-  background: linear-gradient(135deg, #ef4444 0%, #f97316 50%, #f59e0b 100%);
+  background: linear-gradient(135deg, #fafafa 0%, #fde68a 45%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="light"] .gradient-text-hero {
+  background: linear-gradient(135deg, #18181b 0%, #92400e 55%, #b45309 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -1177,18 +1187,18 @@ body {
   gap: 10px;
   padding: 14px 30px;
   border-radius: var(--radius-pill);
-  background: linear-gradient(135deg, #ef4444, #dc2626);
-  color: #ffffff;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #09090b;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 0 30px rgba(239, 68, 68, 0.4);
+  box-shadow: 0 0 28px rgba(245, 158, 11, 0.35);
   transition: all 0.25s ease;
 }
 
 .bento-btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 45px rgba(239, 68, 68, 0.65);
+  box-shadow: 0 0 45px rgba(245, 158, 11, 0.65);
 }
 
 .bento-btn-glass {
@@ -1240,7 +1250,7 @@ body {
 .bento-card:hover {
   border-color: var(--border-hover);
   transform: translateY(-4px);
-  box-shadow: 0 20px 45px rgba(239, 68, 68, 0.12);
+  box-shadow: 0 20px 45px rgba(245, 158, 11, 0.12);
 }
 
 .bento-card::before {
@@ -1400,7 +1410,7 @@ body {
   font-size: 3.2rem;
   font-weight: 800;
   color: var(--accent-cyan);
-  text-shadow: 0 0 30px rgba(239, 68, 68, 0.4);
+  text-shadow: 0 0 30px rgba(245, 158, 11, 0.4);
   line-height: 1;
   margin-bottom: 6px;
 }
@@ -1465,7 +1475,7 @@ body {
 .code-window-filename {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: #64748b;
+  color: #71717a;
 }
 
 .code-content-body {
@@ -1473,15 +1483,15 @@ body {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   line-height: 1.6;
-  color: #94a3b8;
+  color: #a1a1aa;
   overflow-x: auto;
 }
 
-.code-token-kw { color: #f43f5e; font-weight: 600; }
-.code-token-fn { color: #fb923c; }
+.code-token-kw { color: #f59e0b; font-weight: 600; }
+.code-token-fn { color: #fbbf24; }
 .code-token-str { color: #10b981; }
 .code-token-type { color: #fbbf24; }
-.code-token-comment { color: #64748b; font-style: italic; }
+.code-token-comment { color: #71717a; font-style: italic; }
 
 /* ==========================================================================
    INFINITE TECH MARQUEE
@@ -1557,14 +1567,14 @@ body {
   position: relative;
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
-  background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(220, 38, 38, 0.03), transparent 75%),
+  background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(217, 119, 6, 0.03), transparent 75%),
               linear-gradient(180deg, rgba(255, 255, 255, 0.01) 0%, rgba(255, 255, 255, 0.003) 100%);
   overflow: hidden;
 }
 
 [data-theme="light"] .bento-trust-bar-section {
-  background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(220, 38, 38, 0.02), transparent 75%),
-              #f8fafc;
+  background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(217, 119, 6, 0.02), transparent 75%),
+              #fafafa;
 }
 
 .trust-meta-header {
@@ -1579,8 +1589,8 @@ body {
   gap: 8px;
   padding: 4px 14px;
   border-radius: var(--radius-pill);
-  background: rgba(220, 38, 38, 0.08);
-  border: 1px solid rgba(220, 38, 38, 0.2);
+  background: rgba(217, 119, 6, 0.08);
+  border: 1px solid rgba(217, 119, 6, 0.2);
   color: var(--accent-cyan);
   font-size: 0.74rem;
   font-weight: 700;
@@ -1590,9 +1600,9 @@ body {
 }
 
 [data-theme="light"] .trust-meta-eyebrow {
-  background: rgba(220, 38, 38, 0.06);
-  border-color: rgba(220, 38, 38, 0.18);
-  color: #dc2626;
+  background: rgba(217, 119, 6, 0.06);
+  border-color: rgba(217, 119, 6, 0.18);
+  color: #d97706;
 }
 
 .trust-meta-title {
@@ -1636,13 +1646,13 @@ body {
 
 .trust-meta-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(239, 68, 68, 0.4);
+  border-color: rgba(245, 158, 11, 0.4);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
 [data-theme="light"] .trust-meta-card:hover {
-  border-color: rgba(220, 38, 38, 0.3);
-  box-shadow: 0 10px 30px rgba(220, 38, 38, 0.08);
+  border-color: rgba(217, 119, 6, 0.3);
+  box-shadow: 0 10px 30px rgba(217, 119, 6, 0.08);
 }
 
 .trust-meta-icon {
@@ -1660,9 +1670,9 @@ body {
 }
 
 [data-theme="light"] .trust-meta-icon {
-  background: #f1f5f9;
+  background: #f4f4f5;
   border-color: #e2e8f0;
-  color: #0f172a;
+  color: #18181b;
 }
 
 .trust-meta-card:hover .trust-meta-icon {
@@ -1672,8 +1682,8 @@ body {
 }
 
 [data-theme="light"] .trust-meta-card:hover .trust-meta-icon {
-  color: #dc2626;
-  border-color: #dc2626;
+  color: #d97706;
+  border-color: #d97706;
 }
 
 .trust-meta-details {
@@ -1709,9 +1719,9 @@ body {
 }
 
 [data-theme="light"] .trust-meta-tag {
-  background: #f8fafc;
+  background: #fafafa;
   border-color: #e2e8f0;
-  color: #475569;
+  color: #52525b;
 }
 
 /* ==========================================================================
@@ -1800,8 +1810,8 @@ body {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: rgba(239, 68, 68, 0.08);
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1931,8 +1941,8 @@ body {
   color: var(--accent-cyan);
   padding: 3px 10px;
   border-radius: var(--radius-pill);
-  background: rgba(239, 68, 68, 0.08);
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.2);
   margin-bottom: 12px;
 }
 
@@ -2023,7 +2033,7 @@ body {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #f59e0b, #d97706);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -2048,7 +2058,7 @@ body {
    ========================================================================== */
 .bento-cta-box {
   background: linear-gradient(135deg, rgba(14, 18, 30, 0.95), rgba(8, 10, 16, 0.98));
-  border: 1px solid rgba(239, 68, 68, 0.35);
+  border: 1px solid rgba(245, 158, 11, 0.35);
   border-radius: var(--radius-xl);
   padding: 64px 40px;
   text-align: center;
@@ -2058,9 +2068,9 @@ body {
 }
 
 [data-theme="light"] .bento-cta-box {
-  background: linear-gradient(135deg, #ffffff, #f1f5f9);
-  border-color: rgba(220, 38, 38, 0.35);
-  box-shadow: 0 20px 60px rgba(220, 38, 38, 0.08);
+  background: linear-gradient(135deg, #ffffff, #f4f4f5);
+  border-color: rgba(217, 119, 6, 0.35);
+  box-shadow: 0 20px 60px rgba(217, 119, 6, 0.08);
 }
 
 .bento-cta-box::before {
@@ -2071,7 +2081,7 @@ body {
   transform: translateX(-50%);
   width: 600px;
   height: 240px;
-  background: radial-gradient(ellipse, rgba(239, 68, 68, 0.3), transparent 70%);
+  background: radial-gradient(ellipse, rgba(245, 158, 11, 0.3), transparent 70%);
   pointer-events: none;
 }
 
@@ -2185,21 +2195,21 @@ body {
 .bento-footer {
   border-top: 1px solid var(--border-subtle);
   padding: 60px 0 30px;
-  background: radial-gradient(circle at 50% 0%, rgba(239, 68, 68, 0.04) 0%, rgba(8, 10, 16, 0.95) 60%);
+  background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.04) 0%, rgba(8, 10, 16, 0.95) 60%);
   position: relative;
   z-index: 10;
 }
 
 [data-theme="light"] .bento-footer {
-  background: radial-gradient(circle at 50% 0%, rgba(239, 68, 68, 0.05) 0%, #f8fafc 60%);
+  background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.05) 0%, #fafafa 60%);
   border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .bento-footer-cta-banner {
   padding: 32px 36px;
   border-radius: var(--radius-lg);
-  background: radial-gradient(circle at 10% 20%, rgba(239, 68, 68, 0.12) 0%, rgba(22, 18, 20, 0.95) 100%);
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.12) 0%, rgba(22, 18, 20, 0.95) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.3);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2210,9 +2220,9 @@ body {
 }
 
 [data-theme="light"] .bento-footer-cta-banner {
-  background: radial-gradient(circle at 10% 20%, rgba(239, 68, 68, 0.08) 0%, #ffffff 80%);
-  border: 1px solid rgba(239, 68, 68, 0.35);
-  box-shadow: 0 12px 32px rgba(220, 38, 38, 0.08);
+  background: radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.08) 0%, #ffffff 80%);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 12px 32px rgba(217, 119, 6, 0.08);
 }
 
 .bento-footer-grid {
@@ -2283,7 +2293,7 @@ body {
 }
 
 [data-theme="light"] .bento-footer-col-title {
-  color: #dc2626;
+  color: #d97706;
 }
 
 .bento-footer-links {
@@ -2308,7 +2318,7 @@ body {
 }
 
 [data-theme="light"] .bento-footer-link:hover {
-  color: #dc2626;
+  color: #d97706;
 }
 
 .bento-footer-social-icon {
@@ -2326,7 +2336,7 @@ body {
 }
 
 .bento-footer-social-icon:hover {
-  background: rgba(239, 68, 68, 0.15);
+  background: rgba(245, 158, 11, 0.15);
   border-color: var(--accent-cyan);
   color: var(--accent-cyan);
   transform: translateY(-2px);
@@ -2335,13 +2345,13 @@ body {
 [data-theme="light"] .bento-footer-social-icon {
   background: rgba(0, 0, 0, 0.03);
   border-color: rgba(0, 0, 0, 0.08);
-  color: #475569;
+  color: #52525b;
 }
 
 [data-theme="light"] .bento-footer-social-icon:hover {
-  background: rgba(220, 38, 38, 0.1);
-  border-color: #dc2626;
-  color: #dc2626;
+  background: rgba(217, 119, 6, 0.1);
+  border-color: #d97706;
+  color: #d97706;
 }
 
 .bento-footer-bottom {
@@ -2452,16 +2462,16 @@ body {
 }
 
 .portfolio-mode-btn.active {
-  background: #dc2626;
-  color: #ffffff;
-  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35);
+  background: #18181b;
+  color: #fbbf24;
+  box-shadow: 0 4px 14px rgba(24, 24, 27, 0.25);
 }
 
 [data-theme="dark"] .portfolio-mode-btn.active {
-  background: rgba(239, 68, 68, 0.2);
+  background: rgba(245, 158, 11, 0.2);
   color: var(--accent-cyan);
-  border: 1px solid rgba(239, 68, 68, 0.4);
-  box-shadow: 0 0 16px rgba(239, 68, 68, 0.25);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.25);
 }
 
 .portfolio-expand-banner {
@@ -2553,13 +2563,13 @@ body {
 }
 
 .project-service-select option {
-  background: #0f172a;
-  color: #f8fafc;
+  background: #18181b;
+  color: #fafafa;
 }
 
 [data-theme="light"] .project-service-select option {
   background: #ffffff;
-  color: #0f172a;
+  color: #18181b;
 }
 
 .project-search-wrapper {
@@ -2583,7 +2593,7 @@ body {
 
 .project-search-input:focus {
   border-color: var(--accent-cyan);
-  box-shadow: 0 0 16px rgba(239, 68, 68, 0.2);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.2);
 }
 
 .project-search-clear {
@@ -2599,9 +2609,9 @@ body {
 }
 
 .project-reset-btn {
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: #ef4444;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  color: #f59e0b;
   border-radius: var(--radius-pill);
   padding: 6px 14px;
   font-size: 0.78rem;
@@ -2611,7 +2621,7 @@ body {
 }
 
 .project-reset-btn:hover {
-  background: rgba(239, 68, 68, 0.2);
+  background: rgba(245, 158, 11, 0.2);
 }
 
 .project-results-count {
@@ -2626,9 +2636,9 @@ body {
 }
 
 .project-active-filter-badge {
-  background: rgba(239, 68, 68, 0.12);
+  background: rgba(245, 158, 11, 0.12);
   color: var(--accent-cyan);
-  border: 1px solid rgba(239, 68, 68, 0.25);
+  border: 1px solid rgba(245, 158, 11, 0.25);
   padding: 2px 10px;
   border-radius: var(--radius-pill);
   font-size: 0.75rem;
@@ -2692,7 +2702,7 @@ body {
   font-size: 0.74rem;
   padding: 3px 8px;
   border-radius: var(--radius-sm);
-  background: rgba(239, 68, 68, 0.1);
+  background: rgba(245, 158, 11, 0.1);
   color: var(--accent-cyan);
   font-weight: 600;
 }
@@ -2726,11 +2736,11 @@ body {
 }
 
 .filter-btn.active {
-  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
-  border-color: #ef4444 !important;
-  color: #ffffff !important;
-  font-weight: 600;
-  box-shadow: 0 4px 18px rgba(239, 68, 68, 0.35) !important;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
+  border-color: #fbbf24 !important;
+  color: #09090b !important;
+  font-weight: 700;
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.3) !important;
 }
 
 .projects-modern-grid {
@@ -2753,7 +2763,7 @@ body {
 .project-modern-card:hover {
   transform: translateY(-4px);
   border-color: var(--border-hover);
-  box-shadow: 0 20px 45px rgba(239, 68, 68, 0.12);
+  box-shadow: 0 20px 45px rgba(245, 158, 11, 0.12);
 }
 
 .project-preview-wrap {
@@ -2808,7 +2818,7 @@ body {
 .browser-mockup-url {
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: #94a3b8;
+  color: #a1a1aa;
 }
 
 .project-badge-tag {
@@ -2827,7 +2837,7 @@ body {
   background: rgba(14, 14, 17, 0.88);
   backdrop-filter: blur(8px);
   color: var(--accent-cyan);
-  border: 1px solid rgba(239, 68, 68, 0.35);
+  border: 1px solid rgba(245, 158, 11, 0.35);
   z-index: 2;
   line-height: 1.2;
 }
@@ -3014,7 +3024,7 @@ body {
 .ecosystem-card:hover {
   transform: translateY(-5px);
   border-color: var(--card-accent, var(--accent-cyan));
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px -10px var(--card-glow, rgba(239, 68, 68, 0.25));
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px -10px var(--card-glow, rgba(245, 158, 11, 0.25));
 }
 
 .ecosystem-card:hover::before {
@@ -3022,20 +3032,20 @@ body {
 }
 
 .ecosystem-card.pillar-services {
-  --card-accent: #ef4444;
-  --card-glow: rgba(239, 68, 68, 0.25);
+  --card-accent: #f59e0b;
+  --card-glow: rgba(245, 158, 11, 0.25);
 }
 
 .ecosystem-card.pillar-saas {
-  --card-accent: #fb923c;
-  --card-glow: rgba(249, 115, 22, 0.3);
-  border-color: rgba(249, 115, 22, 0.35);
+  --card-accent: #fbbf24;
+  --card-glow: rgba(228, 228, 231, 0.3);
+  border-color: rgba(228, 228, 231, 0.35);
   background: linear-gradient(180deg, rgba(24, 18, 20, 0.8) 0%, rgba(14, 14, 17, 0.8) 100%);
 }
 
 .ecosystem-card.pillar-intennexus {
-  --card-accent: #A855F7;
-  --card-glow: rgba(168, 85, 247, 0.25);
+  --card-accent: #e4e4e7;
+  --card-glow: rgba(212, 212, 216, 0.25);
 }
 
 .ecosystem-pillar-tag {
@@ -3054,21 +3064,21 @@ body {
 }
 
 .pillar-services .ecosystem-pillar-tag {
-  background: rgba(239, 68, 68, 0.1);
-  color: #ef4444;
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.3);
 }
 
 .pillar-saas .ecosystem-pillar-tag {
-  background: rgba(249, 115, 22, 0.12);
-  color: #fb923c;
-  border: 1px solid rgba(249, 115, 22, 0.35);
+  background: rgba(228, 228, 231, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(228, 228, 231, 0.35);
 }
 
 .pillar-intennexus .ecosystem-pillar-tag {
-  background: rgba(168, 85, 247, 0.12);
-  color: #C084FC;
-  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: rgba(212, 212, 216, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(212, 212, 216, 0.35);
 }
 
 .ecosystem-title {
@@ -3116,10 +3126,10 @@ body {
   padding: 4px 8px;
   border-radius: 6px;
   background: rgba(0, 0, 0, 0.4);
-  border: 1px solid rgba(249, 115, 22, 0.25);
+  border: 1px solid rgba(228, 228, 231, 0.25);
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: #fb923c;
+  color: #fbbf24;
   white-space: nowrap;
 }
 
@@ -3153,18 +3163,18 @@ body {
 }
 
 .ecosystem-master-box.pillar-1-box {
-  background: radial-gradient(circle at 10% 20%, rgba(239, 68, 68, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
-  border: 1px solid rgba(239, 68, 68, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.35);
 }
 
 .ecosystem-master-box.pillar-2-box {
-  background: radial-gradient(circle at 10% 20%, rgba(249, 115, 22, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
-  border: 1px solid rgba(249, 115, 22, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(228, 228, 231, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
+  border: 1px solid rgba(228, 228, 231, 0.35);
 }
 
 .ecosystem-master-box.pillar-3-box {
-  background: radial-gradient(circle at 10% 20%, rgba(168, 85, 247, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
-  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(212, 212, 216, 0.12) 0%, rgba(18, 18, 22, 0.96) 100%);
+  border: 1px solid rgba(212, 212, 216, 0.35);
 }
 
 .ecosystem-nested-card {
@@ -3210,18 +3220,18 @@ body {
 }
 
 [data-theme="light"] .ecosystem-master-box.pillar-1-box {
-  background: radial-gradient(circle at 10% 20%, rgba(239, 68, 68, 0.08) 0%, #ffffff 75%);
-  border: 1px solid rgba(239, 68, 68, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.08) 0%, #ffffff 75%);
+  border: 1px solid rgba(245, 158, 11, 0.35);
 }
 
 [data-theme="light"] .ecosystem-master-box.pillar-2-box {
-  background: radial-gradient(circle at 10% 20%, rgba(249, 115, 22, 0.08) 0%, #ffffff 75%);
-  border: 1px solid rgba(249, 115, 22, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(228, 228, 231, 0.08) 0%, #ffffff 75%);
+  border: 1px solid rgba(228, 228, 231, 0.35);
 }
 
 [data-theme="light"] .ecosystem-master-box.pillar-3-box {
-  background: radial-gradient(circle at 10% 20%, rgba(168, 85, 247, 0.08) 0%, #ffffff 75%);
-  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: radial-gradient(circle at 10% 20%, rgba(212, 212, 216, 0.08) 0%, #ffffff 75%);
+  border: 1px solid rgba(212, 212, 216, 0.35);
 }
 
 [data-theme="light"] .ecosystem-nested-card {
@@ -3232,20 +3242,20 @@ body {
 
 [data-theme="light"] .ecosystem-nested-card:hover {
   background: #ffffff;
-  border-color: rgba(220, 38, 38, 0.3);
-  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.06);
+  border-color: rgba(217, 119, 6, 0.3);
+  box-shadow: 0 8px 20px rgba(217, 119, 6, 0.06);
 }
 
 [data-theme="light"] .ecosystem-card.pillar-saas {
-  background: linear-gradient(180deg, #ffffff 0%, #fff5f5 100%);
-  border-color: rgba(249, 115, 22, 0.4);
-  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.08);
+  background: linear-gradient(180deg, #ffffff 0%, #fafaf9 100%);
+  border-color: rgba(228, 228, 231, 0.4);
+  box-shadow: 0 8px 24px rgba(228, 228, 231, 0.08);
 }
 
 [data-theme="light"] .saas-subdomain-pill {
-  background: rgba(249, 115, 22, 0.08);
-  border: 1px solid rgba(249, 115, 22, 0.3);
-  color: #dc2626;
+  background: rgba(228, 228, 231, 0.08);
+  border: 1px solid rgba(228, 228, 231, 0.3);
+  color: #d97706;
 }
 
 [data-theme="light"] .bento-card {
@@ -3255,32 +3265,32 @@ body {
 }
 
 [data-theme="light"] .bento-card:hover {
-  border-color: rgba(220, 38, 38, 0.3);
-  box-shadow: 0 12px 32px rgba(220, 38, 38, 0.08);
+  border-color: rgba(217, 119, 6, 0.3);
+  box-shadow: 0 12px 32px rgba(217, 119, 6, 0.08);
 }
 
 /* Cost Estimator Result Card Responsive Theme */
 .cost-estimator-result-card {
   background: linear-gradient(135deg, rgba(22, 18, 20, 0.95), rgba(12, 12, 15, 0.98));
-  border: 1px solid rgba(239, 68, 68, 0.35);
+  border: 1px solid rgba(245, 158, 11, 0.35);
   border-radius: var(--radius-lg);
   padding: 28px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   flex: 1;
-  box-shadow: 0 16px 40px rgba(239, 68, 68, 0.1);
+  box-shadow: 0 16px 40px rgba(245, 158, 11, 0.1);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 [data-theme="light"] .cost-estimator-result-card {
-  background: linear-gradient(135deg, #ffffff 0%, #fff5f5 100%);
-  border: 1px solid rgba(239, 68, 68, 0.4);
-  box-shadow: 0 14px 36px rgba(239, 68, 68, 0.08), 0 2px 8px rgba(0, 0, 0, 0.03);
+  background: linear-gradient(135deg, #ffffff 0%, #fafaf9 100%);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: 0 14px 36px rgba(245, 158, 11, 0.08), 0 2px 8px rgba(0, 0, 0, 0.03);
 }
 
 [data-theme="light"] .cost-estimator-result-card .cost-big-number {
-  color: #dc2626 !important;
+  color: #d97706 !important;
   text-shadow: none !important;
 }
 
@@ -3310,7 +3320,7 @@ body {
 }
 
 .estimator-btn.selected {
-  background: rgba(239, 68, 68, 0.12) !important;
+  background: rgba(245, 158, 11, 0.12) !important;
   border-color: var(--accent-cyan) !important;
   color: var(--text-main) !important;
 }
@@ -3318,7 +3328,7 @@ body {
 [data-theme="light"] .estimator-btn {
   background: rgba(0, 0, 0, 0.02);
   border-color: rgba(0, 0, 0, 0.08);
-  color: #475569;
+  color: #52525b;
 }
 
 [data-theme="light"] .estimator-btn:hover {
@@ -3326,46 +3336,46 @@ body {
 }
 
 [data-theme="light"] .estimator-btn.selected {
-  background: rgba(239, 68, 68, 0.12) !important;
-  border-color: #dc2626 !important;
-  color: #dc2626 !important;
+  background: rgba(217, 119, 6, 0.12) !important;
+  border-color: #b45309 !important;
+  color: #b45309 !important;
 }
 
 /* ==========================================================================
    LIGHT THEME REFINEMENTS & FIDELITY
    ========================================================================== */
 [data-theme="light"] .bento-pill-badge {
-  background: rgba(220, 38, 38, 0.08);
-  border-color: rgba(220, 38, 38, 0.25);
-  color: #dc2626;
-  box-shadow: 0 2px 12px rgba(220, 38, 38, 0.08);
+  background: rgba(217, 119, 6, 0.08);
+  border-color: rgba(180, 83, 9, 0.25);
+  color: #b45309;
+  box-shadow: 0 2px 12px rgba(180, 83, 9, 0.08);
 }
 
 [data-theme="light"] .bento-section-eyebrow {
-  color: #dc2626;
+  color: #b45309;
 }
 
 [data-theme="light"] .code-window-frame {
-  background: #f8fafc;
+  background: #fafafa;
   border: 1px solid rgba(0, 0, 0, 0.1);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
 }
 
 [data-theme="light"] .code-window-topbar {
-  background: #f1f5f9;
+  background: #f4f4f5;
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="light"] .code-window-filename {
-  color: #475569;
+  color: #52525b;
 }
 
 [data-theme="light"] .code-token-kw {
-  color: #d946ef;
+  color: #b45309;
 }
 
 [data-theme="light"] .code-token-fn {
-  color: #dc2626;
+  color: #b45309;
 }
 
 [data-theme="light"] .code-token-str {
@@ -3373,23 +3383,23 @@ body {
 }
 
 [data-theme="light"] .code-token-type {
-  color: #d97706;
+  color: #b45309;
 }
 
 [data-theme="light"] .code-token-comment {
-  color: #64748b;
+  color: #71717a;
 }
 
 [data-theme="light"] .bento-tech-pill {
   background: #ffffff;
   border: 1px solid rgba(0, 0, 0, 0.09);
-  color: #334155;
+  color: #3f3f46;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
 }
 
 [data-theme="light"] .bento-tech-pill:hover {
-  border-color: rgba(220, 38, 38, 0.35);
-  color: #0f172a;
+  border-color: rgba(180, 83, 9, 0.35);
+  color: #18181b;
 }
 
 [data-theme="light"] .service-bento-item {
@@ -3399,28 +3409,28 @@ body {
 }
 
 [data-theme="light"] .service-bento-item:hover {
-  border-color: rgba(220, 38, 38, 0.35);
+  border-color: rgba(180, 83, 9, 0.35);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="light"] .service-icon-box {
-  background: rgba(220, 38, 38, 0.08);
-  border-color: rgba(220, 38, 38, 0.2);
-  color: #dc2626;
+  background: rgba(217, 119, 6, 0.08);
+  border-color: rgba(180, 83, 9, 0.2);
+  color: #b45309;
 }
 
 [data-theme="light"] .service-badge {
-  color: #dc2626;
+  color: #b45309;
 }
 
 [data-theme="light"] .service-tag {
-  background: #f1f5f9;
+  background: #f4f4f5;
   border-color: rgba(0, 0, 0, 0.08);
-  color: #334155;
+  color: #3f3f46;
 }
 
 [data-theme="light"] .service-cta-arrow {
-  color: #dc2626;
+  color: #b45309;
 }
 
 [data-theme="light"] .portfolio-bento-card {
@@ -3430,20 +3440,20 @@ body {
 }
 
 [data-theme="light"] .portfolio-bento-card:hover {
-  border-color: rgba(220, 38, 38, 0.35);
+  border-color: rgba(180, 83, 9, 0.35);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="light"] .portfolio-category-pill {
-  background: rgba(220, 38, 38, 0.08);
-  border: 1px solid rgba(220, 38, 38, 0.25);
-  color: #dc2626;
+  background: rgba(217, 119, 6, 0.08);
+  border: 1px solid rgba(180, 83, 9, 0.25);
+  color: #b45309;
 }
 
 [data-theme="light"] .portfolio-outcome-badge {
-  background: #f8fafc;
+  background: #fafafa;
   border: 1px solid rgba(0, 0, 0, 0.08);
-  color: #0f172a;
+  color: #18181b;
 }
 
 [data-theme="light"] .testimonial-bento-card {
@@ -3453,17 +3463,25 @@ body {
 }
 
 [data-theme="light"] .testimonial-bento-card:hover {
-  border-color: rgba(220, 38, 38, 0.35);
+  border-color: rgba(180, 83, 9, 0.35);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="light"] .bento-announcement {
-  background: rgba(220, 38, 38, 0.05);
-  border-bottom: 1px solid rgba(220, 38, 38, 0.12);
-  color: #475569;
+  background: rgba(217, 119, 6, 0.05);
+  border-bottom: 1px solid rgba(180, 83, 9, 0.12);
+  color: #52525b;
 }
 
 [data-theme="light"] .bento-announcement-link {
-  color: #dc2626;
+  color: #b45309;
+}
+
+[data-theme="light"] .project-live-btn {
+  color: #b45309;
+}
+
+[data-theme="light"] .bento-footer-col-title {
+  color: #b45309;
 }
 

@@ -99,8 +99,8 @@ export default function SolutionsPage() {
                           style={{
                             fontSize: '0.82rem',
                             padding: '4px 10px',
-                            background: 'rgba(220, 38, 38, 0.05)',
-                            border: '1px solid rgba(220, 38, 38, 0.15)',
+                            background: 'rgba(217, 119, 6, 0.05)',
+                            border: '1px solid rgba(217, 119, 6, 0.15)',
                             borderRadius: '6px',
                             color: 'var(--color-blue)',
                             fontWeight: 500,

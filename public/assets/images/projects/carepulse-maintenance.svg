@@ -45,20 +45,20 @@
 
   
     <!-- 24/7 Managed Uptime Grid -->
-    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(234, 88, 12,0.3)" filter="url(#cardShadow)"/>
+    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(217, 119, 6,0.3)" filter="url(#cardShadow)"/>
     
-    <text x="90" y="92" fill="#F8FAFC" font-size="18" font-weight="800">CarePulse - 24/7 Managed Hospital Network SLA</text>
-    <text x="90" y="112" fill="#f97316" font-size="12" font-weight="600">5 Regional Campuses • 99.99% Verified Uptime • &lt;12 Min Emergency Response</text>
+    <text x="90" y="92" fill="#fafafa" font-size="18" font-weight="800">CarePulse - 24/7 Managed Hospital Network SLA</text>
+    <text x="90" y="112" fill="#e4e4e7" font-size="12" font-weight="600">5 Regional Campuses • 99.99% Verified Uptime • &lt;12 Min Emergency Response</text>
 
     <!-- Top Status Banner -->
-    <rect x="90" y="135" width="620" height="55" rx="10" fill="#040F11" stroke="rgba(234, 88, 12,0.2)"/>
+    <rect x="90" y="135" width="620" height="55" rx="10" fill="#040F11" stroke="rgba(217, 119, 6,0.2)"/>
     <circle cx="120" cy="162" r="8" fill="#10B981" filter="url(#glowCyan)"/>
-    <text x="140" y="166" fill="#F8FAFC" font-size="13" font-weight="700">All 5 Hospital Campuses Operational</text>
+    <text x="140" y="166" fill="#fafafa" font-size="13" font-weight="700">All 5 Hospital Campuses Operational</text>
     <text x="690" y="166" fill="#10B981" font-size="13" font-weight="800" text-anchor="end">99.99% Uptime SLA</text>
 
     <!-- 90-Day Uptime Calendar Bars Grid -->
     <rect x="90" y="205" width="620" height="90" rx="10" fill="#040F11" stroke="rgba(255,255,255,0.08)"/>
-    <text x="110" y="230" fill="#94A3B8" font-size="11">90-Day Continuous Incident Verification Matrix (365 Consecutive Days Stable)</text>
+    <text x="110" y="230" fill="#a1a1aa" font-size="11">90-Day Continuous Incident Verification Matrix (365 Consecutive Days Stable)</text>
     
     <!-- Green bars row -->
     <g fill="#10B981">
@@ -103,6 +103,6 @@
 
     <!-- Recovery Time Badge -->
     <rect x="90" y="310" width="620" height="50" rx="8" fill="rgba(255,255,255,0.03)"/>
-    <text x="110" y="340" fill="#F8FAFC" font-size="11">Automated Daily Cloud Backups Verified • Quarterly Disaster Recovery Drill: 4 Min Restore</text>
+    <text x="110" y="340" fill="#fafafa" font-size="11">Automated Daily Cloud Backups Verified • Quarterly Disaster Recovery Drill: 4 Min Restore</text>
     
 </svg>

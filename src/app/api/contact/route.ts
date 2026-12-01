@@ -107,38 +107,38 @@ export async function POST(request: Request) {
           subject: `⚡ New Project Inquiry: ${service} — ${name}`,
           html: `
             <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #E2E8F0; border-radius: 12px; background: #ffffff;">
-              <h2 style="color: #0F172A; margin-top: 0;">⚡ New Client Project Inquiry</h2>
-              <p style="color: #64748B; font-size: 14px;">Received on ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} (IST)</p>
+              <h2 style="color: #18181b; margin-top: 0;">⚡ New Client Project Inquiry</h2>
+              <p style="color: #71717a; font-size: 14px;">Received on ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} (IST)</p>
               
               <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
-                <tr style="border-bottom: 1px solid #F1F5F9;">
-                  <td style="padding: 10px 0; color: #64748B; font-weight: 600; width: 140px;">Client Name:</td>
-                  <td style="padding: 10px 0; color: #0F172A; font-weight: 700;">${name}</td>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600; width: 140px;">Client Name:</td>
+                  <td style="padding: 10px 0; color: #18181b; font-weight: 700;">${name}</td>
                 </tr>
-                <tr style="border-bottom: 1px solid #F1F5F9;">
-                  <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Email:</td>
-                  <td style="padding: 10px 0; color: #dc2626;"><a href="mailto:${email}" style="color: #dc2626;">${email}</a></td>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Email:</td>
+                  <td style="padding: 10px 0; color: #d97706;"><a href="mailto:${email}" style="color: #d97706;">${email}</a></td>
                 </tr>
-                <tr style="border-bottom: 1px solid #F1F5F9;">
-                  <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Phone / WhatsApp:</td>
-                  <td style="padding: 10px 0; color: #0F172A;">${phone || 'Not provided'}</td>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Phone / WhatsApp:</td>
+                  <td style="padding: 10px 0; color: #18181b;">${phone || 'Not provided'}</td>
                 </tr>
-                <tr style="border-bottom: 1px solid #F1F5F9;">
-                  <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Required Service:</td>
-                  <td style="padding: 10px 0; color: #0F172A; font-weight: 600;">${service}</td>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Required Service:</td>
+                  <td style="padding: 10px 0; color: #18181b; font-weight: 600;">${service}</td>
                 </tr>
-                <tr style="border-bottom: 1px solid #F1F5F9;">
-                  <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Estimated Budget:</td>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Estimated Budget:</td>
                   <td style="padding: 10px 0; color: #10B981; font-weight: 700;">${budget}</td>
                 </tr>
               </table>
 
-              <div style="background: #F8FAFC; border-left: 4px solid #dc2626; padding: 16px; border-radius: 6px; margin: 20px 0;">
-                <strong style="color: #0F172A; display: block; margin-bottom: 6px;">Project Scope / Goals:</strong>
-                <p style="color: #334155; margin: 0; line-height: 1.6; white-space: pre-wrap;">${message}</p>
+              <div style="background: #fafafa; border-left: 4px solid #d97706; padding: 16px; border-radius: 6px; margin: 20px 0;">
+                <strong style="color: #18181b; display: block; margin-bottom: 6px;">Project Scope / Goals:</strong>
+                <p style="color: #3f3f46; margin: 0; line-height: 1.6; white-space: pre-wrap;">${message}</p>
               </div>
 
-              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 12px; color: #94A3B8; text-align: center;">
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 12px; color: #a1a1aa; text-align: center;">
                 ABSS Nexus Technologies &bull; Jaipur, Rajasthan, India &bull; Direct: +91 76888 99205
               </div>
             </div>

@@ -22,7 +22,7 @@ function AOrbitalPath({ gradPrefix }: { gradPrefix: string }) {
       <path d="M47 18 L49 18 L34 74 L19 76 Z" fill={`url(#a-grad-dark-${gradPrefix})`} opacity="0.6" />
       <path d="M19 76 L34 74 L21 86 L13 86 Z" fill={`url(#a-grad-dark-${gradPrefix})`} />
       <path d="M62 67 L73 67 L84 86 L70 86 Z" fill={`url(#a-grad-dark-${gradPrefix})`} />
-      <path d="M48 42 L57 65 L34 74 Z" fill="#450a0a" opacity="0.85" />
+      <path d="M48 42 L57 65 L34 74 Z" fill="#451a03" opacity="0.85" />
 
       {/* Planetary Orbital Ring (Cyan-Blue Glossy Torus) */}
       <path d="M7 74 C6 79 11 84 21 85 C42 86 65 75 80 61 C86 55 88 50 85 46 C82 42 74 41 63 44 C59 45 60 48 63 47 C72 45 78 45 80 48 C82 51 78 56 73 60 C58 73 37 82 19 80 C13 79 10 77 10 73 C10 70 14 67 20 64 C22 63 21 61 19 62 C11 66 7 70 7 74 Z" fill={`url(#orbit-grad-${gradPrefix})`} />
@@ -41,41 +41,41 @@ function CommonGradients({ uid }: { uid: string }) {
   return (
     <defs>
       <linearGradient id={`a-grad-cyan-${uid}`} x1="20" y1="20" x2="80" y2="85" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#ef4444" />
-        <stop offset="45%" stopColor="#dc2626" />
-        <stop offset="100%" stopColor="#b91c1c" />
+        <stop offset="0%" stopColor="#f59e0b" />
+        <stop offset="45%" stopColor="#d97706" />
+        <stop offset="100%" stopColor="#b45309" />
       </linearGradient>
       <linearGradient id={`a-grad-dark-${uid}`} x1="15" y1="30" x2="85" y2="90" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#b91c1c" />
-        <stop offset="50%" stopColor="#991b1b" />
-        <stop offset="100%" stopColor="#450a0a" />
+        <stop offset="0%" stopColor="#b45309" />
+        <stop offset="50%" stopColor="#92400e" />
+        <stop offset="100%" stopColor="#451a03" />
       </linearGradient>
       <linearGradient id={`orbit-grad-${uid}`} x1="5" y1="85" x2="90" y2="40" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#b91c1c" />
-        <stop offset="30%" stopColor="#dc2626" />
-        <stop offset="70%" stopColor="#ef4444" />
-        <stop offset="100%" stopColor="#fca5a5" />
+        <stop offset="0%" stopColor="#b45309" />
+        <stop offset="30%" stopColor="#d97706" />
+        <stop offset="70%" stopColor="#f59e0b" />
+        <stop offset="100%" stopColor="#fde68a" />
       </linearGradient>
       <linearGradient id={`pixel-grad-${uid}`} x1="60" y1="40" x2="95" y2="18" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#ef4444" />
-        <stop offset="100%" stopColor="#f87171" />
+        <stop offset="0%" stopColor="#f59e0b" />
+        <stop offset="100%" stopColor="#fbbf24" />
       </linearGradient>
       <linearGradient id={`lm-bg-${uid}`} x1="6" y1="6" x2="74" y2="74" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stopColor="#1c1c22" />
         <stop offset="100%" stopColor="#09090b" />
       </linearGradient>
       <linearGradient id={`wm-cyan-${uid}`} x1="72" y1="8" x2="160" y2="38" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#ef4444" />
-        <stop offset="100%" stopColor="#b91c1c" />
+        <stop offset="0%" stopColor="#f59e0b" />
+        <stop offset="100%" stopColor="#b45309" />
       </linearGradient>
       <linearGradient id={`wm-cyan-dark-${uid}`} x1="72" y1="8" x2="160" y2="38" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#f87171" />
-        <stop offset="100%" stopColor="#fb923c" />
+        <stop offset="0%" stopColor="#fbbf24" />
+        <stop offset="100%" stopColor="#fbbf24" />
       </linearGradient>
       <linearGradient id={`em-ring-${uid}`} x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#ef4444" />
-        <stop offset="50%" stopColor="#b91c1c" />
-        <stop offset="100%" stopColor="#991b1b" />
+        <stop offset="0%" stopColor="#f59e0b" />
+        <stop offset="50%" stopColor="#b45309" />
+        <stop offset="100%" stopColor="#92400e" />
       </linearGradient>
       <linearGradient id={`em-core-${uid}`} x1="20" y1="15" x2="80" y2="85" gradientUnits="userSpaceOnUse">
         <stop offset="0%" stopColor="#18181b" />
@@ -103,7 +103,7 @@ export function LettermarkLogo({ size = 64, className }: LogoProps) {
     >
       <CommonGradients uid={uid} />
       <rect x="5" y="5" width="90" height="90" rx="24" fill={`url(#lm-bg-${uid})`} />
-      <rect x="6.5" y="6.5" width="87" height="87" rx="22.5" stroke="rgba(239, 68, 68, 0.35)" strokeWidth="2" />
+      <rect x="6.5" y="6.5" width="87" height="87" rx="22.5" stroke="rgba(245, 158, 11, 0.35)" strokeWidth="2" />
       <circle cx="50" cy="50" r="42" stroke="rgba(255, 255, 255, 0.08)" strokeWidth="1" strokeDasharray="3 4" />
       <g transform="translate(4, 3) scale(0.92)">
         <AOrbitalPath gradPrefix={uid} />
@@ -121,7 +121,7 @@ export function WordmarkLogo({ size = 50, className, theme = "auto" }: LogoProps
 
   const isDark = theme === "dark";
   const primaryFill = isDark ? "#FFFFFF" : "#18181b";
-  const mutedFill = isDark ? "#fb923c" : "#475569";
+  const mutedFill = isDark ? "#fbbf24" : "#52525b";
   const gradId = isDark ? `wm-cyan-dark-${uid}` : `wm-cyan-${uid}`;
 
   return (
@@ -182,14 +182,14 @@ export function PictorialLogo({ size = 64, className }: LogoProps) {
       aria-label={`${SITE_NAME} Pictorial Logo`}
     >
       <CommonGradients uid={uid} />
-      <circle cx="50" cy="50" r="44" stroke="#ef4444" strokeOpacity="0.22" strokeWidth="2" strokeDasharray="6 5" />
-      <circle cx="50" cy="50" r="36" stroke="#b91c1c" strokeOpacity="0.18" strokeWidth="1.2" />
-      <path d="M22 68 L14 78 M30 73 L24 82" stroke="#ef4444" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="50" cy="50" r="44" stroke="#f59e0b" strokeOpacity="0.22" strokeWidth="2" strokeDasharray="6 5" />
+      <circle cx="50" cy="50" r="36" stroke="#b45309" strokeOpacity="0.18" strokeWidth="1.2" />
+      <path d="M22 68 L14 78 M30 73 L24 82" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" />
       <g transform="translate(1, 0)">
         <AOrbitalPath gradPrefix={uid} />
       </g>
-      <circle cx="88" cy="23" r="4.5" fill="#FFFFFF" stroke="#ef4444" strokeWidth="2.5" />
-      <circle cx="88" cy="23" r="2" fill="#ef4444" />
+      <circle cx="88" cy="23" r="4.5" fill="#FFFFFF" stroke="#f59e0b" strokeWidth="2.5" />
+      <circle cx="88" cy="23" r="2" fill="#f59e0b" />
     </svg>
   );
 }
@@ -235,19 +235,19 @@ export function MascotLogo({ size = 68, className }: LogoProps) {
       aria-label={`${SITE_NAME} Mascot Logo`}
     >
       <CommonGradients uid={uid} />
-      <circle cx="50" cy="52" r="42" fill="#111114" stroke="rgba(239, 68, 68, 0.4)" strokeWidth="2" />
+      <circle cx="50" cy="52" r="42" fill="#111114" stroke="rgba(245, 158, 11, 0.4)" strokeWidth="2" />
       <path d="M22 41 L19 14 L41 29 Z" fill={`url(#a-grad-cyan-${uid})`} />
       <path d="M78 41 L81 14 L59 29 Z" fill={`url(#a-grad-cyan-${uid})`} />
-      <path d="M24 35 L23 20 L37 30 Z" fill="#fca5a5" />
-      <path d="M76 35 L77 20 L63 30 Z" fill="#fca5a5" />
+      <path d="M24 35 L23 20 L37 30 Z" fill="#fde68a" />
+      <path d="M76 35 L77 20 L63 30 Z" fill="#fde68a" />
 
       <path d="M20 47 C20 32 33 25 50 25 C67 25 80 32 80 47 C80 66 66 80 50 82 C34 80 20 66 20 47 Z" fill={`url(#a-grad-dark-${uid})`} />
-      <path d="M21 51 C29 51 36 56 41 65 C45 71 47 76 50 82 C34 80 21 67 21 51 Z" fill="#F8FAFC" />
-      <path d="M79 51 C71 51 64 56 59 65 C55 71 53 76 50 82 C66 80 79 67 79 51 Z" fill="#F8FAFC" />
+      <path d="M21 51 C29 51 36 56 41 65 C45 71 47 76 50 82 C34 80 21 67 21 51 Z" fill="#fafafa" />
+      <path d="M79 51 C71 51 64 56 59 65 C55 71 53 76 50 82 C66 80 79 67 79 51 Z" fill="#fafafa" />
 
-      <rect x="25" y="40" width="50" height="17" rx="8.5" fill="#141418" stroke="#ef4444" strokeWidth="1.8" />
-      <circle cx="37" cy="48.5" r="4.2" fill="#ef4444" />
-      <circle cx="63" cy="48.5" r="4.2" fill="#ef4444" />
+      <rect x="25" y="40" width="50" height="17" rx="8.5" fill="#141418" stroke="#f59e0b" strokeWidth="1.8" />
+      <circle cx="37" cy="48.5" r="4.2" fill="#f59e0b" />
+      <circle cx="63" cy="48.5" r="4.2" fill="#f59e0b" />
       <circle cx="38.5" cy="47" r="1.5" fill="#FFFFFF" />
       <circle cx="64.5" cy="47" r="1.5" fill="#FFFFFF" />
 
@@ -271,8 +271,8 @@ export function CombinationLogo({
 }: LogoProps) {
   const isDark = theme === "dark";
   const primaryFill = isDark ? "#FFFFFF" : "#18181b";
-  const cyanFill = isDark ? "#ef4444" : "#b91c1c";
-  const subFill = isDark ? "#fb923c" : "#475569";
+  const cyanFill = isDark ? "#f59e0b" : "#b45309";
+  const subFill = isDark ? "#fbbf24" : "#52525b";
 
   return (
     <span
@@ -356,7 +356,7 @@ export function EmblemLogo({ size = 68, className }: LogoProps) {
       </g>
 
       {/* Curved Bottom Seal Text */}
-      <g fill="#ef4444" fontFamily="'Inter', system-ui, sans-serif" fontWeight="700" fontSize="5.4">
+      <g fill="#f59e0b" fontFamily="'Inter', system-ui, sans-serif" fontWeight="700" fontSize="5.4">
         {botText.map((ch, i) => {
           const angle = 55 - (i * 110) / (botText.length - 1);
           return (
@@ -367,8 +367,8 @@ export function EmblemLogo({ size = 68, className }: LogoProps) {
         })}
       </g>
 
-      <path d="M13 50L15.2 47.8L17.4 50L15.2 52.2Z" fill="#ef4444" />
-      <path d="M82.6 50L84.8 47.8L87 50L84.8 52.2Z" fill="#b91c1c" />
+      <path d="M13 50L15.2 47.8L17.4 50L15.2 52.2Z" fill="#f59e0b" />
+      <path d="M82.6 50L84.8 47.8L87 50L84.8 52.2Z" fill="#b45309" />
 
       <circle cx="50" cy="50" r="24" fill="#111114" stroke="rgba(255,255,255,0.2)" strokeWidth="1.4" />
       <circle cx="50" cy="50" r="21.5" stroke={`url(#em-ring-${uid})`} strokeOpacity="0.45" strokeWidth="1" />
@@ -384,7 +384,7 @@ export function EmblemLogo({ size = 68, className }: LogoProps) {
  * 8. Corporate Seal Stamp: Official Royal-Blue ink stamp.
  */
 export function CorporateSealLogo({ size = 110, className }: LogoProps) {
-  const ink = "#7f1d1d";
+  const ink = "#78350f";
   const topText = "• ABSS NEXUS TECHNOLOGIES •".split("");
   const botText = "CORPORATE SEAL • ESTD 2026".split("");
 

@@ -95,7 +95,7 @@ function ContactFormInner() {
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
       {status === 'error' && (
-        <div style={{ padding: '14px', background: 'rgba(239, 68, 68, 0.1)', border: '1px solid #ef4444', borderRadius: '8px', color: '#b91c1c', marginBottom: '16px', fontSize: '0.9rem' }}>
+        <div style={{ padding: '14px', background: 'rgba(245, 158, 11, 0.1)', border: '1px solid #f59e0b', borderRadius: '8px', color: '#b45309', marginBottom: '16px', fontSize: '0.9rem' }}>
           {errorMessage}
         </div>
       )}

@@ -47,12 +47,12 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
     switch (variant) {
       case 'services':
         return {
-          primary: 'rgba(248, 113, 113, ',
-          secondary: 'rgba(249, 115, 22, ',
-          line: 'rgba(248, 113, 113, ',
-          mouseLine: 'rgba(249, 115, 22, ',
-          shadowPrimary: '#f87171',
-          shadowSecondary: '#fb923c',
+          primary: 'rgba(251, 191, 36, ',
+          secondary: 'rgba(228, 228, 231, ',
+          line: 'rgba(251, 191, 36, ',
+          mouseLine: 'rgba(228, 228, 231, ',
+          shadowPrimary: '#fbbf24',
+          shadowSecondary: '#fbbf24',
         };
       case 'pricing':
         return {
@@ -66,111 +66,111 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
       case 'about':
         return {
           primary: 'rgba(245, 158, 11, ',
-          secondary: 'rgba(168, 85, 247, ',
+          secondary: 'rgba(212, 212, 216, ',
           line: 'rgba(245, 158, 11, ',
-          mouseLine: 'rgba(168, 85, 247, ',
+          mouseLine: 'rgba(212, 212, 216, ',
           shadowPrimary: '#F59E0B',
-          shadowSecondary: '#A855F7',
+          shadowSecondary: '#e4e4e7',
         };
       case 'contact':
         return {
-          primary: 'rgba(244, 63, 94, ',
-          secondary: 'rgba(239, 68, 68, ',
-          line: 'rgba(244, 63, 94, ',
-          mouseLine: 'rgba(239, 68, 68, ',
-          shadowPrimary: '#F43F5E',
-          shadowSecondary: '#ef4444',
+          primary: 'rgba(245, 158, 11, ',
+          secondary: 'rgba(245, 158, 11, ',
+          line: 'rgba(245, 158, 11, ',
+          mouseLine: 'rgba(245, 158, 11, ',
+          shadowPrimary: '#f59e0b',
+          shadowSecondary: '#f59e0b',
         };
       case 'ecosystem':
         return {
-          primary: 'rgba(168, 85, 247, ',
-          secondary: 'rgba(236, 72, 153, ',
-          line: 'rgba(168, 85, 247, ',
-          mouseLine: 'rgba(236, 72, 153, ',
-          shadowPrimary: '#A855F7',
-          shadowSecondary: '#EC4899',
+          primary: 'rgba(212, 212, 216, ',
+          secondary: 'rgba(245, 158, 11, ',
+          line: 'rgba(212, 212, 216, ',
+          mouseLine: 'rgba(245, 158, 11, ',
+          shadowPrimary: '#e4e4e7',
+          shadowSecondary: '#f59e0b',
         };
       case 'work':
         return {
-          primary: 'rgba(244, 63, 94, ',
-          secondary: 'rgba(234, 88, 12, ',
-          line: 'rgba(244, 63, 94, ',
-          mouseLine: 'rgba(234, 88, 12, ',
-          shadowPrimary: '#f43f5e',
-          shadowSecondary: '#f97316',
+          primary: 'rgba(245, 158, 11, ',
+          secondary: 'rgba(217, 119, 6, ',
+          line: 'rgba(245, 158, 11, ',
+          mouseLine: 'rgba(217, 119, 6, ',
+          shadowPrimary: '#f59e0b',
+          shadowSecondary: '#e4e4e7',
         };
       case 'solutions':
         return {
-          primary: 'rgba(249, 115, 22, ',
-          secondary: 'rgba(147, 51, 234, ',
-          line: 'rgba(249, 115, 22, ',
-          mouseLine: 'rgba(147, 51, 234, ',
-          shadowPrimary: '#f97316',
-          shadowSecondary: '#9333EA',
+          primary: 'rgba(228, 228, 231, ',
+          secondary: 'rgba(161, 161, 170, ',
+          line: 'rgba(228, 228, 231, ',
+          mouseLine: 'rgba(161, 161, 170, ',
+          shadowPrimary: '#e4e4e7',
+          shadowSecondary: '#a1a1aa',
         };
       case 'industries':
         return {
-          primary: 'rgba(249, 115, 22, ',
-          secondary: 'rgba(249, 115, 22, ',
-          line: 'rgba(249, 115, 22, ',
-          mouseLine: 'rgba(249, 115, 22, ',
-          shadowPrimary: '#fb923c',
-          shadowSecondary: '#f97316',
+          primary: 'rgba(228, 228, 231, ',
+          secondary: 'rgba(228, 228, 231, ',
+          line: 'rgba(228, 228, 231, ',
+          mouseLine: 'rgba(228, 228, 231, ',
+          shadowPrimary: '#fbbf24',
+          shadowSecondary: '#e4e4e7',
         };
       case 'blog':
         return {
-          primary: 'rgba(249, 115, 22, ',
-          secondary: 'rgba(251, 146, 60, ',
-          line: 'rgba(249, 115, 22, ',
-          mouseLine: 'rgba(251, 146, 60, ',
-          shadowPrimary: '#fb923c',
-          shadowSecondary: '#FB923C',
+          primary: 'rgba(228, 228, 231, ',
+          secondary: 'rgba(245, 158, 11, ',
+          line: 'rgba(228, 228, 231, ',
+          mouseLine: 'rgba(245, 158, 11, ',
+          shadowPrimary: '#fbbf24',
+          shadowSecondary: '#fbbf24',
         };
       case 'careers':
         return {
-          primary: 'rgba(168, 85, 247, ',
+          primary: 'rgba(212, 212, 216, ',
           secondary: 'rgba(16, 185, 129, ',
-          line: 'rgba(168, 85, 247, ',
+          line: 'rgba(212, 212, 216, ',
           mouseLine: 'rgba(16, 185, 129, ',
-          shadowPrimary: '#A855F7',
+          shadowPrimary: '#e4e4e7',
           shadowSecondary: '#10B981',
         };
       case 'brand':
         return {
-          primary: 'rgba(239, 68, 68, ',
-          secondary: 'rgba(249, 115, 22, ',
-          line: 'rgba(239, 68, 68, ',
-          mouseLine: 'rgba(249, 115, 22, ',
-          shadowPrimary: '#ef4444',
-          shadowSecondary: '#f97316',
+          primary: 'rgba(245, 158, 11, ',
+          secondary: 'rgba(228, 228, 231, ',
+          line: 'rgba(245, 158, 11, ',
+          mouseLine: 'rgba(228, 228, 231, ',
+          shadowPrimary: '#f59e0b',
+          shadowSecondary: '#e4e4e7',
         };
       case 'legal':
         return {
-          primary: 'rgba(148, 163, 184, ',
-          secondary: 'rgba(249, 115, 22, ',
-          line: 'rgba(148, 163, 184, ',
-          mouseLine: 'rgba(249, 115, 22, ',
-          shadowPrimary: '#94A3B8',
-          shadowSecondary: '#fb923c',
+          primary: 'rgba(161, 161, 170, ',
+          secondary: 'rgba(228, 228, 231, ',
+          line: 'rgba(161, 161, 170, ',
+          mouseLine: 'rgba(228, 228, 231, ',
+          shadowPrimary: '#a1a1aa',
+          shadowSecondary: '#fbbf24',
         };
       case 'faq':
         return {
-          primary: 'rgba(239, 68, 68, ',
-          secondary: 'rgba(251, 146, 60, ',
-          line: 'rgba(239, 68, 68, ',
-          mouseLine: 'rgba(251, 146, 60, ',
-          shadowPrimary: '#ef4444',
-          shadowSecondary: '#fb923c',
+          primary: 'rgba(245, 158, 11, ',
+          secondary: 'rgba(245, 158, 11, ',
+          line: 'rgba(245, 158, 11, ',
+          mouseLine: 'rgba(245, 158, 11, ',
+          shadowPrimary: '#f59e0b',
+          shadowSecondary: '#fbbf24',
         };
       case 'home':
       default:
         return {
-          primary: 'rgba(239, 68, 68, ',
-          secondary: 'rgba(168, 85, 247, ',
-          line: 'rgba(239, 68, 68, ',
-          mouseLine: 'rgba(168, 85, 247, ',
-          shadowPrimary: '#ef4444',
-          shadowSecondary: '#A855F7',
+          primary: 'rgba(245, 158, 11, ',
+          secondary: 'rgba(212, 212, 216, ',
+          line: 'rgba(245, 158, 11, ',
+          mouseLine: 'rgba(212, 212, 216, ',
+          shadowPrimary: '#f59e0b',
+          shadowSecondary: '#e4e4e7',
         };
     }
   }
@@ -179,130 +179,130 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
   switch (variant) {
     case 'services':
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(239, 68, 68, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(239, 68, 68, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#ef4444',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(245, 158, 11, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(245, 158, 11, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#f59e0b',
       };
     case 'pricing':
       return {
         primary: 'rgba(5, 150, 105, ',
-        secondary: 'rgba(234, 88, 12, ',
+        secondary: 'rgba(217, 119, 6, ',
         line: 'rgba(5, 150, 105, ',
-        mouseLine: 'rgba(234, 88, 12, ',
+        mouseLine: 'rgba(217, 119, 6, ',
         shadowPrimary: '#059669',
-        shadowSecondary: '#ea580c',
+        shadowSecondary: '#d97706',
       };
     case 'about':
       return {
         primary: 'rgba(217, 119, 6, ',
-        secondary: 'rgba(124, 58, 237, ',
+        secondary: 'rgba(161, 161, 170, ',
         line: 'rgba(217, 119, 6, ',
-        mouseLine: 'rgba(124, 58, 237, ',
+        mouseLine: 'rgba(161, 161, 170, ',
         shadowPrimary: '#D97706',
-        shadowSecondary: '#7C3AED',
+        shadowSecondary: '#71717a',
       };
     case 'contact':
       return {
-        primary: 'rgba(225, 29, 72, ',
-        secondary: 'rgba(220, 38, 38, ',
-        line: 'rgba(225, 29, 72, ',
-        mouseLine: 'rgba(220, 38, 38, ',
-        shadowPrimary: '#E11D48',
-        shadowSecondary: '#dc2626',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(217, 119, 6, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#d97706',
       };
     case 'ecosystem':
       return {
-        primary: 'rgba(124, 58, 237, ',
-        secondary: 'rgba(192, 38, 211, ',
-        line: 'rgba(124, 58, 237, ',
-        mouseLine: 'rgba(192, 38, 211, ',
-        shadowPrimary: '#7C3AED',
-        shadowSecondary: '#C026D3',
+        primary: 'rgba(161, 161, 170, ',
+        secondary: 'rgba(217, 119, 6, ',
+        line: 'rgba(161, 161, 170, ',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#71717a',
+        shadowSecondary: '#d97706',
       };
     case 'work':
       return {
-        primary: 'rgba(225, 29, 72, ',
-        secondary: 'rgba(234, 88, 12, ',
-        line: 'rgba(225, 29, 72, ',
-        mouseLine: 'rgba(234, 88, 12, ',
-        shadowPrimary: '#be123c',
-        shadowSecondary: '#ea580c',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(217, 119, 6, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#b45309',
+        shadowSecondary: '#d97706',
       };
     case 'solutions':
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(124, 58, 237, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(124, 58, 237, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#7C3AED',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(161, 161, 170, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(161, 161, 170, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#71717a',
       };
     case 'industries':
       return {
-        primary: 'rgba(194, 65, 12, ',
-        secondary: 'rgba(185, 28, 28, ',
-        line: 'rgba(194, 65, 12, ',
-        mouseLine: 'rgba(185, 28, 28, ',
-        shadowPrimary: '#c2410c',
-        shadowSecondary: '#b91c1c',
+        primary: 'rgba(180, 83, 9, ',
+        secondary: 'rgba(180, 83, 9, ',
+        line: 'rgba(180, 83, 9, ',
+        mouseLine: 'rgba(180, 83, 9, ',
+        shadowPrimary: '#b45309',
+        shadowSecondary: '#b45309',
       };
     case 'blog':
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(234, 88, 12, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(234, 88, 12, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#EA580C',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(217, 119, 6, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#d97706',
       };
     case 'careers':
       return {
-        primary: 'rgba(124, 58, 237, ',
+        primary: 'rgba(161, 161, 170, ',
         secondary: 'rgba(5, 150, 105, ',
-        line: 'rgba(124, 58, 237, ',
+        line: 'rgba(161, 161, 170, ',
         mouseLine: 'rgba(5, 150, 105, ',
-        shadowPrimary: '#7C3AED',
+        shadowPrimary: '#71717a',
         shadowSecondary: '#059669',
       };
     case 'brand':
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(185, 28, 28, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(185, 28, 28, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#7f1d1d',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(180, 83, 9, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(180, 83, 9, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#78350f',
       };
     case 'legal':
       return {
         primary: 'rgba(71, 85, 105, ',
-        secondary: 'rgba(220, 38, 38, ',
+        secondary: 'rgba(217, 119, 6, ',
         line: 'rgba(71, 85, 105, ',
-        mouseLine: 'rgba(220, 38, 38, ',
-        shadowPrimary: '#475569',
-        shadowSecondary: '#dc2626',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#52525b',
+        shadowSecondary: '#d97706',
       };
     case 'faq':
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(225, 29, 72, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(225, 29, 72, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#e11d48',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(217, 119, 6, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(217, 119, 6, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#d97706',
       };
     case 'home':
     default:
       return {
-        primary: 'rgba(220, 38, 38, ',
-        secondary: 'rgba(124, 58, 237, ',
-        line: 'rgba(220, 38, 38, ',
-        mouseLine: 'rgba(124, 58, 237, ',
-        shadowPrimary: '#dc2626',
-        shadowSecondary: '#7C3AED',
+        primary: 'rgba(217, 119, 6, ',
+        secondary: 'rgba(161, 161, 170, ',
+        line: 'rgba(217, 119, 6, ',
+        mouseLine: 'rgba(161, 161, 170, ',
+        shadowPrimary: '#d97706',
+        shadowSecondary: '#71717a',
       };
   }
 }

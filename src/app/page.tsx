@@ -87,7 +87,7 @@ export default function HomePage() {
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: '#fb923c' }}>18ms</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-main)' }}>18ms</span>
               <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Global Edge Latency</span>
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
@@ -97,7 +97,7 @@ export default function HomePage() {
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: '#F59E0B' }}>4.9★</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-cyan)' }}>4.9★</span>
               <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Verified Client Score</span>
             </div>
           </div>
@@ -168,15 +168,15 @@ export default function HomePage() {
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#ef4444' }}>&bull;</span>
+                    <span style={{ color: '#f59e0b' }}>&bull;</span>
                     <span><strong>16 Specialized Disciplines:</strong> Web, Software, AI, Cloud, QA</span>
                   </div>
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#ef4444' }}>&bull;</span>
+                    <span style={{ color: '#f59e0b' }}>&bull;</span>
                     <span><strong>Next.js 16 &amp; Cloudflare Edge:</strong> Sub-second global performance</span>
                   </div>
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#ef4444' }}>&bull;</span>
+                    <span style={{ color: '#f59e0b' }}>&bull;</span>
                     <span><strong>Founder-Led Execution:</strong> Direct architecture oversight by Shubham Kumar</span>
                   </div>
                 </div>
@@ -269,15 +269,15 @@ export default function HomePage() {
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#C084FC' }}>&bull;</span>
+                    <span style={{ color: '#fbbf24' }}>&bull;</span>
                     <span><strong>Live Production Internships:</strong> Web Dev, React, Python, Cloud, AI</span>
                   </div>
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#C084FC' }}>&bull;</span>
+                    <span style={{ color: '#fbbf24' }}>&bull;</span>
                     <span><strong>Verified Experience Credentials:</strong> QR-verifiable internship certificates</span>
                   </div>
                   <div className="ecosystem-feature-item">
-                    <span style={{ color: '#C084FC' }}>&bull;</span>
+                    <span style={{ color: '#fbbf24' }}>&bull;</span>
                     <span><strong>Direct Placement Pipeline:</strong> Top performers join ABSS Nexus ventures</span>
                   </div>
                 </div>
@@ -288,7 +288,7 @@ export default function HomePage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bento-btn-primary"
-                  style={{ padding: '8px 18px', fontSize: '0.85rem', background: 'linear-gradient(135deg, #7C3AED, #A855F7)', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+                  style={{ padding: '8px 18px', fontSize: '0.85rem', background: 'linear-gradient(135deg, #71717a, #e4e4e7)', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
                 >
                   <span>Explore IntenNexus</span>
                   <span aria-hidden="true">&rarr;</span>
@@ -405,14 +405,14 @@ export default function HomePage() {
                 <svg viewBox="0 0 720 140" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
                   <defs>
                     <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#ef4444" stopOpacity="0.35" />
-                      <stop offset="60%" stopColor="#8b5cf6" stopOpacity="0.12" />
-                      <stop offset="100%" stopColor="#ef4444" stopOpacity="0" />
+                      <stop offset="0%" stopColor="#f59e0b" stopOpacity="0.35" />
+                      <stop offset="60%" stopColor="#d4d4d8" stopOpacity="0.12" />
+                      <stop offset="100%" stopColor="#f59e0b" stopOpacity="0" />
                     </linearGradient>
                     <linearGradient id="chartStroke" x1="0" y1="0" x2="1" y2="0">
-                      <stop offset="0%" stopColor="#ef4444" />
-                      <stop offset="50%" stopColor="#8b5cf6" />
-                      <stop offset="100%" stopColor="#ef4444" />
+                      <stop offset="0%" stopColor="#f59e0b" />
+                      <stop offset="50%" stopColor="#d4d4d8" />
+                      <stop offset="100%" stopColor="#f59e0b" />
                     </linearGradient>
                   </defs>
 
@@ -436,9 +436,9 @@ export default function HomePage() {
                   />
 
                   {/* Highlight Dots */}
-                  <circle cx="220" cy="60" r="4" fill="#ef4444" />
-                  <circle cx="460" cy="40" r="4" fill="#8b5cf6" />
-                  <circle cx="720" cy="20" r="4" fill="#ef4444" />
+                  <circle cx="220" cy="60" r="4" fill="#f59e0b" />
+                  <circle cx="460" cy="40" r="4" fill="#d4d4d8" />
+                  <circle cx="720" cy="20" r="4" fill="#f59e0b" />
                 </svg>
               </div>
             </div>
@@ -531,7 +531,7 @@ export default function HomePage() {
                   <h3 className="bento-card-title">Type-Safe Edge Runtime</h3>
                   <p className="bento-card-desc">Serverless API compute running within 35ms of your users.</p>
                 </div>
-                <span className="bento-badge-live" style={{ color: 'var(--accent-cyan)', borderColor: 'rgba(239, 68, 68,0.3)', background: 'rgba(239, 68, 68,0.08)' }}>
+                <span className="bento-badge-live" style={{ color: 'var(--accent-cyan)', borderColor: 'rgba(245, 158, 11,0.3)', background: 'rgba(245, 158, 11,0.08)' }}>
                   Next.js 16 Edge
                 </span>
               </div>
@@ -544,7 +544,7 @@ export default function HomePage() {
                     <span className="code-dot-green" />
                   </div>
                   <span className="code-window-filename">src/api/telemetry/route.ts</span>
-                  <span style={{ fontSize: '0.7rem', color: '#64748b' }}>TypeScript</span>
+                  <span style={{ fontSize: '0.7rem', color: '#71717a' }}>TypeScript</span>
                 </div>
                 <pre className="code-content-body">
                   <code>
@@ -643,7 +643,7 @@ export default function HomePage() {
                 Their transparent pricing and adherence to delivery deadlines is rare among digital agencies.&rdquo;
               </p>
               <div className="testimonial-author-row">
-                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #f59e0b, #ef4444)' }}>PR</div>
+                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #f59e0b, #f59e0b)' }}>PR</div>
                 <div>
                   <div className="testimonial-author-name">Pooja Rathore</div>
                   <div className="testimonial-author-role">Operations Director &bull; Heritage Crafts India</div>
@@ -664,7 +664,7 @@ export default function HomePage() {
                 The site loads instantaneously on mobile devices even on 3G connections. Truly high-caliber technical craftsmanship.&rdquo;
               </p>
               <div className="testimonial-author-row">
-                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #10b981, #f97316)' }}>RM</div>
+                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #10b981, #e4e4e7)' }}>RM</div>
                 <div>
                   <div className="testimonial-author-name">Dr. R. K. Meena</div>
                   <div className="testimonial-author-role">Registrar &bull; Apex Educational Academy</div>

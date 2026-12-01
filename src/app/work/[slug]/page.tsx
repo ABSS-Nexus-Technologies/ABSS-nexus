@@ -84,7 +84,7 @@ export default async function CaseStudyDetailPage({ params }: WorkPageProps) {
         </div>
       </section>
 
-      <section className="section" style={{ padding: '36px 0', background: 'rgba(220, 38, 38, 0.03)', borderBottom: '1px solid var(--border-subtle)' }}>
+      <section className="section" style={{ padding: '36px 0', background: 'rgba(217, 119, 6, 0.03)', borderBottom: '1px solid var(--border-subtle)' }}>
         <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px', textAlign: 'center' }}>
           {project.impactMetrics.map((m, i) => (
             <div key={i}>
@@ -108,7 +108,7 @@ export default async function CaseStudyDetailPage({ params }: WorkPageProps) {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '28px', marginBottom: '40px' }}>
             <div style={{ background: 'var(--bg-card)', padding: '28px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
-              <h3 style={{ fontSize: '1.3rem', color: '#b91c1c', marginBottom: '12px' }}>The Challenge</h3>
+              <h3 style={{ fontSize: '1.3rem', color: '#b45309', marginBottom: '12px' }}>The Challenge</h3>
               <p style={{ fontSize: '0.95rem', lineHeight: 1.6, color: 'var(--color-text-dim)', margin: 0 }}>{project.problem}</p>
             </div>
 

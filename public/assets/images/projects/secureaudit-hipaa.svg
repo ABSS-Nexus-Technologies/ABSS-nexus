@@ -45,29 +45,29 @@
 
   
     <!-- Terminal Penetration Test Report -->
-    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(168,85,247,0.3)" filter="url(#cardShadow)"/>
+    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(212, 212, 216,0.3)" filter="url(#cardShadow)"/>
     
-    <text x="90" y="92" fill="#F8FAFC" font-size="18" font-weight="800">SecureAudit - Healthcare HIPAA Penetration Audit</text>
-    <text x="90" y="112" fill="#A855F7" font-size="12" font-weight="600">Burp Suite &amp; OWASP ZAP • 14 Critical CVEs Remediated • 100% Passed</text>
+    <text x="90" y="92" fill="#fafafa" font-size="18" font-weight="800">SecureAudit - Healthcare HIPAA Penetration Audit</text>
+    <text x="90" y="112" fill="#e4e4e7" font-size="12" font-weight="600">Burp Suite &amp; OWASP ZAP • 14 Critical CVEs Remediated • 100% Passed</text>
 
     <!-- Security Scorecard -->
     <rect x="90" y="135" width="180" height="225" rx="12" fill="#080310" stroke="rgba(255,255,255,0.08)"/>
-    <text x="110" y="165" fill="#94A3B8" font-size="10" font-weight="600">AUDIT OUTCOME</text>
+    <text x="110" y="165" fill="#a1a1aa" font-size="10" font-weight="600">AUDIT OUTCOME</text>
     <text x="110" y="198" fill="#10B981" font-size="28" font-weight="800">100%</text>
-    <text x="110" y="220" fill="#F8FAFC" font-size="12" font-weight="700">Compliant</text>
-    <text x="110" y="245" fill="#94A3B8" font-size="10">HIPAA Security Rule</text>
-    <text x="110" y="265" fill="#94A3B8" font-size="10">HITECH Standards</text>
-    <text x="110" y="285" fill="#94A3B8" font-size="10">SOC 2 Type II Ready</text>
+    <text x="110" y="220" fill="#fafafa" font-size="12" font-weight="700">Compliant</text>
+    <text x="110" y="245" fill="#a1a1aa" font-size="10">HIPAA Security Rule</text>
+    <text x="110" y="265" fill="#a1a1aa" font-size="10">HITECH Standards</text>
+    <text x="110" y="285" fill="#a1a1aa" font-size="10">SOC 2 Type II Ready</text>
     <rect x="110" y="315" width="140" height="28" rx="6" fill="#10B981"/>
     <text x="180" y="334" fill="#000000" font-size="10" font-weight="800" text-anchor="middle">PASSED ✓</text>
 
     <!-- Remediation Table -->
     <rect x="290" y="135" width="420" height="225" rx="12" fill="#080310" stroke="rgba(255,255,255,0.08)"/>
-    <text x="310" y="165" fill="#F8FAFC" font-size="12" font-weight="700">Vulnerability Assessment &amp; Patch Matrix</text>
+    <text x="310" y="165" fill="#fafafa" font-size="12" font-weight="700">Vulnerability Assessment &amp; Patch Matrix</text>
 
     <g font-size="11">
       <rect x="310" y="180" width="380" height="34" rx="6" fill="rgba(255,255,255,0.03)"/>
-      <text x="325" y="201" fill="#EF4444">CVE-2024-8192 (Auth Bypass)</text>
+      <text x="325" y="201" fill="#f59e0b">CVE-2024-8192 (Auth Bypass)</text>
       <text x="670" y="201" fill="#10B981" font-weight="700" text-anchor="end">PATCHED ✓</text>
 
       <rect x="310" y="222" width="380" height="34" rx="6" fill="rgba(255,255,255,0.03)"/>
@@ -79,7 +79,7 @@
       <text x="670" y="285" fill="#10B981" font-weight="700" text-anchor="end">RBAC FIXED ✓</text>
 
       <rect x="310" y="306" width="380" height="34" rx="6" fill="rgba(255,255,255,0.03)"/>
-      <text x="325" y="327" fill="#ef4444">Automated CI/CD Vulnerability Gate</text>
+      <text x="325" y="327" fill="#f59e0b">Automated CI/CD Vulnerability Gate</text>
       <text x="670" y="327" fill="#10B981" font-weight="700" text-anchor="end">ACTIVE ✓</text>
     </g>
     

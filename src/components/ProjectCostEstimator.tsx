@@ -224,7 +224,7 @@ export default function ProjectCostEstimator() {
                     onClick={() => setCurrency('INR')}
                     style={{
                       background: currency === 'INR' ? 'var(--accent-cyan)' : 'transparent',
-                      color: currency === 'INR' ? '#ffffff' : 'var(--text-muted)',
+                      color: currency === 'INR' ? '#09090b' : 'var(--text-muted)',
                       border: 'none',
                       borderRadius: 'var(--radius-pill)',
                       padding: '2px 10px',
@@ -240,7 +240,7 @@ export default function ProjectCostEstimator() {
                     onClick={() => setCurrency('USD')}
                     style={{
                       background: currency === 'USD' ? 'var(--accent-cyan)' : 'transparent',
-                      color: currency === 'USD' ? '#ffffff' : 'var(--text-muted)',
+                      color: currency === 'USD' ? '#09090b' : 'var(--text-muted)',
                       border: 'none',
                       borderRadius: 'var(--radius-pill)',
                       padding: '2px 10px',
@@ -256,7 +256,7 @@ export default function ProjectCostEstimator() {
 
               {/* Big Budget Number */}
               <div style={{ marginBottom: '18px' }}>
-                <span className="cost-big-number" style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.4rem, 4vw, 3.2rem)', fontWeight: 800, color: 'var(--accent-cyan)', textShadow: '0 0 25px rgba(239, 68, 68,0.4)', lineHeight: 1 }}>
+                <span className="cost-big-number" style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.4rem, 4vw, 3.2rem)', fontWeight: 800, color: 'var(--accent-cyan)', textShadow: '0 0 25px rgba(245, 158, 11,0.4)', lineHeight: 1 }}>
                   {currency === 'INR' ? `₹${estimatedInr.toLocaleString('en-IN')}` : `$${estimatedUsd.toLocaleString('en-US')}`}
                 </span>
                 <span style={{ display: 'block', fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '6px' }}>
@@ -278,7 +278,7 @@ export default function ProjectCostEstimator() {
                       flex: 1,
                       padding: '6px 10px',
                       borderRadius: 'var(--radius-sm)',
-                      background: timelineSpeed === 'standard' ? 'rgba(239, 68, 68,0.15)' : 'transparent',
+                      background: timelineSpeed === 'standard' ? 'rgba(245, 158, 11,0.15)' : 'transparent',
                       border: `1px solid ${timelineSpeed === 'standard' ? 'var(--accent-cyan)' : 'var(--border-subtle)'}`,
                       color: timelineSpeed === 'standard' ? 'var(--text-main)' : 'var(--text-muted)',
                       fontSize: '0.78rem',

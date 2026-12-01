@@ -141,7 +141,7 @@ export default function Footer() {
             <h3 className="bento-footer-col-title">Ecosystem Pillars</h3>
             <div className="bento-footer-links">
               <Link className="bento-footer-link" href="/services">
-                <span style={{ color: '#ef4444' }}>⚡</span>
+                <span style={{ color: '#f59e0b' }}>⚡</span>
                 <span>ABSS IT Services</span>
               </Link>
               <Link className="bento-footer-link" href="/ecosystem#business-saas">
@@ -157,7 +157,7 @@ export default function Footer() {
                 <span>ABSS HRM (hrm.abssnexus.in)</span>
               </Link>
               <a className="bento-footer-link" href="https://www.intennexus.com" target="_blank" rel="noopener noreferrer">
-                <span style={{ color: '#C084FC' }}>🎓</span>
+                <span style={{ color: '#fbbf24' }}>🎓</span>
                 <span>IntenNexus Talent Hub</span>
               </a>
               <Link className="bento-footer-link" href="/ecosystem" style={{ color: 'var(--accent-cyan)', fontWeight: 600, marginTop: '6px' }}>

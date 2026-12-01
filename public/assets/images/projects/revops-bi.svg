@@ -47,28 +47,28 @@
     <!-- Executive Revenue BI Dashboard -->
     <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(16,185,129,0.3)" filter="url(#cardShadow)"/>
     
-    <text x="90" y="92" fill="#F8FAFC" font-size="18" font-weight="800">RevOps 360 - Executive Revenue Intelligence</text>
+    <text x="90" y="92" fill="#fafafa" font-size="18" font-weight="800">RevOps 360 - Executive Revenue Intelligence</text>
     <text x="90" y="112" fill="#10B981" font-size="12" font-weight="600">Apache Superset + PostgreSQL • Stripe, Ads &amp; CRM Unified Live</text>
 
     <!-- Top KPI Row -->
     <rect x="90" y="135" width="180" height="80" rx="10" fill="#051012" stroke="rgba(255,255,255,0.08)"/>
-    <text x="105" y="158" fill="#94A3B8" font-size="10">ANNUAL RUN RATE</text>
+    <text x="105" y="158" fill="#a1a1aa" font-size="10">ANNUAL RUN RATE</text>
     <text x="105" y="185" fill="#10B981" font-size="22" font-weight="800">$4.82M ARR</text>
-    <text x="105" y="202" fill="#ef4444" font-size="9">↑ 34% YoY Growth</text>
+    <text x="105" y="202" fill="#f59e0b" font-size="9">↑ 34% YoY Growth</text>
 
     <rect x="290" y="135" width="180" height="80" rx="10" fill="#051012" stroke="rgba(255,255,255,0.08)"/>
-    <text x="305" y="158" fill="#94A3B8" font-size="10">CUSTOMER LTV</text>
-    <text x="305" y="185" fill="#F8FAFC" font-size="22" font-weight="800">$18,400</text>
+    <text x="305" y="158" fill="#a1a1aa" font-size="10">CUSTOMER LTV</text>
+    <text x="305" y="185" fill="#fafafa" font-size="22" font-weight="800">$18,400</text>
     <text x="305" y="202" fill="#10B981" font-size="9">LTV:CAC Ratio 4.2x</text>
 
     <rect x="490" y="135" width="220" height="80" rx="10" fill="#051012" stroke="rgba(255,255,255,0.08)"/>
-    <text x="505" y="158" fill="#94A3B8" font-size="10">RECONCILIATION ERROR</text>
-    <text x="505" y="185" fill="#ef4444" font-size="22" font-weight="800">0.00%</text>
-    <text x="505" y="202" fill="#94A3B8" font-size="9">Automated Daily Sync</text>
+    <text x="505" y="158" fill="#a1a1aa" font-size="10">RECONCILIATION ERROR</text>
+    <text x="505" y="185" fill="#f59e0b" font-size="22" font-weight="800">0.00%</text>
+    <text x="505" y="202" fill="#a1a1aa" font-size="9">Automated Daily Sync</text>
 
     <!-- Monthly Bar Chart -->
     <rect x="90" y="235" width="620" height="135" rx="10" fill="#051012" stroke="rgba(255,255,255,0.08)"/>
-    <text x="110" y="260" fill="#F8FAFC" font-size="11" font-weight="700">Monthly Recurring Revenue Trajectory</text>
+    <text x="110" y="260" fill="#fafafa" font-size="11" font-weight="700">Monthly Recurring Revenue Trajectory</text>
 
     <!-- Bars -->
     <g fill="#10B981">
@@ -77,9 +77,9 @@
       <rect x="230" y="280" width="30" height="70" rx="4"/>
       <rect x="280" y="265" width="30" height="85" rx="4"/>
       <rect x="330" y="250" width="30" height="100" rx="4"/>
-      <rect x="380" y="235" width="30" height="115" rx="4" fill="#ef4444"/>
-      <rect x="430" y="225" width="30" height="125" rx="4" fill="#ef4444"/>
-      <rect x="480" y="210" width="30" height="140" rx="4" fill="#ef4444"/>
+      <rect x="380" y="235" width="30" height="115" rx="4" fill="#f59e0b"/>
+      <rect x="430" y="225" width="30" height="125" rx="4" fill="#f59e0b"/>
+      <rect x="480" y="210" width="30" height="140" rx="4" fill="#f59e0b"/>
       <rect x="530" y="200" width="30" height="150" rx="4" fill="#10B981"/>
       <rect x="580" y="185" width="30" height="165" rx="4" fill="#10B981"/>
       <rect x="630" y="170" width="30" height="180" rx="4" fill="#10B981" filter="url(#glowCyan)"/>

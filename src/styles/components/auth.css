@@ -70,9 +70,9 @@
 }
 
 .auth-input:focus {
-  border-color: var(--color-blue, #dc2626);
+  border-color: var(--color-blue, #d97706);
   background: #FFFFFF;
-  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
 }
 
 /* Password Reveal Wrapper */
@@ -106,7 +106,7 @@
 }
 
 .toggle-password-btn:hover {
-  color: #dc2626;
+  color: #d97706;
 }
 
 .toggle-password-btn:active {
@@ -147,10 +147,10 @@
 /* Weak: 0-25% */
 .strength-fill.weak {
   width: 25%;
-  background-color: #EF4444;
+  background-color: #f59e0b;
 }
 .strength-text.weak {
-  color: #EF4444;
+  color: #f59e0b;
 }
 
 /* Fair: 26-75% */
@@ -178,7 +178,7 @@
   font-size: 0.95rem;
   font-weight: 700;
   color: #FFFFFF;
-  background: var(--color-blue, #dc2626);
+  background: var(--color-blue, #d97706);
   border: 1px solid transparent;
   border-radius: 10px;
   cursor: pointer;
@@ -187,8 +187,8 @@
 }
 
 .auth-btn-primary:hover {
-  background: #b91c1c;
-  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.3);
+  background: #b45309;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.3);
 }
 
 .auth-btn-primary:active {

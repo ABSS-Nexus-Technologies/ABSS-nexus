@@ -171,7 +171,7 @@ export default function ProjectReportPage() {
                 paddingTop: "1.25rem",
                 borderTop: "1px solid rgba(255,255,255,0.1)",
                 fontSize: "0.8rem",
-                color: "#64748b",
+                color: "#71717a",
               }}
             >
               <p style={{ margin: "0 0 0.5rem" }}>
@@ -181,7 +181,7 @@ export default function ProjectReportPage() {
                 href="https://abssnexus.in"
                 target="_blank"
                 rel="noreferrer"
-                style={{ color: "#ef4444", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.3rem" }}
+                style={{ color: "#f59e0b", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.3rem" }}
               >
                 abssnexus.in <ExternalLink size={12} />
               </a>
@@ -200,7 +200,7 @@ export default function ProjectReportPage() {
                   <h2 style={{ fontSize: "1.8rem", fontWeight: 800, margin: "0 0 0.5rem" }}>
                     CERTIFICATE OF ORIGINALITY
                   </h2>
-                  <p style={{ fontSize: "0.88rem", letterSpacing: "0.05em", color: "#64748b", textTransform: "uppercase", marginBottom: "1.5rem" }}>
+                  <p style={{ fontSize: "0.88rem", letterSpacing: "0.05em", color: "#71717a", textTransform: "uppercase", marginBottom: "1.5rem" }}>
                     Academic Project Evaluation &amp; Verification
                   </p>
                   <p className="report-body-text" style={{ textAlign: "justify" }}>
@@ -242,12 +242,12 @@ export default function ProjectReportPage() {
                   <div style={{ display: "flex", justifyContent: "space-between", marginTop: "2.5rem", flexWrap: "wrap", gap: "1rem" }}>
                     <div style={{ textAlign: "left" }}>
                       <p style={{ margin: 0, fontWeight: 700 }}>Date: 20th November 2026</p>
-                      <p style={{ margin: 0, color: "#64748b" }}>Place: Jaipur, Rajasthan, India</p>
+                      <p style={{ margin: 0, color: "#71717a" }}>Place: Jaipur, Rajasthan, India</p>
                     </div>
                     <div style={{ textAlign: "right" }}>
                       <div style={{ width: "200px", height: "1px", background: "rgba(255,255,255,0.3)", marginBottom: "0.5rem" }} />
                       <p style={{ margin: 0, fontWeight: 700 }}>Shubham Kumar</p>
-                      <p style={{ margin: 0, color: "#64748b", fontSize: "0.85rem" }}>Lead Systems Architect</p>
+                      <p style={{ margin: 0, color: "#71717a", fontSize: "0.85rem" }}>Lead Systems Architect</p>
                     </div>
                   </div>
                 </div>
@@ -270,22 +270,22 @@ export default function ProjectReportPage() {
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Cpu size={24} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 01: Enterprise IT Services</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
                     16 specialized engineering disciplines spanning high-performance Next.js 16 web applications, custom enterprise software, cloud infrastructure, AI automation, and cybersecurity.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Database size={24} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 02: Business Cloud SaaS</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
                     Modular, cost-effective SaaS products including ABSS ERP, Cloud CRM, and Intelligent HRM suites designed specifically for commercial and operational agility.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Globe size={24} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 03: IntenNexus Talent Hub</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
-                    A dedicated real-world engineering incubator (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>intennexus.com</a>) that mentors developers on live production systems.
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
+                    A dedicated real-world engineering incubator (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>) that mentors developers on live production systems.
                   </p>
                 </div>
               </div>
@@ -360,7 +360,7 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>Pillar 03</strong></td>
                       <td>IntenNexus Talent Hub</td>
-                      <td>Hands-on Production Apprenticeships, Code Review, Career Placement (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>intennexus.com</a>)</td>
+                      <td>Hands-on Production Apprenticeships, Code Review, Career Placement (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>)</td>
                       <td>Engineering Students &amp; Junior Developers</td>
                       <td>Talent Placement &amp; Enterprise Hiring Fees</td>
                     </tr>
@@ -432,7 +432,7 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>FR-07</strong></td>
                       <td>IntenNexus Talent Portal Integration</td>
-                      <td>Seamless cross-origin link orchestration to <a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>www.intennexus.com</a> for student enrollment and syllabus discovery.</td>
+                      <td>Seamless cross-origin link orchestration to <a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>www.intennexus.com</a> for student enrollment and syllabus discovery.</td>
                       <td><span className="report-status-badge badge-success"><CheckCircle size={12} /> Verified</span></td>
                     </tr>
                     <tr>
@@ -450,21 +450,21 @@ export default function ProjectReportPage() {
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Zap size={22} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Sub-Second Latency</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
                     Global Edge Time-to-First-Byte (TTFB) &lt; 50ms across 300+ Cloudflare Anycast edge locations worldwide.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><ShieldCheck size={22} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Zero-Trust Security</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
                     Automated TLS 1.3 encryption, Content Security Policies (CSP), HSTS headers, and DDoS mitigation at layer 7.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><TrendingUp size={22} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>High Availability</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
+                  <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
                     99.98% uptime SLA guaranteed through decentralized edge replication and static pre-rendering.
                   </p>
                 </div>
@@ -487,45 +487,45 @@ export default function ProjectReportPage() {
               <div className="report-diagram-box">
                 <svg className="report-diagram-svg" viewBox="0 0 880 340" fill="none" xmlns="http://www.w3.org/2000/svg">
                   {/* Client Layer */}
-                  <rect x="40" y="110" width="160" height="120" rx="14" fill="#18181b" stroke="#ef4444" strokeWidth="2" />
-                  <text x="120" y="145" textAnchor="middle" fill="#ef4444" fontWeight="bold" fontSize="14">CLIENT LAYER</text>
-                  <text x="120" y="170" textAnchor="middle" fill="#94a3b8" fontSize="11">Next.js 16 Web App</text>
-                  <text x="120" y="190" textAnchor="middle" fill="#94a3b8" fontSize="11">HTML5 Canvas (60 FPS)</text>
-                  <text x="120" y="210" textAnchor="middle" fill="#94a3b8" fontSize="11">Dual-Theme Engine</text>
+                  <rect x="40" y="110" width="160" height="120" rx="14" fill="#18181b" stroke="#f59e0b" strokeWidth="2" />
+                  <text x="120" y="145" textAnchor="middle" fill="#f59e0b" fontWeight="bold" fontSize="14">CLIENT LAYER</text>
+                  <text x="120" y="170" textAnchor="middle" fill="#a1a1aa" fontSize="11">Next.js 16 Web App</text>
+                  <text x="120" y="190" textAnchor="middle" fill="#a1a1aa" fontSize="11">HTML5 Canvas (60 FPS)</text>
+                  <text x="120" y="210" textAnchor="middle" fill="#a1a1aa" fontSize="11">Dual-Theme Engine</text>
 
                   {/* Flow Arrow 1 */}
-                  <path d="M200 170 L280 170" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="6 4" />
-                  <polygon points="280,170 270,165 270,175" fill="#ef4444" />
+                  <path d="M200 170 L280 170" stroke="#f59e0b" strokeWidth="2.5" strokeDasharray="6 4" />
+                  <polygon points="280,170 270,165 270,175" fill="#f59e0b" />
 
                   {/* Edge Layer */}
-                  <rect x="290" y="80" width="220" height="180" rx="16" fill="#18181b" stroke="#f97316" strokeWidth="2" />
-                  <text x="400" y="115" textAnchor="middle" fill="#f97316" fontWeight="bold" fontSize="14">CLOUDFLARE EDGE CDN</text>
-                  <rect x="310" y="135" width="180" height="35" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
-                  <text x="400" y="157" textAnchor="middle" fill="#f8fafc" fontSize="11">50+ Pre-Rendered Static Pages</text>
-                  <rect x="310" y="180" width="180" height="35" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
-                  <text x="400" y="202" textAnchor="middle" fill="#f8fafc" fontSize="11">Edge Caching &amp; Brotli/Gzip</text>
+                  <rect x="290" y="80" width="220" height="180" rx="16" fill="#18181b" stroke="#e4e4e7" strokeWidth="2" />
+                  <text x="400" y="115" textAnchor="middle" fill="#e4e4e7" fontWeight="bold" fontSize="14">CLOUDFLARE EDGE CDN</text>
+                  <rect x="310" y="135" width="180" height="35" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
+                  <text x="400" y="157" textAnchor="middle" fill="#fafafa" fontSize="11">50+ Pre-Rendered Static Pages</text>
+                  <rect x="310" y="180" width="180" height="35" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
+                  <text x="400" y="202" textAnchor="middle" fill="#fafafa" fontSize="11">Edge Caching &amp; Brotli/Gzip</text>
                   <text x="400" y="240" textAnchor="middle" fill="#10b981" fontSize="10">TTFB &lt; 50ms (300+ PoPs)</text>
 
                   {/* Flow Arrow 2 */}
-                  <path d="M510 170 L590 170" stroke="#f97316" strokeWidth="2.5" strokeDasharray="6 4" />
-                  <polygon points="590,170 580,165 580,175" fill="#f97316" />
+                  <path d="M510 170 L590 170" stroke="#e4e4e7" strokeWidth="2.5" strokeDasharray="6 4" />
+                  <polygon points="590,170 580,165 580,175" fill="#e4e4e7" />
 
                   {/* Backend & Ecosystem Services */}
-                  <rect x="600" y="50" width="240" height="240" rx="16" fill="#18181b" stroke="#8b5cf6" strokeWidth="2" />
-                  <text x="720" y="80" textAnchor="middle" fill="#8b5cf6" fontWeight="bold" fontSize="14">ECOSYSTEM SERVICES</text>
+                  <rect x="600" y="50" width="240" height="240" rx="16" fill="#18181b" stroke="#d4d4d8" strokeWidth="2" />
+                  <text x="720" y="80" textAnchor="middle" fill="#d4d4d8" fontWeight="bold" fontSize="14">ECOSYSTEM SERVICES</text>
                   
-                  <rect x="620" y="95" width="200" height="40" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="120" textAnchor="middle" fill="#f8fafc" fontSize="11">Pillar 01: IT Consultation API</text>
+                  <rect x="620" y="95" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
+                  <text x="720" y="120" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 01: IT Consultation API</text>
 
-                  <rect x="620" y="145" width="200" height="40" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="170" textAnchor="middle" fill="#f8fafc" fontSize="11">Pillar 02: Cloud SaaS Modules</text>
+                  <rect x="620" y="145" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
+                  <text x="720" y="170" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 02: Cloud SaaS Modules</text>
 
-                  <rect x="620" y="195" width="200" height="40" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="220" textAnchor="middle" fill="#f8fafc" fontSize="11">Pillar 03: IntenNexus Hub API</text>
+                  <rect x="620" y="195" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
+                  <text x="720" y="220" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 03: IntenNexus Hub API</text>
 
-                  <text x="720" y="265" textAnchor="middle" fill="#94a3b8" fontSize="10">REST API • Resend Email • Razorpay</text>
+                  <text x="720" y="265" textAnchor="middle" fill="#a1a1aa" fontSize="10">REST API • Resend Email • Razorpay</text>
                 </svg>
-                <p style={{ fontSize: "0.85rem", color: "#64748b", margin: "0.75rem 0 0" }}>
+                <p style={{ fontSize: "0.85rem", color: "#71717a", margin: "0.75rem 0 0" }}>
                   Figure 4.1: ABSS Nexus Technologies Global Edge &amp; Microservices Architecture
                 </p>
               </div>
@@ -545,20 +545,20 @@ export default function ProjectReportPage() {
               
               <div className="report-grid-3">
                 <div className="report-mini-card">
-                  <h4 style={{ color: "#ef4444", margin: "0 0 0.5rem" }}>Frontend Framework</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>
+                  <h4 style={{ color: "#f59e0b", margin: "0 0 0.5rem" }}>Frontend Framework</h4>
+                  <p style={{ fontSize: "0.88rem", color: "#d4d4d8" }}>
                     <strong>Next.js 16.4.6</strong> with React 19. Utilizes the App Router paradigm with strict TypeScript typing, static pre-rendering (SSG), and zero-layout-shift modular styling.
                   </p>
                 </div>
                 <div className="report-mini-card">
-                  <h4 style={{ color: "#f97316", margin: "0 0 0.5rem" }}>Graphics &amp; Animation</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>
+                  <h4 style={{ color: "#e4e4e7", margin: "0 0 0.5rem" }}>Graphics &amp; Animation</h4>
+                  <p style={{ fontSize: "0.88rem", color: "#d4d4d8" }}>
                     Hardware-accelerated HTML5 Canvas with custom trigonometric wave equations, interactive particle node attraction, dynamic alpha dampening, and retina display devicePixelRatio scaling.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <h4 style={{ color: "#10b981", margin: "0 0 0.5rem" }}>Deployment &amp; Cloud</h4>
-                  <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>
+                  <p style={{ fontSize: "0.88rem", color: "#d4d4d8" }}>
                     Distributed Cloudflare Pages Anycast edge platform with automatic git-triggered continuous integration and automated static asset optimization.
                   </p>
                 </div>
@@ -599,17 +599,17 @@ export default function ProjectReportPage() {
                 <div className="report-mini-card" style={{ textAlign: "center" }}>
                   <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
                   <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Performance</div>
-                  <div style={{ fontSize: "0.78rem", color: "#64748b" }}>LCP 0.8s • CLS 0.00 • TBT 0ms</div>
+                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>LCP 0.8s • CLS 0.00 • TBT 0ms</div>
                 </div>
                 <div className="report-mini-card" style={{ textAlign: "center" }}>
                   <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
                   <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Accessibility</div>
-                  <div style={{ fontSize: "0.78rem", color: "#64748b" }}>WCAG 2.1 AAA Contrast</div>
+                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>WCAG 2.1 AAA Contrast</div>
                 </div>
                 <div className="report-mini-card" style={{ textAlign: "center" }}>
                   <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
                   <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Best Practices &amp; SEO</div>
-                  <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Modern HTML5 &amp; OpenGraph</div>
+                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>Modern HTML5 &amp; OpenGraph</div>
                 </div>
               </div>
 

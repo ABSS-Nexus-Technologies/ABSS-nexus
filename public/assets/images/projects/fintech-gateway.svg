@@ -45,14 +45,14 @@
 
   
     <!-- Idempotent Webhook Stream -->
-    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(239, 68, 68,0.3)" filter="url(#cardShadow)"/>
+    <rect x="60" y="50" width="680" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(245, 158, 11,0.3)" filter="url(#cardShadow)"/>
     
-    <text x="90" y="92" fill="#F8FAFC" font-size="18" font-weight="800">Fintech Payment Gateway &amp; Reconciliation Engine</text>
-    <text x="90" y="112" fill="#ef4444" font-size="12" font-weight="600">HMAC SHA-256 Webhooks • 0.00% Discrepancy • Sub-30ms Settlement</text>
+    <text x="90" y="92" fill="#fafafa" font-size="18" font-weight="800">Fintech Payment Gateway &amp; Reconciliation Engine</text>
+    <text x="90" y="112" fill="#f59e0b" font-size="12" font-weight="600">HMAC SHA-256 Webhooks • 0.00% Discrepancy • Sub-30ms Settlement</text>
 
     <!-- Left Ledger Stream -->
     <rect x="90" y="135" width="340" height="225" rx="12" fill="#050C12" stroke="rgba(255,255,255,0.08)"/>
-    <text x="110" y="165" fill="#F8FAFC" font-size="12" font-weight="700">Real-Time Idempotent Webhook Stream</text>
+    <text x="110" y="165" fill="#fafafa" font-size="12" font-weight="700">Real-Time Idempotent Webhook Stream</text>
 
     <g font-size="10" class="mono">
       <rect x="105" y="180" width="310" height="36" rx="6" fill="rgba(16,185,129,0.1)"/>
@@ -63,24 +63,24 @@
       <text x="115" y="246" fill="#10B981">POST /webhooks/stripe [200 OK] 18ms</text>
       <text x="390" y="246" fill="#10B981" font-weight="700" text-anchor="end">SETTLED</text>
 
-      <rect x="105" y="268" width="310" height="36" rx="6" fill="rgba(239, 68, 68,0.1)"/>
-      <text x="115" y="290" fill="#ef4444">DUP_KEY_CHECK: evt_994821 [CACHED]</text>
-      <text x="390" y="290" fill="#ef4444" font-weight="700" text-anchor="end">IDEMPOTENT</text>
+      <rect x="105" y="268" width="310" height="36" rx="6" fill="rgba(245, 158, 11,0.1)"/>
+      <text x="115" y="290" fill="#f59e0b">DUP_KEY_CHECK: evt_994821 [CACHED]</text>
+      <text x="390" y="290" fill="#f59e0b" font-weight="700" text-anchor="end">IDEMPOTENT</text>
 
       <rect x="105" y="312" width="310" height="36" rx="6" fill="rgba(255,255,255,0.03)"/>
-      <text x="115" y="334" fill="#94A3B8">POST /webhooks/payout [200 OK] 28ms</text>
+      <text x="115" y="334" fill="#a1a1aa">POST /webhooks/payout [200 OK] 28ms</text>
       <text x="390" y="334" fill="#10B981" font-weight="700" text-anchor="end">VERIFIED</text>
     </g>
 
     <!-- Right Metrics -->
     <rect x="450" y="135" width="260" height="105" rx="10" fill="#050C12" stroke="rgba(255,255,255,0.08)"/>
-    <text x="470" y="165" fill="#94A3B8" font-size="10">DISCREPANCY RATE</text>
+    <text x="470" y="165" fill="#a1a1aa" font-size="10">DISCREPANCY RATE</text>
     <text x="470" y="195" fill="#10B981" font-size="28" font-weight="800">0.00%</text>
-    <text x="470" y="218" fill="#64748B" font-size="11">Dual-entry ledger reconciliation</text>
+    <text x="470" y="218" fill="#71717a" font-size="11">Dual-entry ledger reconciliation</text>
 
     <rect x="450" y="255" width="260" height="105" rx="10" fill="#050C12" stroke="rgba(255,255,255,0.08)"/>
-    <text x="470" y="285" fill="#94A3B8" font-size="10">AUDIT COMPLIANCE</text>
-    <text x="470" y="315" fill="#ef4444" font-size="28" font-weight="800">100% Passed</text>
-    <text x="470" y="338" fill="#64748B" font-size="11">Zero duplicate charge incidents</text>
+    <text x="470" y="285" fill="#a1a1aa" font-size="10">AUDIT COMPLIANCE</text>
+    <text x="470" y="315" fill="#f59e0b" font-size="28" font-weight="800">100% Passed</text>
+    <text x="470" y="338" fill="#71717a" font-size="11">Zero duplicate charge incidents</text>
     
 </svg>

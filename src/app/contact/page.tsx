@@ -168,7 +168,7 @@ export default function ContactPage() {
             className="bento-card"
             style={{
               padding: '36px',
-              border: '1px solid rgba(239, 68, 68, 0.35)',
+              border: '1px solid rgba(245, 158, 11, 0.35)',
               background: 'linear-gradient(145deg, rgba(20, 20, 24, 0.95), rgba(9, 9, 11, 0.95))',
             }}
           >
@@ -194,7 +194,7 @@ export default function ContactPage() {
                     <span>Mon &ndash; Sat: 09:00 &ndash; 19:00 IST</span>
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <span style={{ color: '#a855f7' }}>🛡️</span>
+                    <span style={{ color: '#e4e4e7' }}>🛡️</span>
                     <span>24/7 Critical Uptime Support</span>
                   </div>
                 </div>

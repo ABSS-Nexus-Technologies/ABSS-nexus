@@ -37,9 +37,9 @@ export default function BrandLogosPage() {
             className="bento-badge"
             style={{
               marginBottom: "1rem",
-              background: "rgba(239, 68, 68, 0.12)",
+              background: "rgba(245, 158, 11, 0.12)",
               color: "var(--accent-cyan)",
-              borderColor: "rgba(239, 68, 68, 0.35)",
+              borderColor: "rgba(245, 158, 11, 0.35)",
             }}
           >
             ⚡ Official Brand Assets &amp; Guidelines v2.0
@@ -73,10 +73,10 @@ export default function BrandLogosPage() {
           style={{
             marginBottom: "3.5rem",
             padding: "2.5rem 2rem",
-            background: "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(6, 9, 19, 0.98))",
-            border: "1px solid rgba(239, 68, 68, 0.35)",
+            background: "linear-gradient(135deg, rgba(24, 24, 27, 0.95), rgba(6, 9, 19, 0.98))",
+            border: "1px solid rgba(245, 158, 11, 0.35)",
             borderRadius: "24px",
-            boxShadow: "0 20px 50px rgba(0, 0, 0, 0.4), 0 0 40px rgba(239, 68, 68, 0.15)",
+            boxShadow: "0 20px 50px rgba(0, 0, 0, 0.4), 0 0 40px rgba(245, 158, 11, 0.15)",
           }}
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "12px", marginBottom: "1.75rem" }}>
@@ -97,7 +97,7 @@ export default function BrandLogosPage() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "1.5rem", marginBottom: "2rem" }}>
             {/* Light Mode Preview */}
             <div style={{ background: "#ffffff", borderRadius: "16px", padding: "2.5rem 1.5rem", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "12px", border: "1px solid rgba(0,0,0,0.08)", boxShadow: "0 10px 30px rgba(0,0,0,0.06)" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#64748b" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#71717a" }}>
                 Light Theme Master Lockup
               </span>
               <img
@@ -105,14 +105,14 @@ export default function BrandLogosPage() {
                 alt="ABSS Nexus Technologies Official Logo Light"
                 style={{ width: "100%", maxWidth: "340px", height: "auto", objectFit: "contain" }}
               />
-              <span style={{ fontSize: "0.78rem", color: "#64748b", fontFamily: "var(--font-mono)" }}>
-                Navy #0F172A • Coral #EF4444 • Slate #475569
+              <span style={{ fontSize: "0.78rem", color: "#71717a", fontFamily: "var(--font-mono)" }}>
+                Navy #18181b • Coral #f59e0b • Slate #52525b
               </span>
             </div>
 
             {/* Dark Mode Preview */}
             <div style={{ background: "#111114", borderRadius: "16px", padding: "2.5rem 1.5rem", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "12px", border: "1px solid rgba(255,255,255,0.12)", boxShadow: "0 10px 30px rgba(0,0,0,0.4)" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#94a3b8" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#a1a1aa" }}>
                 Dark Theme Master Lockup
               </span>
               <img
@@ -120,8 +120,8 @@ export default function BrandLogosPage() {
                 alt="ABSS Nexus Technologies Official Logo Dark"
                 style={{ width: "100%", maxWidth: "340px", height: "auto", objectFit: "contain" }}
               />
-              <span style={{ fontSize: "0.78rem", color: "#94a3b8", fontFamily: "var(--font-mono)" }}>
-                White #F8FAFC • Coral #EF4444 • Cool Silver #94A3B8
+              <span style={{ fontSize: "0.78rem", color: "#a1a1aa", fontFamily: "var(--font-mono)" }}>
+                White #fafafa • Coral #f59e0b • Cool Silver #a1a1aa
               </span>
             </div>
           </div>
@@ -172,8 +172,8 @@ export default function BrandLogosPage() {
           style={{
             marginBottom: "3.5rem",
             padding: "2rem",
-            background: "linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(6, 9, 19, 0.95))",
-            border: "1px solid rgba(239, 68, 68, 0.25)",
+            background: "linear-gradient(135deg, rgba(24, 24, 27, 0.8), rgba(6, 9, 19, 0.95))",
+            border: "1px solid rgba(245, 158, 11, 0.25)",
             borderRadius: "24px",
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
@@ -217,7 +217,7 @@ export default function BrandLogosPage() {
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <span className="bento-chip">Titanium Finish</span>
-              <span className="bento-chip">Crimson Coral LED Halo</span>
+              <span className="bento-chip">Champagne Gold LED Halo</span>
               <span className="bento-chip">Executive Stationery</span>
             </div>
           </div>
@@ -254,7 +254,7 @@ export default function BrandLogosPage() {
                   number === 6 ? "var(--accent-cyan)" : "rgba(255, 255, 255, 0.08)",
                 boxShadow:
                   number === 6
-                    ? "0 0 35px -10px rgba(239, 68, 68, 0.35)"
+                    ? "0 0 35px -10px rgba(245, 158, 11, 0.35)"
                     : "none",
               }}
             >
@@ -285,8 +285,8 @@ export default function BrandLogosPage() {
                         fontWeight: 700,
                         padding: "3px 10px",
                         borderRadius: "9999px",
-                        background: "rgba(239, 68, 68, 0.15)",
-                        border: "1px solid rgba(239, 68, 68, 0.4)",
+                        background: "rgba(245, 158, 11, 0.15)",
+                        border: "1px solid rgba(245, 158, 11, 0.4)",
                         color: "var(--accent-cyan)",
                         textTransform: "uppercase",
                       }}
@@ -395,8 +395,8 @@ export default function BrandLogosPage() {
                         textTransform: "uppercase",
                         borderRadius: "6px",
                         textDecoration: "none",
-                        background: "rgba(239, 68, 68, 0.12)",
-                        border: "1px solid rgba(239, 68, 68, 0.3)",
+                        background: "rgba(245, 158, 11, 0.12)",
+                        border: "1px solid rgba(245, 158, 11, 0.3)",
                         color: "var(--accent-cyan)",
                         transition: "all 0.2s ease",
                       }}
@@ -486,9 +486,9 @@ export default function BrandLogosPage() {
                     fontWeight: 700,
                     padding: "3px 10px",
                     borderRadius: "9999px",
-                    background: "rgba(185, 28, 28, 0.2)",
-                    border: "1px solid rgba(185, 28, 28, 0.5)",
-                    color: "#fca5a5",
+                    background: "rgba(180, 83, 9, 0.2)",
+                    border: "1px solid rgba(180, 83, 9, 0.5)",
+                    color: "#fde68a",
                     textTransform: "uppercase",
                   }}
                 >
@@ -530,7 +530,7 @@ export default function BrandLogosPage() {
                   lineHeight: 1.5,
                 }}
               >
-                Official crimson ink seal with curved typography &ldquo;• ABSS NEXUS TECHNOLOGIES •&rdquo; and &ldquo;CORPORATE SEAL • ESTD 2026&rdquo;.
+                Official champagne bronze ink seal with curved typography &ldquo;• ABSS NEXUS TECHNOLOGIES •&rdquo; and &ldquo;CORPORATE SEAL • ESTD 2026&rdquo;.
               </p>
             </div>
 
@@ -553,8 +553,8 @@ export default function BrandLogosPage() {
                   fontWeight: 600,
                   borderRadius: "6px",
                   textDecoration: "none",
-                  background: "rgba(239, 68, 68, 0.12)",
-                  border: "1px solid rgba(239, 68, 68, 0.3)",
+                  background: "rgba(245, 158, 11, 0.12)",
+                  border: "1px solid rgba(245, 158, 11, 0.3)",
                   color: "var(--accent-cyan)",
                 }}
               >
@@ -570,8 +570,8 @@ export default function BrandLogosPage() {
                   fontWeight: 600,
                   borderRadius: "6px",
                   textDecoration: "none",
-                  background: "rgba(239, 68, 68, 0.12)",
-                  border: "1px solid rgba(239, 68, 68, 0.3)",
+                  background: "rgba(245, 158, 11, 0.12)",
+                  border: "1px solid rgba(245, 158, 11, 0.3)",
                   color: "var(--accent-cyan)",
                 }}
               >
@@ -587,8 +587,8 @@ export default function BrandLogosPage() {
                   fontWeight: 600,
                   borderRadius: "6px",
                   textDecoration: "none",
-                  background: "rgba(239, 68, 68, 0.12)",
-                  border: "1px solid rgba(239, 68, 68, 0.3)",
+                  background: "rgba(245, 158, 11, 0.12)",
+                  border: "1px solid rgba(245, 158, 11, 0.3)",
                   color: "var(--accent-cyan)",
                 }}
               >

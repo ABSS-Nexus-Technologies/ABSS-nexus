@@ -8,15 +8,15 @@
   --admin-text-primary: #1D1D1F;
   --admin-text-secondary: #6E6E73;
   --admin-text-tertiary: #86868B;
-  --admin-accent: #dc2626;
-  --admin-accent-hover: #b91c1c;
-  --admin-accent-subtle: rgba(220, 38, 38, 0.08);
+  --admin-accent: #d97706;
+  --admin-accent-hover: #b45309;
+  --admin-accent-subtle: rgba(217, 119, 6, 0.08);
   --admin-success: #10B981;
   --admin-success-subtle: rgba(16, 185, 129, 0.12);
   --admin-warning: #F59E0B;
   --admin-warning-subtle: rgba(245, 158, 11, 0.12);
-  --admin-danger: #EF4444;
-  --admin-danger-subtle: rgba(239, 68, 68, 0.12);
+  --admin-danger: #f59e0b;
+  --admin-danger-subtle: rgba(245, 158, 11, 0.12);
   --admin-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
   --admin-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.06);
   --admin-radius-sm: 8px;
@@ -94,8 +94,8 @@ body.admin-body {
 }
 
 .module-indicator-internship {
-  background: rgba(220, 38, 38, 0.1);
-  color: #dc2626;
+  background: rgba(217, 119, 6, 0.1);
+  color: #d97706;
 }
 
 .module-indicator-company {
@@ -158,14 +158,14 @@ body.admin-body {
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none;
-  background: #FEE2E2;
-  color: #DC2626;
-  border: 1px solid rgba(220, 38, 38, 0.2);
+  background: #fef3c7;
+  color: #d97706;
+  border: 1px solid rgba(217, 119, 6, 0.2);
   transition: all 0.15s ease;
 }
 
 .btn-signout:hover {
-  background: #DC2626;
+  background: #d97706;
   color: #FFFFFF;
 }
 
@@ -245,7 +245,7 @@ body.admin-body {
 }
 
 .icon-wrap-internship {
-  background: rgba(220, 38, 38, 0.1);
+  background: rgba(217, 119, 6, 0.1);
   color: var(--admin-accent);
 }
 
@@ -691,7 +691,7 @@ body.admin-body {
 
 .status-info {
   background: var(--admin-accent-subtle);
-  color: #991b1b;
+  color: #92400e;
 }
 
 .status-neutral {
@@ -701,7 +701,7 @@ body.admin-body {
 
 .status-danger {
   background: var(--admin-danger-subtle);
-  color: #991B1B;
+  color: #92400e;
 }
 
 /* Pagination */
