@@ -168,8 +168,8 @@ export default function ContactPage() {
             className="bento-card"
             style={{
               padding: '36px',
-              border: '1px solid rgba(0, 194, 255, 0.35)',
-              background: 'linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(7, 10, 19, 0.95))',
+              border: '1px solid rgba(239, 68, 68, 0.35)',
+              background: 'linear-gradient(145deg, rgba(20, 20, 24, 0.95), rgba(9, 9, 11, 0.95))',
             }}
           >
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px', alignItems: 'center' }}>

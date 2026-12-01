@@ -7,7 +7,7 @@
     </style>
     <linearGradient id="mainBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0C141F"/>
-      <stop offset="50%" stop-color="#121F2F"/>
+      <stop offset="50%" stop-color="#1a1417"/>
       <stop offset="100%" stop-color="#060A10"/>
     </linearGradient>
     <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -98,7 +98,7 @@
 
       <rect x="420" y="271" width="265" height="34" rx="6" fill="rgba(255,255,255,0.04)"/>
       <text x="435" y="292" fill="#F8FAFC">Hub 03: Bengaluru Logistics</text>
-      <text x="660" y="292" fill="#00D4FF" font-weight="700" text-anchor="end">88% Cap</text>
+      <text x="660" y="292" fill="#ef4444" font-weight="700" text-anchor="end">88% Cap</text>
 
       <rect x="420" y="314" width="265" height="34" rx="6" fill="rgba(255,255,255,0.04)"/>
       <text x="435" y="335" fill="#F8FAFC">Hub 04: Kolkata Port Gateway</text>

@@ -84,7 +84,7 @@ export default async function CaseStudyDetailPage({ params }: WorkPageProps) {
         </div>
       </section>
 
-      <section className="section" style={{ padding: '36px 0', background: 'rgba(0, 102, 204, 0.03)', borderBottom: '1px solid var(--border-subtle)' }}>
+      <section className="section" style={{ padding: '36px 0', background: 'rgba(220, 38, 38, 0.03)', borderBottom: '1px solid var(--border-subtle)' }}>
         <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px', textAlign: 'center' }}>
           {project.impactMetrics.map((m, i) => (
             <div key={i}>

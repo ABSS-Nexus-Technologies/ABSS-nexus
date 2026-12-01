@@ -127,13 +127,13 @@ export default function Header() {
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px' }}>
                   <Link href="/ecosystem#it-services" className="bento-dropdown-card">
                     <div style={{ fontSize: '1.25rem', marginBottom: '6px' }}>⚡</div>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#00D4FF', marginBottom: '4px' }}>IT Services</div>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#ef4444', marginBottom: '4px' }}>IT Services</div>
                     <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', lineHeight: 1.4 }}>16 Engineering disciplines, bespoke web &amp; cloud systems.</div>
                   </Link>
 
                   <Link href="/ecosystem#business-saas" className="bento-dropdown-card">
                     <div style={{ fontSize: '1.25rem', marginBottom: '6px' }}>💼</div>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#38BDF8', marginBottom: '4px' }}>Business SaaS</div>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#fb923c', marginBottom: '4px' }}>Business SaaS</div>
                     <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', lineHeight: 1.4 }}>ABSS ERP, CRM &amp; HRM on free subdomains.</div>
                   </Link>
 

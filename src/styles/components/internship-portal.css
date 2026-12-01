@@ -11,9 +11,9 @@
   --portal-light-text: #1D1D1F;
   --portal-light-muted: #6E6E73;
   --portal-light-border: #D2D2D7;
-  --portal-light-blue: #0066CC;
-  --portal-light-blue-hover: #004FAD;
-  --portal-light-cyan: #0077ED;
+  --portal-light-blue: #dc2626;
+  --portal-light-blue-hover: #991b1b;
+  --portal-light-cyan: #dc2626;
   --portal-light-green: #1B873F;
   --portal-light-gold: #B45309;
 }
@@ -24,14 +24,14 @@
 .btn.btn-glow-cyan,
 .btn.primary,
 a.btn-primary {
-  background: #0066CC !important;
+  background: #dc2626 !important;
   color: #FFFFFF !important;
   font-family: inherit;
   font-weight: 600 !important;
   font-size: 0.95rem !important;
   padding: 12px 24px !important;
   border-radius: 980px !important;
-  border: 1px solid #0066CC !important;
+  border: 1px solid #dc2626 !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -39,7 +39,7 @@ a.btn-primary {
   text-decoration: none !important;
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
-  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.22) !important;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.22) !important;
 }
 
 .btn-primary:hover,
@@ -47,11 +47,11 @@ a.btn-primary {
 .btn.btn-glow-cyan:hover,
 .btn.primary:hover,
 a.btn-primary:hover {
-  background: #004FAD !important;
-  border-color: #004FAD !important;
+  background: #991b1b !important;
+  border-color: #991b1b !important;
   color: #FFFFFF !important;
   transform: translateY(-1px) !important;
-  box-shadow: 0 6px 20px rgba(0, 102, 204, 0.32) !important;
+  box-shadow: 0 6px 20px rgba(220, 38, 38, 0.32) !important;
 }
 
 .btn-secondary,
@@ -85,8 +85,8 @@ a.btn-secondary {
 .btn-apple-secondary:hover,
 a.btn-secondary:hover {
   background: #F5F5F7 !important;
-  border-color: #0066CC !important;
-  color: #0066CC !important;
+  border-color: #dc2626 !important;
+  color: #dc2626 !important;
   transform: translateY(-1px) !important;
 }
 
@@ -148,7 +148,7 @@ a.btn-whatsapp-outline:hover,
   letter-spacing: 0.03em;
   background: #EBF4FF !important;
   color: var(--portal-light-blue) !important;
-  border: 1px solid rgba(0, 102, 204, 0.25) !important;
+  border: 1px solid rgba(220, 38, 38, 0.25) !important;
   margin-bottom: 20px;
 }
 
@@ -235,7 +235,7 @@ a.btn-whatsapp-outline:hover,
 .portal-nav-link.active {
   color: var(--portal-light-blue) !important;
   background: #EBF4FF !important;
-  border-color: rgba(0, 102, 204, 0.25) !important;
+  border-color: rgba(220, 38, 38, 0.25) !important;
 }
 
 /* 4. Clean Alternating Sections (Pure White & Apple Light Gray) */
@@ -298,8 +298,8 @@ a.btn-whatsapp-outline:hover,
 
 .portal-card:hover {
   transform: translateY(-4px) !important;
-  border-color: rgba(0, 102, 204, 0.4) !important;
-  box-shadow: 0 16px 36px rgba(0, 102, 204, 0.08) !important;
+  border-color: rgba(220, 38, 38, 0.4) !important;
+  box-shadow: 0 16px 36px rgba(220, 38, 38, 0.08) !important;
 }
 
 .portal-card-header h3 {
@@ -436,7 +436,7 @@ a.btn-whatsapp-outline:hover,
 
 .pricing-portal-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(0, 102, 204, 0.4);
+  border-color: rgba(220, 38, 38, 0.4);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.06);
 }
 
@@ -452,8 +452,8 @@ a.btn-whatsapp-outline:hover,
 .pricing-portal-card.popular {
   border-color: var(--portal-light-blue) !important;
   border-width: 2px !important;
-  background: #F9FBFF !important;
-  box-shadow: 0 12px 36px rgba(0, 102, 204, 0.12) !important;
+  background: #fff7f7 !important;
+  box-shadow: 0 12px 36px rgba(220, 38, 38, 0.12) !important;
 }
 
 .pricing-popular-tag {
@@ -608,8 +608,8 @@ a.btn-whatsapp-outline:hover,
 }
 
 .curriculum-module:hover {
-  border-color: rgba(0, 102, 204, 0.4) !important;
-  box-shadow: 0 8px 24px rgba(0, 102, 204, 0.06) !important;
+  border-color: rgba(220, 38, 38, 0.4) !important;
+  box-shadow: 0 8px 24px rgba(220, 38, 38, 0.06) !important;
 }
 
 .module-title {

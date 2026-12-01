@@ -7,7 +7,7 @@
     </style>
     <linearGradient id="mainBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#08151D"/>
-      <stop offset="50%" stop-color="#0C202B"/>
+      <stop offset="50%" stop-color="#181214"/>
       <stop offset="100%" stop-color="#040C12"/>
     </linearGradient>
     <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -45,15 +45,15 @@
 
   
     <!-- Clinical Telemedicine Screen -->
-    <rect x="70" y="50" width="660" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(20,184,166,0.3)" filter="url(#cardShadow)"/>
+    <rect x="70" y="50" width="660" height="340" rx="16" fill="url(#glassCard)" stroke="rgba(234, 88, 12,0.3)" filter="url(#cardShadow)"/>
     
     <text x="100" y="92" fill="#F8FAFC" font-size="18" font-weight="800">Apex Telemedicine &amp; Clinical Booking</text>
-    <text x="100" y="112" fill="#14B8A6" font-size="12" font-weight="600">HIPAA-Compliant Patient Portal • Real-Time WebRTC Video</text>
+    <text x="100" y="112" fill="#f97316" font-size="12" font-weight="600">HIPAA-Compliant Patient Portal • Real-Time WebRTC Video</text>
 
     <!-- Doctor Consultation Card -->
     <rect x="100" y="135" width="280" height="225" rx="12" fill="#060C12" stroke="rgba(255,255,255,0.08)"/>
-    <circle cx="150" cy="180" r="28" fill="rgba(20,184,166,0.2)" stroke="#14B8A6" stroke-width="2"/>
-    <text x="150" y="187" fill="#14B8A6" font-size="18" font-weight="800" text-anchor="middle">Dr</text>
+    <circle cx="150" cy="180" r="28" fill="rgba(234, 88, 12,0.2)" stroke="#f97316" stroke-width="2"/>
+    <text x="150" y="187" fill="#f97316" font-size="18" font-weight="800" text-anchor="middle">Dr</text>
     
     <text x="195" y="175" fill="#F8FAFC" font-size="14" font-weight="700">Dr. Sarah V. Rao</text>
     <text x="195" y="193" fill="#94A3B8" font-size="11">Chief Cardiologist</text>
@@ -63,7 +63,7 @@
     <rect x="120" y="235" width="240" height="40" rx="8" fill="rgba(255,255,255,0.03)"/>
     <text x="135" y="259" fill="#94A3B8" font-size="11">Next Slot: 14:30 IST • Confirmed</text>
 
-    <rect x="120" y="290" width="240" height="42" rx="21" fill="#14B8A6"/>
+    <rect x="120" y="290" width="240" height="42" rx="21" fill="#f97316"/>
     <text x="240" y="316" fill="#040C12" font-size="12" font-weight="800" text-anchor="middle">Join Encrypted Consultation →</text>
 
     <!-- Right Side Medical Records & Stats -->
@@ -74,7 +74,7 @@
 
     <rect x="405" y="255" width="300" height="105" rx="10" fill="#060C12" stroke="rgba(255,255,255,0.08)"/>
     <text x="425" y="285" fill="#94A3B8" font-size="10" font-weight="600">BOOKING VELOCITY</text>
-    <text x="425" y="315" fill="#00D4FF" font-size="24" font-weight="800">&lt;45 Seconds</text>
+    <text x="425" y="315" fill="#ef4444" font-size="24" font-weight="800">&lt;45 Seconds</text>
     <text x="425" y="338" fill="#64748B" font-size="11">Average patient self-scheduling time</text>
     
 </svg>

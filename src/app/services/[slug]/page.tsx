@@ -160,7 +160,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   border: '1px solid var(--border-subtle)',
                 }}
               >
-                <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: 'rgba(0, 102, 204, 0.08)', color: 'var(--color-blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, marginBottom: '14px' }}>
+                <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: 'rgba(220, 38, 38, 0.08)', color: 'var(--color-blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, marginBottom: '14px' }}>
                   0{i + 1}
                 </div>
                 <h3 style={{ fontSize: '1.15rem', marginBottom: '8px', color: 'var(--color-near-black)' }}>{c.title}</h3>

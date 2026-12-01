@@ -135,7 +135,7 @@ export default function AboutPage() {
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '24px' }}>
                   {['Next.js 16', 'TypeScript', 'React Native', 'AWS / Cloudflare', 'OWASP WAF'].map((tag) => (
-                    <span key={tag} style={{ fontSize: '0.78rem', padding: '3px 8px', borderRadius: '4px', background: 'rgba(0, 194, 255, 0.1)', color: 'var(--accent-cyan)', fontWeight: 600 }}>
+                    <span key={tag} style={{ fontSize: '0.78rem', padding: '3px 8px', borderRadius: '4px', background: 'rgba(239, 68, 68, 0.1)', color: 'var(--accent-cyan)', fontWeight: 600 }}>
                       {tag}
                     </span>
                   ))}
@@ -224,8 +224,8 @@ export default function AboutPage() {
             className="bento-card"
             style={{
               padding: 'clamp(24px, 4vw, 44px)',
-              border: '1px solid rgba(0, 194, 255, 0.4)',
-              boxShadow: '0 20px 60px rgba(0, 194, 255, 0.12)',
+              border: '1px solid rgba(239, 68, 68, 0.4)',
+              boxShadow: '0 20px 60px rgba(239, 68, 68, 0.12)',
               position: 'relative',
               overflow: 'hidden',
             }}
@@ -241,9 +241,9 @@ export default function AboutPage() {
                     margin: '0 auto',
                     borderRadius: '24px',
                     padding: '36px 20px',
-                    border: '2px solid rgba(0, 194, 255, 0.45)',
-                    boxShadow: '0 16px 45px rgba(0, 194, 255, 0.2)',
-                    background: 'linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(7, 10, 19, 0.95))',
+                    border: '2px solid rgba(239, 68, 68, 0.45)',
+                    boxShadow: '0 16px 45px rgba(239, 68, 68, 0.2)',
+                    background: 'linear-gradient(145deg, rgba(20, 20, 24, 0.95), rgba(9, 9, 11, 0.95))',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
@@ -255,8 +255,8 @@ export default function AboutPage() {
                       width: '110px',
                       height: '110px',
                       borderRadius: '50%',
-                      background: 'linear-gradient(135deg, rgba(0, 194, 255, 0.25), rgba(168, 85, 247, 0.25))',
-                      border: '2px solid rgba(0, 194, 255, 0.6)',
+                      background: 'linear-gradient(135deg, rgba(239, 68, 68, 0.25), rgba(168, 85, 247, 0.25))',
+                      border: '2px solid rgba(239, 68, 68, 0.6)',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -264,7 +264,7 @@ export default function AboutPage() {
                       fontSize: '2.5rem',
                       fontWeight: 800,
                       color: 'var(--accent-cyan)',
-                      boxShadow: '0 0 35px rgba(0, 194, 255, 0.35)',
+                      boxShadow: '0 0 35px rgba(239, 68, 68, 0.35)',
                       marginBottom: '18px',
                     }}
                   >
@@ -427,7 +427,7 @@ export default function AboutPage() {
                   borderRadius: '14px',
                   overflow: 'hidden',
                   flexShrink: 0,
-                  border: '1px solid rgba(0, 194, 255, 0.3)',
+                  border: '1px solid rgba(239, 68, 68, 0.3)',
                   background: 'var(--bg-card)',
                 }}
               >
@@ -503,7 +503,7 @@ export default function AboutPage() {
             style={{
               padding: '32px 36px',
               border: '1px solid rgba(16, 185, 129, 0.35)',
-              background: 'linear-gradient(145deg, rgba(16, 185, 129, 0.05) 0%, rgba(0, 194, 255, 0.03) 100%)',
+              background: 'linear-gradient(145deg, rgba(16, 185, 129, 0.05) 0%, rgba(239, 68, 68, 0.03) 100%)',
             }}
           >
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '28px', alignItems: 'center' }}>
@@ -528,8 +528,8 @@ export default function AboutPage() {
                 </div>
                 <div
                   style={{
-                    background: 'rgba(0, 194, 255, 0.08)',
-                    border: '1px solid rgba(0, 194, 255, 0.25)',
+                    background: 'rgba(239, 68, 68, 0.08)',
+                    border: '1px solid rgba(239, 68, 68, 0.25)',
                     padding: '10px 14px',
                     borderRadius: '12px',
                     display: 'flex',

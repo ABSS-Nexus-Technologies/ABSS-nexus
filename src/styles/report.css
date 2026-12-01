@@ -37,18 +37,18 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: rgba(0, 212, 255, 0.12);
-  color: #00c2ff;
-  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.35);
   margin-bottom: 1.25rem;
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.15);
 }
 
 [data-theme="light"] .report-badge {
-  background: rgba(0, 102, 204, 0.08);
-  color: #0066cc;
-  border-color: rgba(0, 102, 204, 0.25);
-  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.1);
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.25);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.1);
 }
 
 .report-main-title {
@@ -145,15 +145,15 @@
 }
 
 .report-btn-primary {
-  background: linear-gradient(135deg, #00d4ff, #0066cc);
+  background: linear-gradient(135deg, #ef4444, #dc2626);
   color: #ffffff;
   border: none;
-  box-shadow: 0 4px 20px rgba(0, 102, 204, 0.35);
+  box-shadow: 0 4px 20px rgba(220, 38, 38, 0.35);
 }
 
 .report-btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(0, 212, 255, 0.45);
+  box-shadow: 0 8px 30px rgba(239, 68, 68, 0.45);
 }
 
 .report-btn-secondary {
@@ -165,20 +165,20 @@
 
 [data-theme="light"] .report-btn-secondary {
   background: #ffffff;
-  color: #1e293b;
+  color: #18181b;
   border-color: #cbd5e1;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .report-btn-secondary:hover {
   background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(0, 212, 255, 0.5);
+  border-color: rgba(239, 68, 68, 0.5);
   transform: translateY(-2px);
 }
 
 [data-theme="light"] .report-btn-secondary:hover {
   background: #f8fafc;
-  border-color: #0066cc;
+  border-color: #dc2626;
 }
 
 /* Two-Column Layout */
@@ -219,7 +219,7 @@
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #00c2ff;
+  color: #ef4444;
   font-weight: 700;
   margin-bottom: 1rem;
   display: flex;
@@ -228,7 +228,7 @@
 }
 
 [data-theme="light"] .report-sidebar-title {
-  color: #0066cc;
+  color: #dc2626;
 }
 
 .report-nav-list {
@@ -259,15 +259,15 @@
 
 .report-nav-item a:hover,
 .report-nav-item.active a {
-  background: rgba(0, 212, 255, 0.12);
-  color: #00c2ff;
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
   font-weight: 600;
 }
 
 [data-theme="light"] .report-nav-item a:hover,
 [data-theme="light"] .report-nav-item.active a {
-  background: rgba(0, 102, 204, 0.08);
-  color: #0066cc;
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
 }
 
 .report-nav-chapter-num {
@@ -314,7 +314,7 @@
 .report-chapter-eyebrow {
   font-family: var(--font-jetbrains-mono, monospace);
   font-size: 0.85rem;
-  color: #00c2ff;
+  color: #ef4444;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -323,7 +323,7 @@
 }
 
 [data-theme="light"] .report-chapter-eyebrow {
-  color: #0066cc;
+  color: #dc2626;
 }
 
 .report-chapter-title {
@@ -340,17 +340,17 @@
 
 /* Formal Document Frames (Cover, Certificate, Declaration) */
 .report-formal-frame {
-  border: 2px solid rgba(0, 212, 255, 0.3);
+  border: 2px solid rgba(239, 68, 68, 0.3);
   border-radius: 20px;
   padding: clamp(2rem, 4vw, 3.5rem);
   position: relative;
-  background: radial-gradient(circle at top right, rgba(0, 212, 255, 0.05), transparent 70%),
+  background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.05), transparent 70%),
               rgba(15, 23, 42, 0.65);
 }
 
 [data-theme="light"] .report-formal-frame {
-  border-color: rgba(0, 102, 204, 0.25);
-  background: radial-gradient(circle at top right, rgba(0, 102, 204, 0.03), transparent 70%),
+  border-color: rgba(220, 38, 38, 0.25);
+  background: radial-gradient(circle at top right, rgba(220, 38, 38, 0.03), transparent 70%),
               #ffffff;
 }
 
@@ -437,16 +437,16 @@
 .report-callout {
   padding: 1.25rem 1.5rem;
   border-radius: 14px;
-  background: rgba(0, 212, 255, 0.08);
-  border-left: 4px solid #00d4ff;
+  background: rgba(239, 68, 68, 0.08);
+  border-left: 4px solid #ef4444;
   margin-block: 1.75rem;
   color: #e2e8f0;
 }
 
 [data-theme="light"] .report-callout {
-  background: rgba(0, 102, 204, 0.05);
-  border-left-color: #0066cc;
-  color: #1e293b;
+  background: rgba(220, 38, 38, 0.05);
+  border-left-color: #dc2626;
+  color: #18181b;
 }
 
 /* Feature & Architecture Grid */
@@ -471,7 +471,7 @@
 }
 
 .report-mini-card:hover {
-  border-color: rgba(0, 212, 255, 0.4);
+  border-color: rgba(239, 68, 68, 0.4);
   transform: translateY(-2px);
 }
 
@@ -479,8 +479,8 @@
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  background: rgba(0, 212, 255, 0.15);
-  color: #00d4ff;
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -489,8 +489,8 @@
 }
 
 [data-theme="light"] .report-mini-card-icon {
-  background: rgba(0, 102, 204, 0.1);
-  color: #0066cc;
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
 }
 
 /* Data Tables */
@@ -516,14 +516,14 @@
   background: rgba(15, 23, 42, 0.9);
   padding: 0.9rem 1.2rem;
   font-weight: 700;
-  color: #00c2ff;
+  color: #ef4444;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   white-space: nowrap;
 }
 
 [data-theme="light"] .report-table th {
   background: #f1f5f9;
-  color: #0066cc;
+  color: #dc2626;
   border-bottom-color: #cbd5e1;
 }
 
@@ -564,15 +564,15 @@
 }
 
 .badge-info {
-  background: rgba(0, 212, 255, 0.15);
-  color: #00d4ff;
-  border: 1px solid rgba(0, 212, 255, 0.3);
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
 /* Architecture Diagrams */
 .report-diagram-box {
   background: rgba(11, 15, 26, 0.9);
-  border: 1px solid rgba(0, 212, 255, 0.25);
+  border: 1px solid rgba(239, 68, 68, 0.25);
   border-radius: 18px;
   padding: 2rem;
   margin-block: 2rem;
@@ -592,21 +592,21 @@
 
 /* Code Snippet Box */
 .report-code-block {
-  background: #090d16;
+  background: #111114;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 1.25rem 1.5rem;
   overflow-x: auto;
   font-family: var(--font-jetbrains-mono, monospace);
   font-size: 0.86rem;
-  color: #38bdf8;
+  color: #fb923c;
   line-height: 1.6;
   margin-block: 1.5rem;
 }
 
 [data-theme="light"] .report-code-block {
   background: #0f172a;
-  color: #7dd3fc;
+  color: #fca5a5;
 }
 
 /* ==========================================================================
@@ -682,7 +682,7 @@
   .report-body-text,
   .report-subtitle,
   .report-meta-value {
-    color: #1e293b !important;
+    color: #18181b !important;
   }
 
   .report-table th {

@@ -57,9 +57,9 @@ export default function MetaHeroShowcase() {
             cursor: 'pointer',
             border: 'none',
             transition: 'all 0.25s cubic-bezier(0.16, 1, 0.3, 1)',
-            background: activeTab === 'services' ? 'linear-gradient(135deg, #0064e0, #00d4ff)' : 'transparent',
+            background: activeTab === 'services' ? 'linear-gradient(135deg, #dc2626, #ef4444)' : 'transparent',
             color: activeTab === 'services' ? '#ffffff' : 'var(--text-muted)',
-            boxShadow: activeTab === 'services' ? '0 4px 18px rgba(0, 100, 224, 0.4)' : 'none',
+            boxShadow: activeTab === 'services' ? '0 4px 18px rgba(220, 38, 38, 0.4)' : 'none',
           }}
         >
           <Cpu size={16} />
@@ -81,7 +81,7 @@ export default function MetaHeroShowcase() {
             cursor: 'pointer',
             border: 'none',
             transition: 'all 0.25s cubic-bezier(0.16, 1, 0.3, 1)',
-            background: activeTab === 'saas' ? 'linear-gradient(135deg, #8b5cf6, #3b82f6)' : 'transparent',
+            background: activeTab === 'saas' ? 'linear-gradient(135deg, #8b5cf6, #f97316)' : 'transparent',
             color: activeTab === 'saas' ? '#ffffff' : 'var(--text-muted)',
             boxShadow: activeTab === 'saas' ? '0 4px 18px rgba(139, 92, 246, 0.4)' : 'none',
           }}
@@ -141,7 +141,7 @@ export default function MetaHeroShowcase() {
             height: '320px',
             background:
               activeTab === 'services'
-                ? 'radial-gradient(circle, rgba(0, 212, 255, 0.15) 0%, transparent 70%)'
+                ? 'radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%)'
                 : activeTab === 'saas'
                 ? 'radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%)'
                 : 'radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%)',
@@ -153,7 +153,7 @@ export default function MetaHeroShowcase() {
         {activeTab === 'services' && (
           <div className="meta-tab-content" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '32px', alignItems: 'center' }}>
             <div>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '4px 12px', borderRadius: '999px', background: 'rgba(0, 100, 224, 0.12)', color: '#0064e0', fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '14px' }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '4px 12px', borderRadius: '999px', background: 'rgba(220, 38, 38, 0.12)', color: '#dc2626', fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '14px' }}>
                 <Activity size={14} /> Next-Gen Enterprise Engineering
               </div>
               <h3 style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 800, margin: '0 0 14px', color: 'var(--text-main)', lineHeight: 1.2 }}>
@@ -204,10 +204,10 @@ export default function MetaHeroShowcase() {
             {/* Simulated Live Architecture Terminal Mockup */}
             <div
               style={{
-                background: '#090d16',
+                background: '#111114',
                 borderRadius: '24px',
                 padding: '24px',
-                border: '1px solid rgba(0, 212, 255, 0.25)',
+                border: '1px solid rgba(239, 68, 68, 0.25)',
                 boxShadow: '0 20px 50px rgba(0, 0, 0, 0.4)',
                 fontFamily: 'var(--font-mono)',
               }}
@@ -220,13 +220,13 @@ export default function MetaHeroShowcase() {
                 </div>
                 <span style={{ fontSize: '0.74rem', color: '#64748b' }}>edge-telemetry.abssnexus.in</span>
               </div>
-              <div style={{ fontSize: '0.82rem', lineHeight: 1.7, color: '#38bdf8' }}>
+              <div style={{ fontSize: '0.82rem', lineHeight: 1.7, color: '#fb923c' }}>
                 <p style={{ margin: '0 0 6px', color: '#10b981' }}>✓ 300+ Edge Nodes Operational</p>
                 <p style={{ margin: '0 0 6px' }}>&gt; Route: /services/website-development</p>
                 <p style={{ margin: '0 0 6px' }}>&gt; Build Target: Next.js 16.4.6 (Turbopack)</p>
                 <p style={{ margin: '0 0 6px' }}>&gt; Core Web Vitals: LCP 0.8s | CLS 0.00 | FID 0ms</p>
                 <p style={{ margin: '0 0 6px', color: '#f59e0b' }}>&gt; Global Anycast Ping: 18ms (Jaipur &bull; Mumbai &bull; US-East)</p>
-                <div style={{ marginTop: '14px', padding: '10px 14px', borderRadius: '10px', background: 'rgba(0, 212, 255, 0.1)', color: '#00d4ff', fontSize: '0.78rem' }}>
+                <div style={{ marginTop: '14px', padding: '10px 14px', borderRadius: '10px', background: 'rgba(239, 68, 68, 0.1)', color: '#ef4444', fontSize: '0.78rem' }}>
                   ⚡ All 50+ Static Pages Synchronized with 100/100 Lighthouse Benchmark
                 </div>
               </div>
@@ -271,7 +271,7 @@ export default function MetaHeroShowcase() {
                 <Link
                   href="/pricing"
                   className="bento-btn-primary"
-                  style={{ padding: '12px 26px', fontSize: '0.92rem', background: 'linear-gradient(135deg, #8b5cf6, #3b82f6)' }}
+                  style={{ padding: '12px 26px', fontSize: '0.92rem', background: 'linear-gradient(135deg, #8b5cf6, #f97316)' }}
                 >
                   <span>View SaaS Packages</span>
                   <ArrowRight size={16} />
@@ -313,7 +313,7 @@ export default function MetaHeroShowcase() {
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 14px', borderRadius: '12px', background: 'rgba(255, 255, 255, 0.04)', fontSize: '0.85rem' }}>
                   <span>CRM Lead Conversion</span>
-                  <span style={{ color: '#38bdf8', fontWeight: 700 }}>38.4% Close Rate</span>
+                  <span style={{ color: '#fb923c', fontWeight: 700 }}>38.4% Close Rate</span>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 14px', borderRadius: '12px', background: 'rgba(255, 255, 255, 0.04)', fontSize: '0.85rem' }}>
                   <span>Automated GST Invoices</span>

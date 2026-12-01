@@ -79,7 +79,7 @@
       <text x="670" y="285" fill="#10B981" font-weight="700" text-anchor="end">RBAC FIXED ✓</text>
 
       <rect x="310" y="306" width="380" height="34" rx="6" fill="rgba(255,255,255,0.03)"/>
-      <text x="325" y="327" fill="#00D4FF">Automated CI/CD Vulnerability Gate</text>
+      <text x="325" y="327" fill="#ef4444">Automated CI/CD Vulnerability Gate</text>
       <text x="670" y="327" fill="#10B981" font-weight="700" text-anchor="end">ACTIVE ✓</text>
     </g>
     

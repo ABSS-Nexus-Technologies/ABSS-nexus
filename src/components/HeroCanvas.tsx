@@ -47,12 +47,12 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
     switch (variant) {
       case 'services':
         return {
-          primary: 'rgba(0, 229, 255, ',
-          secondary: 'rgba(56, 189, 248, ',
-          line: 'rgba(0, 229, 255, ',
-          mouseLine: 'rgba(56, 189, 248, ',
-          shadowPrimary: '#00E5FF',
-          shadowSecondary: '#38BDF8',
+          primary: 'rgba(248, 113, 113, ',
+          secondary: 'rgba(249, 115, 22, ',
+          line: 'rgba(248, 113, 113, ',
+          mouseLine: 'rgba(249, 115, 22, ',
+          shadowPrimary: '#f87171',
+          shadowSecondary: '#fb923c',
         };
       case 'pricing':
         return {
@@ -75,11 +75,11 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
       case 'contact':
         return {
           primary: 'rgba(244, 63, 94, ',
-          secondary: 'rgba(0, 212, 255, ',
+          secondary: 'rgba(239, 68, 68, ',
           line: 'rgba(244, 63, 94, ',
-          mouseLine: 'rgba(0, 212, 255, ',
+          mouseLine: 'rgba(239, 68, 68, ',
           shadowPrimary: '#F43F5E',
-          shadowSecondary: '#00D4FF',
+          shadowSecondary: '#ef4444',
         };
       case 'ecosystem':
         return {
@@ -92,38 +92,38 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
         };
       case 'work':
         return {
-          primary: 'rgba(99, 102, 241, ',
-          secondary: 'rgba(20, 184, 166, ',
-          line: 'rgba(99, 102, 241, ',
-          mouseLine: 'rgba(20, 184, 166, ',
-          shadowPrimary: '#6366F1',
-          shadowSecondary: '#14B8A6',
+          primary: 'rgba(244, 63, 94, ',
+          secondary: 'rgba(234, 88, 12, ',
+          line: 'rgba(244, 63, 94, ',
+          mouseLine: 'rgba(234, 88, 12, ',
+          shadowPrimary: '#f43f5e',
+          shadowSecondary: '#f97316',
         };
       case 'solutions':
         return {
-          primary: 'rgba(59, 130, 246, ',
+          primary: 'rgba(249, 115, 22, ',
           secondary: 'rgba(147, 51, 234, ',
-          line: 'rgba(59, 130, 246, ',
+          line: 'rgba(249, 115, 22, ',
           mouseLine: 'rgba(147, 51, 234, ',
-          shadowPrimary: '#3B82F6',
+          shadowPrimary: '#f97316',
           shadowSecondary: '#9333EA',
         };
       case 'industries':
         return {
-          primary: 'rgba(45, 212, 191, ',
-          secondary: 'rgba(59, 130, 246, ',
-          line: 'rgba(45, 212, 191, ',
-          mouseLine: 'rgba(59, 130, 246, ',
-          shadowPrimary: '#2DD4BF',
-          shadowSecondary: '#3B82F6',
+          primary: 'rgba(249, 115, 22, ',
+          secondary: 'rgba(249, 115, 22, ',
+          line: 'rgba(249, 115, 22, ',
+          mouseLine: 'rgba(249, 115, 22, ',
+          shadowPrimary: '#fb923c',
+          shadowSecondary: '#f97316',
         };
       case 'blog':
         return {
-          primary: 'rgba(56, 189, 248, ',
+          primary: 'rgba(249, 115, 22, ',
           secondary: 'rgba(251, 146, 60, ',
-          line: 'rgba(56, 189, 248, ',
+          line: 'rgba(249, 115, 22, ',
           mouseLine: 'rgba(251, 146, 60, ',
-          shadowPrimary: '#38BDF8',
+          shadowPrimary: '#fb923c',
           shadowSecondary: '#FB923C',
         };
       case 'careers':
@@ -137,39 +137,39 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
         };
       case 'brand':
         return {
-          primary: 'rgba(0, 212, 255, ',
-          secondary: 'rgba(59, 130, 246, ',
-          line: 'rgba(0, 212, 255, ',
-          mouseLine: 'rgba(59, 130, 246, ',
-          shadowPrimary: '#00D4FF',
-          shadowSecondary: '#3B82F6',
+          primary: 'rgba(239, 68, 68, ',
+          secondary: 'rgba(249, 115, 22, ',
+          line: 'rgba(239, 68, 68, ',
+          mouseLine: 'rgba(249, 115, 22, ',
+          shadowPrimary: '#ef4444',
+          shadowSecondary: '#f97316',
         };
       case 'legal':
         return {
           primary: 'rgba(148, 163, 184, ',
-          secondary: 'rgba(56, 189, 248, ',
+          secondary: 'rgba(249, 115, 22, ',
           line: 'rgba(148, 163, 184, ',
-          mouseLine: 'rgba(56, 189, 248, ',
+          mouseLine: 'rgba(249, 115, 22, ',
           shadowPrimary: '#94A3B8',
-          shadowSecondary: '#38BDF8',
+          shadowSecondary: '#fb923c',
         };
       case 'faq':
         return {
-          primary: 'rgba(14, 165, 233, ',
-          secondary: 'rgba(129, 140, 248, ',
-          line: 'rgba(14, 165, 233, ',
-          mouseLine: 'rgba(129, 140, 248, ',
-          shadowPrimary: '#0EA5E9',
-          shadowSecondary: '#818CF8',
+          primary: 'rgba(239, 68, 68, ',
+          secondary: 'rgba(251, 146, 60, ',
+          line: 'rgba(239, 68, 68, ',
+          mouseLine: 'rgba(251, 146, 60, ',
+          shadowPrimary: '#ef4444',
+          shadowSecondary: '#fb923c',
         };
       case 'home':
       default:
         return {
-          primary: 'rgba(0, 212, 255, ',
+          primary: 'rgba(239, 68, 68, ',
           secondary: 'rgba(168, 85, 247, ',
-          line: 'rgba(0, 212, 255, ',
+          line: 'rgba(239, 68, 68, ',
           mouseLine: 'rgba(168, 85, 247, ',
-          shadowPrimary: '#00D4FF',
+          shadowPrimary: '#ef4444',
           shadowSecondary: '#A855F7',
         };
     }
@@ -179,21 +179,21 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
   switch (variant) {
     case 'services':
       return {
-        primary: 'rgba(2, 132, 199, ',
-        secondary: 'rgba(14, 165, 233, ',
-        line: 'rgba(2, 132, 199, ',
-        mouseLine: 'rgba(14, 165, 233, ',
-        shadowPrimary: '#0284C7',
-        shadowSecondary: '#0EA5E9',
+        primary: 'rgba(220, 38, 38, ',
+        secondary: 'rgba(239, 68, 68, ',
+        line: 'rgba(220, 38, 38, ',
+        mouseLine: 'rgba(239, 68, 68, ',
+        shadowPrimary: '#dc2626',
+        shadowSecondary: '#ef4444',
       };
     case 'pricing':
       return {
         primary: 'rgba(5, 150, 105, ',
-        secondary: 'rgba(13, 148, 136, ',
+        secondary: 'rgba(234, 88, 12, ',
         line: 'rgba(5, 150, 105, ',
-        mouseLine: 'rgba(13, 148, 136, ',
+        mouseLine: 'rgba(234, 88, 12, ',
         shadowPrimary: '#059669',
-        shadowSecondary: '#0D9488',
+        shadowSecondary: '#ea580c',
       };
     case 'about':
       return {
@@ -207,11 +207,11 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
     case 'contact':
       return {
         primary: 'rgba(225, 29, 72, ',
-        secondary: 'rgba(2, 132, 199, ',
+        secondary: 'rgba(220, 38, 38, ',
         line: 'rgba(225, 29, 72, ',
-        mouseLine: 'rgba(2, 132, 199, ',
+        mouseLine: 'rgba(220, 38, 38, ',
         shadowPrimary: '#E11D48',
-        shadowSecondary: '#0284C7',
+        shadowSecondary: '#dc2626',
       };
     case 'ecosystem':
       return {
@@ -224,38 +224,38 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
       };
     case 'work':
       return {
-        primary: 'rgba(67, 56, 202, ',
-        secondary: 'rgba(13, 148, 136, ',
-        line: 'rgba(67, 56, 202, ',
-        mouseLine: 'rgba(13, 148, 136, ',
-        shadowPrimary: '#4338CA',
-        shadowSecondary: '#0D9488',
+        primary: 'rgba(225, 29, 72, ',
+        secondary: 'rgba(234, 88, 12, ',
+        line: 'rgba(225, 29, 72, ',
+        mouseLine: 'rgba(234, 88, 12, ',
+        shadowPrimary: '#be123c',
+        shadowSecondary: '#ea580c',
       };
     case 'solutions':
       return {
-        primary: 'rgba(37, 99, 235, ',
+        primary: 'rgba(220, 38, 38, ',
         secondary: 'rgba(124, 58, 237, ',
-        line: 'rgba(37, 99, 235, ',
+        line: 'rgba(220, 38, 38, ',
         mouseLine: 'rgba(124, 58, 237, ',
-        shadowPrimary: '#2563EB',
+        shadowPrimary: '#dc2626',
         shadowSecondary: '#7C3AED',
       };
     case 'industries':
       return {
-        primary: 'rgba(15, 118, 110, ',
-        secondary: 'rgba(29, 78, 216, ',
-        line: 'rgba(15, 118, 110, ',
-        mouseLine: 'rgba(29, 78, 216, ',
-        shadowPrimary: '#0F766E',
-        shadowSecondary: '#1D4ED8',
+        primary: 'rgba(194, 65, 12, ',
+        secondary: 'rgba(185, 28, 28, ',
+        line: 'rgba(194, 65, 12, ',
+        mouseLine: 'rgba(185, 28, 28, ',
+        shadowPrimary: '#c2410c',
+        shadowSecondary: '#b91c1c',
       };
     case 'blog':
       return {
-        primary: 'rgba(2, 132, 199, ',
+        primary: 'rgba(220, 38, 38, ',
         secondary: 'rgba(234, 88, 12, ',
-        line: 'rgba(2, 132, 199, ',
+        line: 'rgba(220, 38, 38, ',
         mouseLine: 'rgba(234, 88, 12, ',
-        shadowPrimary: '#0284C7',
+        shadowPrimary: '#dc2626',
         shadowSecondary: '#EA580C',
       };
     case 'careers':
@@ -269,39 +269,39 @@ function getVariantPalette(variant: HeroVariant, isDark: boolean): Palette {
       };
     case 'brand':
       return {
-        primary: 'rgba(2, 132, 199, ',
-        secondary: 'rgba(30, 58, 138, ',
-        line: 'rgba(2, 132, 199, ',
-        mouseLine: 'rgba(30, 58, 138, ',
-        shadowPrimary: '#0284C7',
-        shadowSecondary: '#1E3A8A',
+        primary: 'rgba(220, 38, 38, ',
+        secondary: 'rgba(185, 28, 28, ',
+        line: 'rgba(220, 38, 38, ',
+        mouseLine: 'rgba(185, 28, 28, ',
+        shadowPrimary: '#dc2626',
+        shadowSecondary: '#7f1d1d',
       };
     case 'legal':
       return {
         primary: 'rgba(71, 85, 105, ',
-        secondary: 'rgba(2, 132, 199, ',
+        secondary: 'rgba(220, 38, 38, ',
         line: 'rgba(71, 85, 105, ',
-        mouseLine: 'rgba(2, 132, 199, ',
+        mouseLine: 'rgba(220, 38, 38, ',
         shadowPrimary: '#475569',
-        shadowSecondary: '#0284C7',
+        shadowSecondary: '#dc2626',
       };
     case 'faq':
       return {
-        primary: 'rgba(2, 132, 199, ',
-        secondary: 'rgba(79, 70, 229, ',
-        line: 'rgba(2, 132, 199, ',
-        mouseLine: 'rgba(79, 70, 229, ',
-        shadowPrimary: '#0284C7',
-        shadowSecondary: '#4F46E5',
+        primary: 'rgba(220, 38, 38, ',
+        secondary: 'rgba(225, 29, 72, ',
+        line: 'rgba(220, 38, 38, ',
+        mouseLine: 'rgba(225, 29, 72, ',
+        shadowPrimary: '#dc2626',
+        shadowSecondary: '#e11d48',
       };
     case 'home':
     default:
       return {
-        primary: 'rgba(2, 132, 199, ',
+        primary: 'rgba(220, 38, 38, ',
         secondary: 'rgba(124, 58, 237, ',
-        line: 'rgba(2, 132, 199, ',
+        line: 'rgba(220, 38, 38, ',
         mouseLine: 'rgba(124, 58, 237, ',
-        shadowPrimary: '#0284C7',
+        shadowPrimary: '#dc2626',
         shadowSecondary: '#7C3AED',
       };
   }

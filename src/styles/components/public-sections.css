@@ -34,8 +34,8 @@
 
 .testimonial-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(0, 102, 204, 0.4);
-  box-shadow: 0 16px 36px rgba(0, 102, 204, 0.08);
+  border-color: rgba(220, 38, 38, 0.4);
+  box-shadow: 0 16px 36px rgba(220, 38, 38, 0.08);
 }
 
 .testimonial-card__stars {
@@ -72,7 +72,7 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #0066CC, #00C2FF);
+  background: linear-gradient(135deg, #dc2626, #ef4444);
   color: #FFFFFF;
   display: flex;
   align-items: center;
@@ -81,7 +81,7 @@
   font-weight: 700;
   font-size: 0.95rem;
   flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.25);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
 }
 
 .testimonial-card__info {
@@ -138,7 +138,7 @@
   bottom: 10px;
   left: 7px;
   width: 2px;
-  background: linear-gradient(180deg, #0066CC 0%, rgba(0, 102, 204, 0.15) 100%);
+  background: linear-gradient(180deg, #dc2626 0%, rgba(220, 38, 38, 0.15) 100%);
   border-radius: 2px;
 }
 
@@ -159,14 +159,14 @@
   height: 16px;
   border-radius: 50%;
   background: var(--color-white, #FFFFFF);
-  border: 3px solid #0066CC;
-  box-shadow: 0 0 0 4px rgba(0, 102, 204, 0.15);
+  border: 3px solid #dc2626;
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.15);
   transition: transform 0.25s ease;
 }
 
 .timeline-node:hover .timeline-node__bullet {
   transform: scale(1.2);
-  background: #0066CC;
+  background: #dc2626;
 }
 
 .timeline-node__card {
@@ -179,15 +179,15 @@
 
 .timeline-node:hover .timeline-node__card {
   transform: translateX(4px);
-  border-color: rgba(0, 102, 204, 0.35);
+  border-color: rgba(220, 38, 38, 0.35);
 }
 
 .timeline-node__year {
   display: inline-block;
   padding: 3px 10px;
   border-radius: 980px;
-  background: rgba(0, 102, 204, 0.08);
-  color: #0066CC;
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -229,7 +229,7 @@
 
 .bento-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(0, 102, 204, 0.3);
+  border-color: rgba(220, 38, 38, 0.3);
 }
 
 .bento-card--span-8 {
@@ -274,7 +274,7 @@
 }
 
 .agency-faq-card:hover {
-  border-color: rgba(0, 102, 204, 0.4);
+  border-color: rgba(220, 38, 38, 0.4);
 }
 
 .faq-agency-btn {
@@ -296,11 +296,11 @@
 }
 
 .faq-agency-btn:hover {
-  color: #0066CC;
+  color: #dc2626;
 }
 
 .faq-agency-btn:focus-visible {
-  outline: 2px solid #0066CC;
+  outline: 2px solid #dc2626;
   outline-offset: -2px;
 }
 
@@ -318,7 +318,7 @@
 
 .faq-agency-btn[aria-expanded="true"] .faq-chevron-icon {
   transform: rotate(180deg);
-  color: #0066CC;
+  color: #dc2626;
 }
 
 .faq-agency-answer {
@@ -336,10 +336,10 @@
   align-items: center;
   gap: 6px;
   padding: 6px 14px;
-  background: rgba(0, 102, 204, 0.06);
-  border: 1px solid rgba(0, 102, 204, 0.15);
+  background: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.15);
   border-radius: 980px;
   font-size: 0.8rem;
   font-weight: 600;
-  color: #0066CC;
+  color: #dc2626;
 }

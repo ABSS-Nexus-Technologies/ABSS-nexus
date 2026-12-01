@@ -48,7 +48,7 @@ export default function EcosystemPage() {
           <div className="ecosystem-master-box pillar-1-box">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', alignItems: 'center' }}>
               <div>
-                <span className="ecosystem-pillar-tag" style={{ background: 'rgba(0, 212, 255, 0.15)', color: '#00D4FF', border: '1px solid rgba(0, 212, 255, 0.4)' }}>
+                <span className="ecosystem-pillar-tag" style={{ background: 'rgba(239, 68, 68, 0.15)', color: '#ef4444', border: '1px solid rgba(239, 68, 68, 0.4)' }}>
                   Pillar 01 &bull; Global Client Advisory
                 </span>
                 <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.4rem', fontWeight: 800, color: 'var(--text-main)', margin: '12px 0 16px', letterSpacing: '-0.02em' }}>
@@ -61,7 +61,7 @@ export default function EcosystemPage() {
 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '30px' }}>
                   <div className="ecosystem-nested-card" style={{ padding: '16px' }}>
-                    <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem', fontWeight: 800, color: '#00D4FF' }}>16 Disciplines</div>
+                    <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem', fontWeight: 800, color: '#ef4444' }}>16 Disciplines</div>
                     <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Web, Mobile, Cloud, AI, Security</div>
                   </div>
                   <div className="ecosystem-nested-card" style={{ padding: '16px' }}>
@@ -80,8 +80,8 @@ export default function EcosystemPage() {
                 </div>
               </div>
 
-              <div className="ecosystem-nested-card" style={{ padding: '32px', border: '1px solid rgba(0, 212, 255, 0.25)' }}>
-                <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '16px', color: '#00D4FF' }}>
+              <div className="ecosystem-nested-card" style={{ padding: '32px', border: '1px solid rgba(239, 68, 68, 0.25)' }}>
+                <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '16px', color: '#ef4444' }}>
                   Core Engineering Capabilities
                 </h3>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', fontSize: '0.92rem' }}>
@@ -128,7 +128,7 @@ export default function EcosystemPage() {
           <div className="ecosystem-master-box pillar-2-box">
             <div className="bento-section-header" style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 40px' }}>
               <div style={{ display: 'inline-flex', gap: '8px', alignItems: 'center', marginBottom: '12px', flexWrap: 'wrap', justifyContent: 'center' }}>
-                <span className="ecosystem-pillar-tag" style={{ background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', border: '1px solid rgba(56, 189, 248, 0.4)' }}>
+                <span className="ecosystem-pillar-tag" style={{ background: 'rgba(249, 115, 22, 0.15)', color: '#fb923c', border: '1px solid rgba(249, 115, 22, 0.4)' }}>
                   Pillar 02 &bull; Proprietary Cloud Platforms
                 </span>
                 <span className="saas-subdomain-pill">
@@ -147,9 +147,9 @@ export default function EcosystemPage() {
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
               {/* PRODUCT 1: ABSS ERP */}
-              <div className="ecosystem-nested-card" style={{ padding: '32px 24px', borderTop: '3px solid #00D4FF' }}>
+              <div className="ecosystem-nested-card" style={{ padding: '32px 24px', borderTop: '3px solid #ef4444' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '18px' }}>
-                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(0, 212, 255, 0.12)', border: '1px solid rgba(0, 212, 255, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem' }}>
+                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(239, 68, 68, 0.12)', border: '1px solid rgba(239, 68, 68, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem' }}>
                     📦
                   </div>
                   <span className="saas-subdomain-pill">erp.abssnexus.in</span>
@@ -172,9 +172,9 @@ export default function EcosystemPage() {
               </div>
 
               {/* PRODUCT 2: ABSS CRM */}
-              <div className="ecosystem-nested-card" style={{ padding: '32px 24px', borderTop: '3px solid #38BDF8' }}>
+              <div className="ecosystem-nested-card" style={{ padding: '32px 24px', borderTop: '3px solid #fb923c' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '18px' }}>
-                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem' }}>
+                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(249, 115, 22, 0.12)', border: '1px solid rgba(249, 115, 22, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem' }}>
                     🤝
                   </div>
                   <span className="saas-subdomain-pill">crm.abssnexus.in</span>

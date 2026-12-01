@@ -6,7 +6,7 @@
  *   - Borders: #D2D2D7, #E5E5EA
  *   - Primary text: #1D1D1F
  *   - Secondary text: #6E6E73
- *   - Accent blue: #0066CC (hover: #004FAD)
+ *   - Accent blue: #dc2626 (hover: #991b1b)
  *   - Status green: #27C93F (or #10B981)
  */
 
@@ -83,7 +83,7 @@
 
 .announcement-bar a,
 .announcement-bar__link {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   font-weight: 600 !important;
   text-decoration: none !important;
   transition: color 0.15s ease !important;
@@ -95,7 +95,7 @@
 .announcement-bar a:hover,
 .announcement-bar__link:hover {
   text-decoration: underline !important;
-  color: #004FAD !important;
+  color: #991b1b !important;
 }
 
 /* -------------------------------------------------------------------------
@@ -215,21 +215,21 @@
 .nav-links a:hover,
 .nav-links .nav-link:hover,
 .nav-dropdown-trigger:hover {
-  color: #0066CC !important;
-  background: rgba(0, 102, 204, 0.06) !important;
+  color: #dc2626 !important;
+  background: rgba(220, 38, 38, 0.06) !important;
 }
 
 .nav-links a:focus-visible,
 .nav-links .nav-link:focus-visible,
 .nav-dropdown-trigger:focus-visible,
 .nav-cta:focus-visible {
-  outline: 2px solid #0066CC !important;
+  outline: 2px solid #dc2626 !important;
   outline-offset: 2px !important;
 }
 
 .nav-links a[aria-current="page"],
 .nav-links .nav-link[aria-current="page"] {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   font-weight: 600 !important;
 }
 
@@ -270,7 +270,7 @@
 .nav-item-dropdown:hover .dropdown-arrow,
 .nav-item-dropdown.open .dropdown-arrow {
   transform: rotate(180deg) !important;
-  stroke: #0066CC !important;
+  stroke: #dc2626 !important;
 }
 
 /* -------------------------------------------------------------------------
@@ -327,7 +327,7 @@
 }
 
 .mega-col-title {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   font-family: "Space Grotesk", sans-serif !important;
   font-size: 0.75rem !important;
   font-weight: 700 !important;
@@ -358,7 +358,7 @@
 
 .mega-link:hover,
 .mega-link:focus-visible {
-  background: rgba(0, 102, 204, 0.05) !important;
+  background: rgba(220, 38, 38, 0.05) !important;
   outline: none !important;
 }
 
@@ -371,7 +371,7 @@
 
 .mega-link:hover .mega-link-title,
 .mega-link:focus-visible .mega-link-title {
-  color: #0066CC !important;
+  color: #dc2626 !important;
 }
 
 .mega-link-desc {
@@ -393,7 +393,7 @@
 }
 
 .mega-menu-footer-bar a {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   font-weight: 600 !important;
   text-decoration: none !important;
   transition: color 0.15s ease !important;
@@ -401,7 +401,7 @@
 
 .mega-menu-footer-bar a:hover {
   text-decoration: underline !important;
-  color: #004FAD !important;
+  color: #991b1b !important;
 }
 
 /* -------------------------------------------------------------------------
@@ -412,8 +412,8 @@
   align-items: center !important;
   justify-content: center !important;
   background: #FFFFFF !important;
-  color: #0066CC !important;
-  border: 1.5px solid #0066CC !important;
+  color: #dc2626 !important;
+  border: 1.5px solid #dc2626 !important;
   border-radius: 980px !important;
   padding: 8px 18px !important;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
@@ -422,16 +422,16 @@
   line-height: 1 !important;
   white-space: nowrap !important;
   text-decoration: none !important;
-  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.12) !important;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.12) !important;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
   flex-shrink: 0 !important;
   margin-left: 4px !important;
 }
 
 .nav-cta:hover {
-  background: #0066CC !important;
+  background: #dc2626 !important;
   color: #FFFFFF !important;
-  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.25) !important;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25) !important;
   transform: translateY(-1px) !important;
 }
 
@@ -683,44 +683,44 @@
    ------------------------------------------------------------------------- */
 .site-header--academy {
   background: rgba(255, 255, 255, 0.98) !important;
-  border-bottom: 1px solid rgba(0, 102, 204, 0.16) !important;
-  box-shadow: 0 4px 24px rgba(0, 102, 204, 0.05) !important;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.16) !important;
+  box-shadow: 0 4px 24px rgba(220, 38, 38, 0.05) !important;
 }
 
 .announcement-bar--academy {
   background: linear-gradient(90deg, #f0f7ff 0%, #f4f6fa 100%) !important;
-  border-bottom: 1px solid rgba(0, 102, 204, 0.12) !important;
-  color: #0b2545 !important;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.12) !important;
+  color: #1a1518 !important;
 }
 
 .announcement-bar--academy .announcement-bar__link {
-  color: #0066cc !important;
+  color: #dc2626 !important;
   font-weight: 700 !important;
 }
 
 .site-header--academy .brand-name {
-  color: #004f9e !important;
+  color: #991b1b !important;
   font-weight: 700 !important;
 }
 
 .site-header--academy .nav-cta {
-  background: linear-gradient(135deg, #0066CC 0%, #00C2FF 100%) !important;
+  background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%) !important;
   color: #ffffff !important;
-  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.25) !important;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25) !important;
   border: none !important;
 }
 
 .site-header--academy .nav-cta:hover {
-  background: linear-gradient(135deg, #0052a3 0%, #0096c7 100%) !important;
+  background: linear-gradient(135deg, #b91c1c 0%, #dc2626 100%) !important;
   transform: translateY(-1px) !important;
-  box-shadow: 0 6px 18px rgba(0, 102, 204, 0.35) !important;
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.35) !important;
 }
 
 /* Academy Dedicated Footer Theme */
 .site-footer--academy {
   background: #090e17 !important;
   color: #cbd5e1 !important;
-  border-top: 2px solid rgba(0, 180, 216, 0.3) !important;
+  border-top: 2px solid rgba(239, 68, 68, 0.3) !important;
 }
 
 .site-footer--academy .footer-brand-title {
@@ -728,11 +728,11 @@
 }
 
 .site-footer--academy .site-footer__col-title {
-  color: #38bdf8 !important;
+  color: #fb923c !important;
   letter-spacing: 0.02em !important;
 }
 
 .site-footer--academy .site-footer__link:hover {
-  color: #38bdf8 !important;
+  color: #fb923c !important;
 }
 

@@ -1,7 +1,7 @@
 /**
  * ABSS Nexus Technologies - Global Shared Footer Component Styles
  * Design System: Apple-Inspired Minimalist Technology Aesthetic
- * Colors: #FFFFFF, #F5F5F7, #1D1D1F, #6E6E73, #0066CC, #004FAD, #D2D2D7
+ * Colors: #FFFFFF, #F5F5F7, #1D1D1F, #6E6E73, #dc2626, #991b1b, #D2D2D7
  */
 
 /* -------------------------------------------------------------------------
@@ -117,7 +117,7 @@
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: #0066CC !important;
+  color: #dc2626 !important;
   text-transform: uppercase;
   margin-top: 2px;
   display: inline-block;
@@ -188,13 +188,13 @@
 .site-footer__link:hover,
 .footer-column a:hover,
 .footer a:hover {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   text-decoration: underline;
 }
 
 .site-footer__link:focus-visible,
 .footer a:focus-visible {
-  outline: 2px solid #0066CC;
+  outline: 2px solid #dc2626;
   outline-offset: 2px;
   border-radius: 2px;
 }
@@ -268,7 +268,7 @@
 
 .site-footer__social-link:hover,
 .footer-socials a:hover {
-  color: #0066CC !important;
+  color: #dc2626 !important;
 }
 
 /* Legal Links Suite */
@@ -290,7 +290,7 @@
 
 .site-footer__legal a:hover,
 .footer-legal a:hover {
-  color: #0066CC !important;
+  color: #dc2626 !important;
   text-decoration: underline;
 }
 
@@ -349,7 +349,7 @@
 }
 
 .floating-whatsapp:focus-visible {
-  outline: 2px solid #0066CC;
+  outline: 2px solid #dc2626;
   outline-offset: 3px;
 }
 

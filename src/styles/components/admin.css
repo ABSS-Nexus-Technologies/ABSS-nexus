@@ -8,9 +8,9 @@
   --admin-text-primary: #1D1D1F;
   --admin-text-secondary: #6E6E73;
   --admin-text-tertiary: #86868B;
-  --admin-accent: #0066CC;
-  --admin-accent-hover: #0055B3;
-  --admin-accent-subtle: rgba(0, 102, 204, 0.08);
+  --admin-accent: #dc2626;
+  --admin-accent-hover: #b91c1c;
+  --admin-accent-subtle: rgba(220, 38, 38, 0.08);
   --admin-success: #10B981;
   --admin-success-subtle: rgba(16, 185, 129, 0.12);
   --admin-warning: #F59E0B;
@@ -94,8 +94,8 @@ body.admin-body {
 }
 
 .module-indicator-internship {
-  background: rgba(0, 102, 204, 0.1);
-  color: #0066CC;
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
 }
 
 .module-indicator-company {
@@ -245,7 +245,7 @@ body.admin-body {
 }
 
 .icon-wrap-internship {
-  background: rgba(0, 102, 204, 0.1);
+  background: rgba(220, 38, 38, 0.1);
   color: var(--admin-accent);
 }
 
@@ -691,7 +691,7 @@ body.admin-body {
 
 .status-info {
   background: var(--admin-accent-subtle);
-  color: #1E40AF;
+  color: #991b1b;
 }
 
 .status-neutral {

@@ -402,7 +402,7 @@ export default function ProjectFilter({
                         fontSize: '0.78rem',
                       }}
                     >
-                      Live Demo &nearr;
+                      Live Demo ↗
                     </a>
                   )}
                   <span className="project-status-label">{project.badge}</span>

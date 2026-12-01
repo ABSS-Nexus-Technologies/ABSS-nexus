@@ -181,7 +181,7 @@ export default function ProjectReportPage() {
                 href="https://abssnexus.in"
                 target="_blank"
                 rel="noreferrer"
-                style={{ color: "#00c2ff", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.3rem" }}
+                style={{ color: "#ef4444", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.3rem" }}
               >
                 abssnexus.in <ExternalLink size={12} />
               </a>
@@ -285,7 +285,7 @@ export default function ProjectReportPage() {
                   <div className="report-mini-card-icon"><Globe size={24} /></div>
                   <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 03: IntenNexus Talent Hub</h4>
                   <p style={{ fontSize: "0.88rem", color: "#94a3b8", margin: 0 }}>
-                    A dedicated real-world engineering incubator (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#00c2ff" }}>intennexus.com</a>) that mentors developers on live production systems.
+                    A dedicated real-world engineering incubator (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>intennexus.com</a>) that mentors developers on live production systems.
                   </p>
                 </div>
               </div>
@@ -360,7 +360,7 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>Pillar 03</strong></td>
                       <td>IntenNexus Talent Hub</td>
-                      <td>Hands-on Production Apprenticeships, Code Review, Career Placement (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#00c2ff" }}>intennexus.com</a>)</td>
+                      <td>Hands-on Production Apprenticeships, Code Review, Career Placement (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>intennexus.com</a>)</td>
                       <td>Engineering Students &amp; Junior Developers</td>
                       <td>Talent Placement &amp; Enterprise Hiring Fees</td>
                     </tr>
@@ -432,7 +432,7 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>FR-07</strong></td>
                       <td>IntenNexus Talent Portal Integration</td>
-                      <td>Seamless cross-origin link orchestration to <a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#00c2ff" }}>www.intennexus.com</a> for student enrollment and syllabus discovery.</td>
+                      <td>Seamless cross-origin link orchestration to <a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#ef4444" }}>www.intennexus.com</a> for student enrollment and syllabus discovery.</td>
                       <td><span className="report-status-badge badge-success"><CheckCircle size={12} /> Verified</span></td>
                     </tr>
                     <tr>
@@ -487,19 +487,19 @@ export default function ProjectReportPage() {
               <div className="report-diagram-box">
                 <svg className="report-diagram-svg" viewBox="0 0 880 340" fill="none" xmlns="http://www.w3.org/2000/svg">
                   {/* Client Layer */}
-                  <rect x="40" y="110" width="160" height="120" rx="14" fill="#1e293b" stroke="#00d4ff" strokeWidth="2" />
-                  <text x="120" y="145" textAnchor="middle" fill="#00d4ff" fontWeight="bold" fontSize="14">CLIENT LAYER</text>
+                  <rect x="40" y="110" width="160" height="120" rx="14" fill="#18181b" stroke="#ef4444" strokeWidth="2" />
+                  <text x="120" y="145" textAnchor="middle" fill="#ef4444" fontWeight="bold" fontSize="14">CLIENT LAYER</text>
                   <text x="120" y="170" textAnchor="middle" fill="#94a3b8" fontSize="11">Next.js 16 Web App</text>
                   <text x="120" y="190" textAnchor="middle" fill="#94a3b8" fontSize="11">HTML5 Canvas (60 FPS)</text>
                   <text x="120" y="210" textAnchor="middle" fill="#94a3b8" fontSize="11">Dual-Theme Engine</text>
 
                   {/* Flow Arrow 1 */}
-                  <path d="M200 170 L280 170" stroke="#00d4ff" strokeWidth="2.5" strokeDasharray="6 4" />
-                  <polygon points="280,170 270,165 270,175" fill="#00d4ff" />
+                  <path d="M200 170 L280 170" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="6 4" />
+                  <polygon points="280,170 270,165 270,175" fill="#ef4444" />
 
                   {/* Edge Layer */}
-                  <rect x="290" y="80" width="220" height="180" rx="16" fill="#1e293b" stroke="#3b82f6" strokeWidth="2" />
-                  <text x="400" y="115" textAnchor="middle" fill="#3b82f6" fontWeight="bold" fontSize="14">CLOUDFLARE EDGE CDN</text>
+                  <rect x="290" y="80" width="220" height="180" rx="16" fill="#18181b" stroke="#f97316" strokeWidth="2" />
+                  <text x="400" y="115" textAnchor="middle" fill="#f97316" fontWeight="bold" fontSize="14">CLOUDFLARE EDGE CDN</text>
                   <rect x="310" y="135" width="180" height="35" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
                   <text x="400" y="157" textAnchor="middle" fill="#f8fafc" fontSize="11">50+ Pre-Rendered Static Pages</text>
                   <rect x="310" y="180" width="180" height="35" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
@@ -507,11 +507,11 @@ export default function ProjectReportPage() {
                   <text x="400" y="240" textAnchor="middle" fill="#10b981" fontSize="10">TTFB &lt; 50ms (300+ PoPs)</text>
 
                   {/* Flow Arrow 2 */}
-                  <path d="M510 170 L590 170" stroke="#3b82f6" strokeWidth="2.5" strokeDasharray="6 4" />
-                  <polygon points="590,170 580,165 580,175" fill="#3b82f6" />
+                  <path d="M510 170 L590 170" stroke="#f97316" strokeWidth="2.5" strokeDasharray="6 4" />
+                  <polygon points="590,170 580,165 580,175" fill="#f97316" />
 
                   {/* Backend & Ecosystem Services */}
-                  <rect x="600" y="50" width="240" height="240" rx="16" fill="#1e293b" stroke="#8b5cf6" strokeWidth="2" />
+                  <rect x="600" y="50" width="240" height="240" rx="16" fill="#18181b" stroke="#8b5cf6" strokeWidth="2" />
                   <text x="720" y="80" textAnchor="middle" fill="#8b5cf6" fontWeight="bold" fontSize="14">ECOSYSTEM SERVICES</text>
                   
                   <rect x="620" y="95" width="200" height="40" rx="8" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
@@ -545,13 +545,13 @@ export default function ProjectReportPage() {
               
               <div className="report-grid-3">
                 <div className="report-mini-card">
-                  <h4 style={{ color: "#00d4ff", margin: "0 0 0.5rem" }}>Frontend Framework</h4>
+                  <h4 style={{ color: "#ef4444", margin: "0 0 0.5rem" }}>Frontend Framework</h4>
                   <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>
                     <strong>Next.js 16.4.6</strong> with React 19. Utilizes the App Router paradigm with strict TypeScript typing, static pre-rendering (SSG), and zero-layout-shift modular styling.
                   </p>
                 </div>
                 <div className="report-mini-card">
-                  <h4 style={{ color: "#3b82f6", margin: "0 0 0.5rem" }}>Graphics &amp; Animation</h4>
+                  <h4 style={{ color: "#f97316", margin: "0 0 0.5rem" }}>Graphics &amp; Animation</h4>
                   <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>
                     Hardware-accelerated HTML5 Canvas with custom trigonometric wave equations, interactive particle node attraction, dynamic alpha dampening, and retina display devicePixelRatio scaling.
                   </p>

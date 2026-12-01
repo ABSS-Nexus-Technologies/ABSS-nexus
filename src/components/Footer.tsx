@@ -141,7 +141,7 @@ export default function Footer() {
             <h3 className="bento-footer-col-title">Ecosystem Pillars</h3>
             <div className="bento-footer-links">
               <Link className="bento-footer-link" href="/services">
-                <span style={{ color: '#00D4FF' }}>⚡</span>
+                <span style={{ color: '#ef4444' }}>⚡</span>
                 <span>ABSS IT Services</span>
               </Link>
               <Link className="bento-footer-link" href="/ecosystem#business-saas">

@@ -70,9 +70,9 @@
 }
 
 .auth-input:focus {
-  border-color: var(--color-blue, #0066CC);
+  border-color: var(--color-blue, #dc2626);
   background: #FFFFFF;
-  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
 }
 
 /* Password Reveal Wrapper */
@@ -106,7 +106,7 @@
 }
 
 .toggle-password-btn:hover {
-  color: #0066CC;
+  color: #dc2626;
 }
 
 .toggle-password-btn:active {
@@ -178,7 +178,7 @@
   font-size: 0.95rem;
   font-weight: 700;
   color: #FFFFFF;
-  background: var(--color-blue, #0066CC);
+  background: var(--color-blue, #dc2626);
   border: 1px solid transparent;
   border-radius: 10px;
   cursor: pointer;
@@ -187,8 +187,8 @@
 }
 
 .auth-btn-primary:hover {
-  background: #0052a3;
-  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.3);
+  background: #b91c1c;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.3);
 }
 
 .auth-btn-primary:active {

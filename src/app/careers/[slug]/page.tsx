@@ -100,7 +100,7 @@ export default async function CareerRoleDetailPage({ params }: CareerPageProps) 
             <h2 style={{ fontSize: '1.5rem', color: 'var(--color-near-black)', marginBottom: '16px' }}>Perks &amp; Benefits</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '14px' }}>
               {role.perks.map((p, i) => (
-                <div key={i} style={{ padding: '14px 18px', background: 'rgba(0, 102, 204, 0.04)', borderRadius: '8px', fontSize: '0.92rem', color: 'var(--color-near-black)', fontWeight: 500 }}>
+                <div key={i} style={{ padding: '14px 18px', background: 'rgba(220, 38, 38, 0.04)', borderRadius: '8px', fontSize: '0.92rem', color: 'var(--color-near-black)', fontWeight: 500 }}>
                   ✨ {p}
                 </div>
               ))}

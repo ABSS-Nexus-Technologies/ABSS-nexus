@@ -7,7 +7,7 @@
     </style>
     <linearGradient id="mainBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#08101E"/>
-      <stop offset="50%" stop-color="#0B1A30"/>
+      <stop offset="50%" stop-color="#161113"/>
       <stop offset="100%" stop-color="#040912"/>
     </linearGradient>
     <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -45,26 +45,26 @@
 
   
     <!-- Global Logistics Flight / Sea Track Lines -->
-    <path d="M 120 220 Q 280 120 440 200 T 720 160" fill="none" stroke="#00D4FF" stroke-width="2" stroke-dasharray="6,6" opacity="0.6"/>
-    <circle cx="120" cy="220" r="7" fill="#00D4FF" filter="url(#glowCyan)"/>
+    <path d="M 120 220 Q 280 120 440 200 T 720 160" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,6" opacity="0.6"/>
+    <circle cx="120" cy="220" r="7" fill="#ef4444" filter="url(#glowCyan)"/>
     <text x="120" y="245" fill="#94A3B8" font-size="10" text-anchor="middle" class="mono">SGP (Port)</text>
 
-    <circle cx="440" cy="200" r="7" fill="#3B82F6" filter="url(#glowCyan)"/>
+    <circle cx="440" cy="200" r="7" fill="#f97316" filter="url(#glowCyan)"/>
     <text x="440" y="225" fill="#94A3B8" font-size="10" text-anchor="middle" class="mono">DXB (Air Hub)</text>
 
     <circle cx="720" cy="160" r="7" fill="#10B981" filter="url(#glowCyan)"/>
     <text x="720" y="185" fill="#94A3B8" font-size="10" text-anchor="middle" class="mono">RTM (Europe)</text>
 
     <!-- Center Tracking & Quote Card -->
-    <rect x="180" y="70" width="440" height="290" rx="18" fill="url(#glassCard)" stroke="rgba(0,212,255,0.25)" filter="url(#cardShadow)"/>
+    <rect x="180" y="70" width="440" height="290" rx="18" fill="url(#glassCard)" stroke="rgba(239, 68, 68,0.25)" filter="url(#cardShadow)"/>
     
     <text x="210" y="112" fill="#F8FAFC" font-size="18" font-weight="800">Nexus Worldwide Freight Corp</text>
-    <text x="210" y="132" fill="#00D4FF" font-size="12" font-weight="600">Enterprise Multilingual Consignment Portal</text>
+    <text x="210" y="132" fill="#ef4444" font-size="12" font-weight="600">Enterprise Multilingual Consignment Portal</text>
 
     <!-- Tracking Input Bar -->
-    <rect x="210" y="150" width="380" height="46" rx="10" fill="#060913" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="210" y="150" width="380" height="46" rx="10" fill="#09090b" stroke="rgba(255,255,255,0.12)"/>
     <text x="230" y="178" fill="#94A3B8" font-size="12" class="mono">NEX-CON-99482-SEA</text>
-    <rect x="480" y="156" width="100" height="34" rx="8" fill="#0064E0"/>
+    <rect x="480" y="156" width="100" height="34" rx="8" fill="#dc2626"/>
     <text x="530" y="177" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">Track Now</text>
 
     <!-- Status Cards -->
@@ -75,7 +75,7 @@
 
     <rect x="410" y="215" width="180" height="75" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
     <text x="425" y="240" fill="#94A3B8" font-size="10" font-weight="600">INSTANT QUOTE RFQ</text>
-    <text x="425" y="262" fill="#00D4FF" font-size="14" font-weight="800">$1,480 / TEU</text>
+    <text x="425" y="262" fill="#ef4444" font-size="14" font-weight="800">$1,480 / TEU</text>
     <text x="425" y="278" fill="#64748B" font-size="10">Global Cloudflare 180ms</text>
 
     <text x="400" y="328" fill="#94A3B8" font-size="11" text-anchor="middle">Next.js 16 • Multilingual • Automated Quote Calculator</text>

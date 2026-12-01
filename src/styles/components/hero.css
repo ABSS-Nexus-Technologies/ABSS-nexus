@@ -1,7 +1,7 @@
 /**
  * ABSS Nexus Technologies - Global Hero Component Styles
  * Design System: Apple-Inspired Minimalist Technology Aesthetic
- * Colors: #FFFFFF, #F5F5F7, #1D1D1F, #6E6E73, #0066CC, #004FAD, #D2D2D7
+ * Colors: #FFFFFF, #F5F5F7, #1D1D1F, #6E6E73, #dc2626, #991b1b, #D2D2D7
  */
 
 /* -------------------------------------------------------------------------
@@ -66,7 +66,7 @@
 
 .site-hero__breadcrumb a:hover,
 .site-hero__breadcrumb a:focus-visible {
-  color: #0066CC;
+  color: #dc2626;
 }
 
 .site-hero__breadcrumb .separator {
@@ -84,9 +84,9 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(0, 102, 204, 0.08);
-  color: #0066CC;
-  border: 1px solid rgba(0, 102, 204, 0.2);
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
+  border: 1px solid rgba(220, 38, 38, 0.2);
   border-radius: 980px;
   padding: 5px 14px;
   font-size: 0.82rem;
@@ -147,7 +147,7 @@
 }
 
 .site-hero__title-accent {
-  background: linear-gradient(135deg, #0066CC 0%, #0099FF 100%);
+  background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -189,22 +189,22 @@
 }
 
 .site-hero__btn:focus-visible {
-  outline: 2px solid #0066CC;
+  outline: 2px solid #dc2626;
   outline-offset: 3px;
 }
 
 .site-hero__btn--primary {
-  background: #0066CC;
+  background: #dc2626;
   color: #FFFFFF;
-  border: 1px solid #0066CC;
-  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.24);
+  border: 1px solid #dc2626;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.24);
 }
 
 .site-hero__btn--primary:hover {
-  background: #004FAD;
-  border-color: #004FAD;
+  background: #991b1b;
+  border-color: #991b1b;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(0, 102, 204, 0.32);
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.32);
 }
 
 .site-hero__btn--secondary {
@@ -216,7 +216,7 @@
 .site-hero__btn--secondary:hover {
   background: #E8E8ED;
   border-color: #C7C7CC;
-  color: #0066CC;
+  color: #dc2626;
   transform: translateY(-1px);
 }
 
@@ -269,9 +269,9 @@
 
 .site-hero__pill:hover,
 .site-hero__pill:focus-visible {
-  background: #0066CC;
+  background: #dc2626;
   color: #FFFFFF;
-  border-color: #0066CC;
+  border-color: #dc2626;
   transform: translateY(-1px);
 }
 
@@ -300,9 +300,9 @@
 
 .site-hero__chip:hover,
 .site-hero__chip:focus-visible {
-  border-color: #0066CC;
-  color: #0066CC;
-  background: rgba(0, 102, 204, 0.04);
+  border-color: #dc2626;
+  color: #dc2626;
+  background: rgba(220, 38, 38, 0.04);
 }
 
 /* Social Proof / Trust Metadata */
@@ -323,7 +323,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #0066CC;
+  background: #dc2626;
   color: #FFFFFF;
   display: flex;
   align-items: center;
@@ -338,7 +338,7 @@
   margin-left: 0;
 }
 
-.site-hero__avatar:nth-child(2) { background: #0099FF; }
+.site-hero__avatar:nth-child(2) { background: #ef4444; }
 .site-hero__avatar:nth-child(3) { background: #10B981; }
 
 .site-hero__proof-text {
@@ -434,7 +434,7 @@
 /* A. Marketing Hero (.site-hero--marketing) */
 .site-hero--marketing {
   padding: clamp(28px, 3.5vw, 48px) 0 clamp(32px, 4vw, 56px) !important;
-  background: radial-gradient(circle at 80% 20%, rgba(0, 102, 204, 0.04) 0%, transparent 60%), #FFFFFF;
+  background: radial-gradient(circle at 80% 20%, rgba(220, 38, 38, 0.04) 0%, transparent 60%), #FFFFFF;
 }
 
 /* B. Centered / Page Hero (.site-hero--page) */
@@ -572,7 +572,7 @@
   height: 120%;
   top: -10%;
   left: -10%;
-  background: radial-gradient(circle at 60% 40%, rgba(0, 102, 204, 0.08) 0%, rgba(0, 102, 204, 0.02) 40%, transparent 70%);
+  background: radial-gradient(circle at 60% 40%, rgba(220, 38, 38, 0.08) 0%, rgba(220, 38, 38, 0.02) 40%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -735,7 +735,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #0066CC;
+  background: #dc2626;
 }
 
 .hero-badge-dot--green {

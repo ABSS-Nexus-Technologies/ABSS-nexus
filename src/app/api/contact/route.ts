@@ -117,7 +117,7 @@ export async function POST(request: Request) {
                 </tr>
                 <tr style="border-bottom: 1px solid #F1F5F9;">
                   <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Email:</td>
-                  <td style="padding: 10px 0; color: #0284C7;"><a href="mailto:${email}" style="color: #0284C7;">${email}</a></td>
+                  <td style="padding: 10px 0; color: #dc2626;"><a href="mailto:${email}" style="color: #dc2626;">${email}</a></td>
                 </tr>
                 <tr style="border-bottom: 1px solid #F1F5F9;">
                   <td style="padding: 10px 0; color: #64748B; font-weight: 600;">Phone / WhatsApp:</td>
@@ -133,7 +133,7 @@ export async function POST(request: Request) {
                 </tr>
               </table>
 
-              <div style="background: #F8FAFC; border-left: 4px solid #0284C7; padding: 16px; border-radius: 6px; margin: 20px 0;">
+              <div style="background: #F8FAFC; border-left: 4px solid #dc2626; padding: 16px; border-radius: 6px; margin: 20px 0;">
                 <strong style="color: #0F172A; display: block; margin-bottom: 6px;">Project Scope / Goals:</strong>
                 <p style="color: #334155; margin: 0; line-height: 1.6; white-space: pre-wrap;">${message}</p>
               </div>
