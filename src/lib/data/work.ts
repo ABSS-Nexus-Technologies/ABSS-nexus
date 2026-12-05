@@ -157,31 +157,32 @@ export const portfolioData: ProjectItem[] = [
   {
     id: 'healthcare-telemedicine',
     slug: 'healthcare-telemedicine-platform',
-    title: 'Healthcare Telemedicine & Doctor Scheduling Hub',
+    title: 'Hospital Management System & Role-Based Clinical Portal',
     serviceSlug: 'software-development',
     serviceName: 'Custom Software Development',
     category: 'webapp',
-    categoryLabel: 'Healthcare • HIPAA-Ready',
-    badge: 'Enterprise Case Study',
-    urlPreview: 'carepulse.abssnexus.in',
-    image: '/assets/images/projects/telemedicine-hub.svg',
-    shortDesc: 'Encrypted patient consultation platform with real-time doctor availability calendars, automated appointment reminders, and digital prescription archives.',
-    fullDesc: 'Encrypted patient consultation platform with real-time doctor availability calendars, automated appointment reminders, and digital prescription archives.',
-    client: 'Apex Health Systems & Clinical Practices',
+    categoryLabel: 'Healthcare • Live Platform',
+    badge: 'Production Live',
+    urlPreview: 'hospital.abssnexus.in',
+    image: '/assets/images/projects/hospital-abssnexus-live.png',
+    liveUrl: 'https://hospital.abssnexus.in/',
+    shortDesc: 'Unified hospital management platform featuring Staff & Admin workspaces, Patient Portal appointments & lab reports, and dedicated Pharmacy dispensing modules.',
+    fullDesc: 'Unified hospital management platform featuring Staff & Admin workspaces, Patient Portal appointments & lab reports, and dedicated Pharmacy dispensing modules.',
+    client: 'Multi-Specialty Clinics & Healthcare Networks',
     impactMetrics: [
-      { label: 'No-Show Rate', value: '-65%' },
-      { label: 'Booking Time', value: '<45 sec' },
-      { label: 'Security Grade', value: 'A+' }
+      { label: 'Portal Modules', value: '3 Unified' },
+      { label: 'Workspace Roles', value: '7+ Roles' },
+      { label: 'Availability', value: '24/7 Live' }
     ],
-    technologies: ['Next.js 16', 'WebRTC', 'Cloudflare D1', 'Twilio API', 'TypeScript'],
+    technologies: ['Staff & Admin', 'Patient Portal', 'Pharmacy Module', 'Role-Based Auth', 'Cloud Web App'],
     caseStudyUrl: '/work/healthcare-telemedicine-platform',
-    overview: 'Built a compliant, streamlined patient scheduling and teleconsultation platform connecting doctors and patients seamlessly.',
-    problem: 'Reception phone lines were overwhelmed with booking calls, resulting in frequent missed appointments and double-bookings.',
-    solution: 'Developed an intuitive multi-specialty calendar booking portal with SMS/WhatsApp confirmations and encrypted digital document lockers.',
+    overview: 'Built and deployed an end-to-end Hospital Management System at hospital.abssnexus.in connecting clinical teams, pharmacy counters, and patients inside one secure portal.',
+    problem: 'Disconnected hospital departments relied on separate tools for clinical records, reception scheduling, laboratory tracking, and pharmacy billing.',
+    solution: 'Engineered a three-tier role-based web application with dedicated Staff & Admin authentication (Admin, Doctors, Nurses, Lab Technician, Receptionist), Patient self-service login/registration, and Pharmacy workflows.',
     keyOutcomes: [
-      '65% drop in missed patient appointments',
-      'Average booking completed in under 45 seconds',
-      'Zero patient data exposure with end-to-end encryption'
+      'Unified Staff & Admin, Patient Portal, and Pharmacy access under one domain',
+      'Dedicated role-based clinical workspaces across Cardiology, Neurology, Nursing & Lab',
+      'Direct patient self-service access to appointments, prescriptions, and lab reports'
     ]
   },
 
