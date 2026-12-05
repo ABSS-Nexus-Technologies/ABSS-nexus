@@ -30,33 +30,33 @@ export const portfolioData: ProjectItem[] = [
   {
     id: 'personal-portfolio',
     slug: 'personal-portfolio',
-    title: 'Personal Portfolio & Engineering Showcase Platform',
+    title: 'Shubham Kumar — Founder Portfolio & AI Showcase',
     serviceSlug: 'website-development',
     serviceName: 'Custom Website Development',
     category: 'website',
     categoryLabel: 'Portfolio • Live',
     badge: 'Production Live',
     featured: true,
-    urlPreview: 'shubham-portfolio-abss.netlify.app',
-    image: '/assets/images/projects/personal-portfolio.svg',
-    shortDesc: 'Modern responsive developer and designer portfolio with interactive project showcases, sleek layouts, and sub-second page transitions.',
-    fullDesc: 'Modern responsive developer and designer portfolio with interactive project showcases, sleek layouts, and sub-second page transitions.',
-    client: 'Founder Portfolio Showcase',
+    urlPreview: 'shubham.abssnexus.in',
+    image: '/assets/images/projects/shubham-abssnexus-live.png',
+    shortDesc: 'Official founder and executive tech portfolio showcasing custom software architecture, enterprise IT leadership, and interactive Ask Shubham AI assistant.',
+    fullDesc: 'Official founder and executive tech portfolio showcasing custom software architecture, enterprise IT leadership, and interactive Ask Shubham AI assistant.',
+    client: 'Shubham Kumar • Founder & CEO',
     impactMetrics: [
       { label: 'PageSpeed Score', value: '100/100' },
       { label: 'Load Time', value: '<350ms' },
       { label: 'Conversion Lift', value: '+35%' }
     ],
-    technologies: ['Next.js 16', 'TypeScript', 'Tailwind CSS', 'Responsive UI', 'Netlify Edge'],
-    liveUrl: 'https://shubham-portfolio-abss.netlify.app/',
+    technologies: ['Next.js 16', 'TypeScript', 'Cloudflare Edge', 'Ask Shubham AI', 'Responsive UI'],
+    liveUrl: 'https://shubham.abssnexus.in/',
     caseStudyUrl: '/work/personal-portfolio',
-    overview: 'Engineered a sleek, responsive portfolio platform tailored to demonstrate technical depth and aesthetic precision across desktop and handheld screens.',
-    problem: 'Standard developer templates were sluggish, loaded dozens of bloated third-party trackers, and failed to communicate multi-disciplinary engineering skills.',
-    solution: 'Designed and coded a bespoke, zero-dependency layout featuring micro-interactions, dark mode elegance, and ultra-fast mobile rendering.',
+    overview: 'Engineered the official founder portfolio platform on shubham.abssnexus.in to showcase technical leadership, verified achievements, skills telemetry, and enterprise IT architecture.',
+    problem: 'Standard developer templates were sluggish, loaded dozens of bloated third-party trackers, and lacked real-time interactive visitor engagement.',
+    solution: 'Designed and deployed a bespoke, sub-second digital hub featuring dark/light dual themes, interactive Ask Shubham AI assistance, and Cloudflare global edge delivery.',
     keyOutcomes: [
-      'Zero layout shift (CLS 0.00)',
-      'Sub-second First Contentful Paint globally',
-      'Seamless multi-device accessibility compliance'
+      'Zero layout shift (CLS 0.00) across desktop and mobile',
+      'Sub-second First Contentful Paint globally on Cloudflare Edge',
+      'Integrated Ask Shubham AI assistant for instant visitor Q&A'
     ]
   },
   {
