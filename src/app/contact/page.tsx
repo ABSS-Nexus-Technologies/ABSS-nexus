@@ -119,13 +119,13 @@ export default function ContactPage() {
 
                 <div className="bento-card" style={{ padding: '24px' }}>
                   <span style={{ fontSize: '0.78rem', textTransform: 'uppercase', color: 'var(--accent-cyan)', fontWeight: 700, letterSpacing: '0.06em', display: 'block', marginBottom: '6px' }}>
-                    Registered Operational Office
+                    Operational Studio
                   </span>
                   <p style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>
                     Jaipur, Rajasthan, India
                   </p>
                   <p style={{ margin: '6px 0 0', fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                    MSME Registered Digital Enterprise &bull; Reg. UDYAM-RJ-17-0245464
+                    Founder-Led Software Engineering &bull; Direct Consultation
                   </p>
                 </div>
 
@@ -200,25 +200,22 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Verified Trust Badges Strip */}
+              {/* Verified Studio Credentials Strip */}
               <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid var(--border-subtle)', borderRadius: '16px', padding: '24px', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--accent-cyan)', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '14px' }}>
-                  Verified Legal Credentials
+                  Client Confidentiality &amp; IP
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '20px', flexWrap: 'wrap', marginBottom: '14px' }}>
-                  <div style={{ background: '#ffffff', padding: '8px 14px', borderRadius: '10px' }}>
-                    <img src="/assets/images/msme-logo.webp" alt="MSME Logo" style={{ height: '36px', width: 'auto', objectFit: 'contain' }} loading="lazy" />
-                  </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <img src="/assets/images/abss-seal.png" alt="ABSS Corporate Seal" style={{ height: '40px', width: 'auto', objectFit: 'contain' }} loading="lazy" />
+                    <img src="/assets/images/abss-seal.png" alt="ABSS Nexus Seal" style={{ height: '40px', width: 'auto', objectFit: 'contain' }} loading="lazy" />
                     <div style={{ textAlign: 'left' }}>
-                      <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--text-main)' }}>Corporate Seal</div>
-                      <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>Verified Entity</div>
+                      <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--text-main)' }}>ABSS Nexus Studio</div>
+                      <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>Jaipur, India</div>
                     </div>
                   </div>
                 </div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-                  Government of India MSME Registration: <strong style={{ color: 'var(--text-main)' }}>UDYAM-RJ-17-0245464</strong>. Strict legal NDAs on all engagements.
+                  100% source code ownership &amp; mutual NDA protection on every engagement.
                 </div>
               </div>
             </div>

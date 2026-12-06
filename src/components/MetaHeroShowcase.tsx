@@ -221,13 +221,13 @@ export default function MetaHeroShowcase() {
                 <span style={{ fontSize: '0.74rem', color: '#71717a' }}>edge-telemetry.abssnexus.in</span>
               </div>
               <div style={{ fontSize: '0.82rem', lineHeight: 1.7, color: '#fbbf24' }}>
-                <p style={{ margin: '0 0 6px', color: '#10b981' }}>✓ 300+ Edge Nodes Operational</p>
+                <p style={{ margin: '0 0 6px', color: '#10b981' }}>✓ Static-First Edge Deployment Ready</p>
                 <p style={{ margin: '0 0 6px' }}>&gt; Route: /services/website-development</p>
-                <p style={{ margin: '0 0 6px' }}>&gt; Build Target: Next.js 16.4.6 (Turbopack)</p>
-                <p style={{ margin: '0 0 6px' }}>&gt; Core Web Vitals: LCP 0.8s | CLS 0.00 | FID 0ms</p>
-                <p style={{ margin: '0 0 6px', color: '#f59e0b' }}>&gt; Global Anycast Ping: 18ms (Jaipur &bull; Mumbai &bull; US-East)</p>
+                <p style={{ margin: '0 0 6px' }}>&gt; Build Target: Next.js 16.4.6 (App Router)</p>
+                <p style={{ margin: '0 0 6px' }}>&gt; Architecture: React 19 + TypeScript Strict</p>
+                <p style={{ margin: '0 0 6px', color: '#f59e0b' }}>&gt; Live Apps: abssnexus.in &bull; hospital.abssnexus.in</p>
                 <div style={{ marginTop: '14px', padding: '10px 14px', borderRadius: '10px', background: 'rgba(245, 158, 11, 0.1)', color: '#f59e0b', fontSize: '0.78rem' }}>
-                  ⚡ All 50+ Static Pages Synchronized with 100/100 Lighthouse Benchmark
+                  ⚡ All Static Routes Synchronized with Clean Type-Safe Build
                 </div>
               </div>
             </div>

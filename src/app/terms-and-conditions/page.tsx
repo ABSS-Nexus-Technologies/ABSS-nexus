@@ -109,7 +109,7 @@ export default function TermsPage() {
               6. Technical Disclaimer &amp; Third-Party Services
             </h2>
             <p style={{ color: 'var(--text-muted)', lineHeight: 1.7, fontSize: '0.96rem' }}>
-              While we architect every platform using enterprise security best practices and zero-trust principles, ABSS Nexus Technologies
+              While we architect every platform using industry-standard security best practices, ABSS Nexus Technologies
               is not liable for external third-party outages (including AWS, Cloudflare, Google Cloud, payment gateways, or domain registrars),
               client-side credential leaks, or unauthorized post-handover alterations executed by third parties.
             </p>

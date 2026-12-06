@@ -38,8 +38,8 @@ export default function PrivacyPolicyPage() {
 
           <h2>3. Data Security &amp; Storage</h2>
           <p>
-            All website data is transmitted over encrypted HTTPS/TLS 1.3 connections. Project communications and repository
-            access are protected under zero-trust access controls, multi-factor authentication, and strict least-privilege principles.
+            All website traffic is served over encrypted HTTPS connections. Project communications, client assets, and repository
+            access are handled confidentially under mutual NDAs and role-based access controls.
           </p>
 
           <h2>4. Cookies &amp; Telemetry</h2>

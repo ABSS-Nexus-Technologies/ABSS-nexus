@@ -6,7 +6,7 @@ import ProjectFilter from '@/src/components/ProjectFilter';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'Portfolio & Case Studies | Proven Engineering Work | ABSS Nexus Technologies',
+  title: 'Portfolio & Case Studies | Proven Engineering Work',
   description:
     'Explore featured client and concept projects by ABSS Nexus Technologies, highlighting clean architecture, mobile responsiveness, and high conversion.',
 };
@@ -19,13 +19,13 @@ export default function WorkPage() {
         <div className="bento-container" style={{ textAlign: 'center' }}>
           <div className="bento-pill-badge">
             <span className="live-pulse-dot" aria-hidden="true" />
-            <span>Production Portfolio &bull; 33 Projects across 16 Disciplines</span>
+            <span>Engineering Portfolio &bull; 33 Case Studies across 16 Disciplines</span>
           </div>
           <h1 className="bento-hero-headline" style={{ fontSize: 'clamp(2rem, 4vw, 3.4rem)' }}>
             Engineered for Reliability, Performance &amp; <span className="gradient-text-hero">Real Impact</span>
           </h1>
           <p className="bento-hero-subtitle" style={{ maxWidth: '780px' }}>
-            Explore our curated archive of 33+ production client and system projects across all 16 engineering services — from bespoke web platforms and multi-tenant SaaS to cross-platform mobile apps, AI engines, cybersecurity hardening, and 24/7 managed cloud support.
+            Explore our curated archive of 33 case studies across all 16 engineering disciplines — combining live production platforms like hospital.abssnexus.in and shubham.abssnexus.in with reference architectures across web, SaaS, mobile, AI, and cloud.
           </p>
 
           <div className="bento-hero-actions">

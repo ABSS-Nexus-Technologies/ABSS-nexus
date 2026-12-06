@@ -95,12 +95,28 @@ function ContactFormInner() {
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
       {status === 'error' && (
-        <div style={{ padding: '14px', background: 'rgba(245, 158, 11, 0.1)', border: '1px solid #f59e0b', borderRadius: '8px', color: '#b45309', marginBottom: '16px', fontSize: '0.9rem' }}>
-          {errorMessage}
+        <div style={{ padding: '14px', background: 'rgba(245, 158, 11, 0.12)', border: '1px solid #f59e0b', borderRadius: '8px', color: 'var(--text-main)', marginBottom: '16px', fontSize: '0.9rem' }}>
+          <p style={{ margin: '0 0 10px', fontWeight: 600 }}>{errorMessage}</p>
+          <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+            <a
+              href={`https://wa.me/917688899205?text=${encodeURIComponent(`Hi Shubham, I'm ${formData.name || 'a client'} (${formData.email || ''}). Service: ${formData.service}, Budget: ${formData.budget}. ${formData.message}`)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ padding: '8px 14px', borderRadius: '6px', background: '#10b981', color: '#09090b', fontWeight: 700, textDecoration: 'none', fontSize: '0.82rem' }}
+            >
+              Send via WhatsApp &rarr;
+            </a>
+            <a
+              href={`mailto:abssnexus@gmail.com?subject=${encodeURIComponent(`Project Inquiry: ${formData.service}`)}&body=${encodeURIComponent(`Name: ${formData.name}\nPhone: ${formData.phone}\nBudget: ${formData.budget}\n\n${formData.message}`)}`}
+              style={{ padding: '8px 14px', borderRadius: '6px', background: '#18181b', color: '#fafafa', border: '1px solid rgba(245, 158, 11, 0.4)', fontWeight: 600, textDecoration: 'none', fontSize: '0.82rem' }}
+            >
+              Send via Email &rarr;
+            </a>
+          </div>
         </div>
       )}
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
         <div className="form-group">
           <label htmlFor="name" style={{ display: 'block', fontSize: '0.9rem', fontWeight: 600, marginBottom: '6px' }}>
             Your Name *
@@ -134,7 +150,7 @@ function ContactFormInner() {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginTop: '16px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginTop: '16px' }}>
         <div className="form-group">
           <label htmlFor="phone" style={{ display: 'block', fontSize: '0.9rem', fontWeight: 600, marginBottom: '6px' }}>
             Phone / WhatsApp Number
@@ -146,7 +162,7 @@ function ContactFormInner() {
             value={formData.phone}
             onChange={handleChange}
             placeholder="+91 76888 99205"
-            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)' }}
+            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
           />
         </div>
 
@@ -159,7 +175,7 @@ function ContactFormInner() {
             name="service"
             value={formData.service}
             onChange={handleChange}
-            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)' }}
+            style={{ width: '100%', minHeight: '46px', lineHeight: 1.4, padding: '10px 12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
           >
             <option value="Website Development">Custom Website Development</option>
             <option value="Software Development">Custom Software Development</option>

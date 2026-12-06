@@ -82,23 +82,23 @@ export default function HomePage() {
           {/* Sleek Enterprise Quick-Metrics Ribbon */}
           <div className="hero-quick-metrics" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '28px', marginTop: '38px', padding: '12px 28px', borderRadius: 'var(--radius-pill)', background: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', backdropFilter: 'blur(16px)', flexWrap: 'wrap' }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-cyan)' }}>99.98%</span>
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Uptime SLA</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-cyan)' }}>16</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Engineering Disciplines</span>
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-main)' }}>18ms</span>
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Global Edge Latency</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-main)' }}>Next.js 16</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Static &amp; Edge Stack</span>
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: '#10B981' }}>50+</span>
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Production Systems</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: '#10B981' }}>33</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Case Studies &amp; Live Apps</span>
             </div>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--border-subtle)' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-cyan)' }}>4.9★</span>
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Verified Client Score</span>
+              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-cyan)' }}>100%</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Client Code Ownership</span>
             </div>
           </div>
 
@@ -197,22 +197,32 @@ export default function HomePage() {
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', marginBottom: '16px', flexWrap: 'wrap' }}>
                   <span className="ecosystem-pillar-tag" style={{ margin: 0, fontSize: '0.70rem', padding: '3px 8px' }}>
-                    Pillar 02 &bull; Proprietary Cloud
+                    Pillar 02 &bull; Business Systems
                   </span>
                   <span className="saas-subdomain-pill" style={{ fontSize: '0.68rem', padding: '3px 7px' }}>
                     <span className="dot" />
-                    <span>Free Subdomains Active</span>
+                    <span>Custom Cloud Portals</span>
                   </span>
                 </div>
                 <h3 className="ecosystem-title">ABSS Business SaaS</h3>
                 <p className="ecosystem-desc">
-                  Integrated enterprise cloud platforms engineered for MSMEs and growing businesses. Available under dedicated free subdomains.
+                  Custom-built operational platforms and modular SaaS blueprints for clinics, SMEs, and growing enterprises.
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
-                      <strong>📦 ABSS ERP</strong>
-                      <span className="saas-subdomain-pill">erp.abssnexus.in</span>
+                      <strong>🏥 Hospital Management</strong>
+                      <span className="saas-subdomain-pill">hospital.abssnexus.in</span>
+                    </div>
+                    <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
+                      Live Role-Based Staff, Patient Portal &amp; Pharmacy Operations.
+                    </span>
+                  </div>
+
+                  <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+                      <strong>📦 Custom ERP &amp; Inventory</strong>
+                      <span className="saas-subdomain-pill">Modular Blueprint</span>
                     </div>
                     <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
                       GST Invoicing, Real-Time Inventory, Ledger &amp; Supply Chain Operations.
@@ -221,21 +231,11 @@ export default function HomePage() {
 
                   <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
-                      <strong>🤝 ABSS CRM</strong>
-                      <span className="saas-subdomain-pill">crm.abssnexus.in</span>
+                      <strong>🤝 Custom CRM &amp; HRM</strong>
+                      <span className="saas-subdomain-pill">Modular Blueprint</span>
                     </div>
                     <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                      Automated Lead Pipelines, Omnichannel Support &amp; Customer Retention.
-                    </span>
-                  </div>
-
-                  <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
-                      <strong>👥 ABSS HRM</strong>
-                      <span className="saas-subdomain-pill">hrm.abssnexus.in</span>
-                    </div>
-                    <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                      One-Click Payroll, Biometric Attendance &amp; Employee Lifecycle Portal.
+                      Lead Pipelines, Client Support, Payroll &amp; Attendance Portals.
                     </span>
                   </div>
                 </div>
@@ -443,20 +443,20 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Card 2: Edge Infrastructure & Global SLA (Col 4) */}
+            {/* Card 2: Edge Infrastructure & Cloud Deployment (Col 4) */}
             <div className="bento-card bento-col-4">
               <div className="bento-card-header">
                 <div>
-                  <h3 className="bento-card-title">Edge Infrastructure</h3>
-                  <p className="bento-card-desc">Zero-downtime routing across continents.</p>
+                  <h3 className="bento-card-title">Cloud &amp; Edge Hosting</h3>
+                  <p className="bento-card-desc">Static-first CDN &amp; serverless routing.</p>
                 </div>
-                <span className="bento-badge-live">99.9% SLA</span>
+                <span className="bento-badge-live">Cloudflare Ready</span>
               </div>
 
               <div className="metric-box-highlight">
-                <span className="metric-big-number">0.38s</span>
+                <span className="metric-big-number">Static-First</span>
                 <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600 }}>
-                  First Contentful Paint (FCP)
+                  Pre-rendered Edge Architecture
                 </span>
               </div>
 
@@ -464,41 +464,41 @@ export default function HomePage() {
                 <div className="edge-node-row">
                   <span className="edge-node-name">
                     <span className="live-pulse-dot" style={{ width: '6px', height: '6px' }} />
-                    IN-BOM-1 (Mumbai)
+                    Mumbai / India CDN
                   </span>
-                  <span className="edge-node-latency">14ms</span>
+                  <span className="edge-node-latency">Edge Cached</span>
                 </div>
                 <div className="edge-node-row">
                   <span className="edge-node-name">
                     <span className="live-pulse-dot" style={{ width: '6px', height: '6px' }} />
-                    US-EAST-1 (N. Virginia)
+                    US-East Region
                   </span>
-                  <span className="edge-node-latency">32ms</span>
+                  <span className="edge-node-latency">Edge Cached</span>
                 </div>
                 <div className="edge-node-row">
                   <span className="edge-node-name">
                     <span className="live-pulse-dot" style={{ width: '6px', height: '6px' }} />
-                    EU-FRA-1 (Frankfurt)
+                    Europe / Frankfurt
                   </span>
-                  <span className="edge-node-latency">28ms</span>
+                  <span className="edge-node-latency">Edge Cached</span>
                 </div>
               </div>
             </div>
 
-            {/* Card 3: Production Quality & Core Web Vitals (Col 4) */}
+            {/* Card 3: Engineering Quality & Security (Col 4) */}
             <div className="bento-card bento-col-4">
               <div className="bento-card-header">
                 <div>
-                  <h3 className="bento-card-title">Production Quality</h3>
-                  <p className="bento-card-desc">Lighthouse &amp; Security Audits.</p>
+                  <h3 className="bento-card-title">Engineering Quality</h3>
+                  <p className="bento-card-desc">Clean Architecture &amp; Audits.</p>
                 </div>
-                <span className="bento-badge-live">Audited</span>
+                <span className="bento-badge-live">Verified</span>
               </div>
 
               <div className="metric-box-highlight">
-                <span className="metric-big-number">100/100</span>
+                <span className="metric-big-number">Type-Safe</span>
                 <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600 }}>
-                  Lighthouse Performance Score
+                  Performance &amp; Accessibility First
                 </span>
               </div>
 
@@ -507,13 +507,13 @@ export default function HomePage() {
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
-                  <span>50+ Enterprise Systems Shipped</span>
+                  <span>33 Case Studies &amp; Live Platforms</span>
                 </div>
                 <div className="metric-pill-item">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
-                  <span>Zero-Trust Security &amp; Data Isolation</span>
+                  <span>HTTPS &amp; Role-Based Access Control</span>
                 </div>
                 <div className="metric-pill-item">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -528,11 +528,11 @@ export default function HomePage() {
             <div className="bento-card bento-col-8">
               <div className="bento-card-header">
                 <div>
-                  <h3 className="bento-card-title">Type-Safe Edge Runtime</h3>
-                  <p className="bento-card-desc">Serverless API compute running within 35ms of your users.</p>
+                  <h3 className="bento-card-title">Type-Safe App Architecture</h3>
+                  <p className="bento-card-desc">Modern Next.js 16 &amp; serverless API workflows built for speed and reliability.</p>
                 </div>
                 <span className="bento-badge-live" style={{ color: 'var(--accent-cyan)', borderColor: 'rgba(245, 158, 11,0.3)', background: 'rgba(245, 158, 11,0.08)' }}>
-                  Next.js 16 Edge
+                  Next.js 16
                 </span>
               </div>
 

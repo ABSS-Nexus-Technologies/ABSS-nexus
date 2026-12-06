@@ -4,32 +4,32 @@ import type { Metadata } from 'next';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'About Us | Engineering Leadership, Ecosystem & Milestones | ABSS Nexus Technologies',
+  title: 'About Us | Founder-Led Engineering & Story',
   description:
-    'Discover ABSS Nexus Technologies: our founder-led engineering leadership, verified MSME credentials, 3-pillar conglomerate ecosystem, and journey from 2023 to 2026.',
+    'Discover ABSS Nexus Technologies: founder-led software engineering in Jaipur, our 3-pillar technical focus, live deployments, and journey from 2023 to 2026.',
 };
 
 export default function AboutPage() {
   return (
     <main>
       {/* ====================================================================
-          1. HERO SECTION: CONGLOMERATE HOLDING STRUCTURE & AUTHORITY
+          1. HERO SECTION: FOUNDER-LED ENGINEERING STUDIO
           ==================================================================== */}
       <section className="bento-hero-section" id="hero" style={{ padding: '40px 0 30px' }}>
         <HeroBackdrop variant="about" />
         <div className="bento-container" style={{ textAlign: 'center' }}>
           <div className="bento-pill-badge" style={{ marginBottom: '18px' }}>
             <span className="live-pulse-dot" aria-hidden="true" />
-            <span>Verified Indian Tech Enterprise &bull; Reg. UDYAM-RJ-17-0245464 &bull; Jaipur, India</span>
+            <span>Founder-Led Software Studio &bull; Jaipur, India</span>
           </div>
 
           <h1 className="bento-hero-headline" style={{ fontSize: 'clamp(2.1rem, 4.2vw, 3.6rem)', maxWidth: '960px', margin: '0 auto 18px' }}>
             Engineering Scalable Software, <br />
-            <span className="gradient-text-hero">Empowering Modern Enterprises</span>
+            <span className="gradient-text-hero">Empowering Modern Businesses</span>
           </h1>
 
           <p className="bento-hero-subtitle" style={{ maxWidth: '780px', margin: '0 auto 32px' }}>
-            <strong>ABSS Nexus Technologies</strong> operates as the parent holding entity behind global IT engineering, proprietary business cloud platforms (ABSS ERP, CRM &amp; HRM), and developer talent incubation via InternNexus.
+            <strong>ABSS Nexus Technologies</strong> is a founder-led software engineering studio in Jaipur focused on custom web platforms, modular business software (ERP, CRM &amp; clinical portals), and practical developer mentorship via InternNexus.
           </p>
 
           <div className="bento-hero-actions" style={{ justifyContent: 'center', marginBottom: '40px' }}>
@@ -57,13 +57,13 @@ export default function AboutPage() {
           >
             <div className="bento-card" style={{ padding: '20px 24px' }}>
               <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--accent-cyan)', fontFamily: 'var(--font-heading)' }}>
-                33+
+                33
               </div>
               <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-main)', marginTop: '4px' }}>
-                Production Projects Shipped
+                Case Studies &amp; Live Builds
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginTop: '2px' }}>
-                Bespoke code across web, mobile &amp; cloud
+                Live deployments &amp; reference architectures
               </div>
             </div>
 
@@ -75,19 +75,19 @@ export default function AboutPage() {
                 Core IT Disciplines
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginTop: '2px' }}>
-                From edge Next.js to zero-trust security
+                From Next.js web apps to cloud security
               </div>
             </div>
 
             <div className="bento-card" style={{ padding: '20px 24px' }}>
               <div style={{ fontSize: '1.8rem', fontWeight: 800, color: '#e4e4e7', fontFamily: 'var(--font-heading)' }}>
-                99&ndash;100
+                Static-First
               </div>
               <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-main)', marginTop: '4px' }}>
-                Core Web Vitals SLA
+                Performance Architecture
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginTop: '2px' }}>
-                Sub-second speed on global edge CDN
+                Pre-rendered Next.js 16 &amp; CDN delivery
               </div>
             </div>
 
@@ -316,11 +316,11 @@ export default function AboutPage() {
                 </h3>
 
                 <p style={{ fontSize: '0.96rem', color: 'var(--text-muted)', lineHeight: 1.7, marginBottom: '16px' }}>
-                  Headquartered in Jaipur, Rajasthan, Shubham personally architects and oversees every client engagement at ABSS Nexus Technologies. With deep mastery in full-stack TypeScript, Next.js App Router, edge serverless computing, and zero-trust cloud hardening, he founded the firm to rescue businesses from sluggish agency retainers and vendor lock-in.
+                  Based in Jaipur, Rajasthan, Shubham personally leads system architecture and delivery at ABSS Nexus Technologies. Focused on full-stack TypeScript, Next.js App Router, and clean cloud deployments, he started the studio to help businesses ship fast, maintainable software without bloated agency retainers.
                 </p>
 
                 <p style={{ fontSize: '0.96rem', color: 'var(--text-muted)', lineHeight: 1.7, marginBottom: '22px' }}>
-                  Under his direction, ABSS Nexus has grown into a multi-division enterprise holding company that delivers 33+ production-grade systems across healthcare, finance, logistics, and D2C commerce, maintaining strict 99&ndash;100 Core Web Vitals across every build.
+                  Under his leadership, ABSS Nexus has built live web platforms like the Hospital Management System and custom engineering blueprints across healthcare, commerce, logistics, and SaaS with full source-code ownership for clients.
                 </p>
 
                 {/* Core Architectural Focus */}
@@ -494,7 +494,7 @@ export default function AboutPage() {
       </section>
 
       {/* ====================================================================
-          4. OFFICIAL GOVERNMENT RECOGNITION & CREDENTIALS (MSME BADGE)
+          4. ENGINEERING GOVERNANCE, NDAs & CLIENT IP PROTECTION
           ==================================================================== */}
       <section className="bento-section" style={{ paddingTop: '40px' }}>
         <div className="bento-container" style={{ maxWidth: '1060px' }}>
@@ -507,30 +507,13 @@ export default function AboutPage() {
             }}
           >
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '28px', alignItems: 'center' }}>
-              {/* Badges / Logos Visual */}
+              {/* Corporate Seal Visual */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '24px', flexWrap: 'wrap' }}>
-                <div
-                  style={{
-                    background: '#ffffff',
-                    padding: '12px 18px',
-                    borderRadius: '12px',
-                    display: 'flex',
-                    alignItems: 'center',
-                    boxShadow: '0 8px 24px rgba(0,0,0,0.1)',
-                  }}
-                >
-                  <img
-                    src="/assets/images/msme-logo.webp"
-                    alt="Ministry of Micro, Small & Medium Enterprises, Government of India"
-                    style={{ height: '48px', width: 'auto', objectFit: 'contain' }}
-                    loading="lazy"
-                  />
-                </div>
                 <div
                   style={{
                     background: 'rgba(245, 158, 11, 0.08)',
                     border: '1px solid rgba(245, 158, 11, 0.25)',
-                    padding: '10px 14px',
+                    padding: '12px 18px',
                     borderRadius: '12px',
                     display: 'flex',
                     alignItems: 'center',
@@ -539,27 +522,27 @@ export default function AboutPage() {
                 >
                   <img
                     src="/assets/images/abss-seal.png"
-                    alt="ABSS Nexus Official Corporate Seal"
+                    alt="ABSS Nexus Official Seal"
                     style={{ height: '48px', width: 'auto', objectFit: 'contain' }}
                     loading="lazy"
                   />
                   <div>
-                    <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--text-main)' }}>Official Corporate Seal</div>
-                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>Verified Entity</div>
+                    <div style={{ fontSize: '0.86rem', fontWeight: 700, color: 'var(--text-main)' }}>ABSS Nexus Studio</div>
+                    <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>Jaipur, Rajasthan &bull; India</div>
                   </div>
                 </div>
               </div>
 
-              {/* Legal & Regulatory Credentials */}
+              {/* Legal & IP Commitments */}
               <div>
                 <span style={{ fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.06em', color: '#10b981', fontWeight: 700, display: 'block', marginBottom: '6px' }}>
-                  Statutory Entity &bull; Government of India
+                  Governance &amp; IP Ownership
                 </span>
                 <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', color: 'var(--text-main)', margin: '0 0 8px' }}>
-                  Officially Registered MSME Enterprise &bull; UDYAM-RJ-17-0245464
+                  100% Client Code Ownership &amp; Mutual NDAs
                 </h4>
                 <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                  ABSS Nexus Technologies is a recognized digital enterprise under the Ministry of Micro, Small and Medium Enterprises (MSME), Government of India. We adhere strictly to formal non-disclosure agreements (NDA), standard GST compliance, and legally backed intellectual property assignments for all domestic and international clients.
+                  Every client project at ABSS Nexus Technologies is governed by clear milestone scopes, mutual non-disclosure agreements (NDAs), and complete source-code repository handover with zero proprietary lock-in.
                 </p>
               </div>
             </div>
@@ -574,9 +557,9 @@ export default function AboutPage() {
         <div className="bento-container">
           <div className="bento-section-header">
             <span className="bento-section-eyebrow">Evolution Roadmap</span>
-            <h2 className="bento-section-title">Our Journey: Building the Nexus of Tomorrow</h2>
+            <h2 className="bento-section-title">Our Journey: Building Practical Digital Systems</h2>
             <p className="bento-section-subtitle">
-              From a single engineer&apos;s vision in Jaipur to an enterprise conglomerate delivering production platforms worldwide.
+              From a founder-led engineering practice in Jaipur to shipping live web applications and modular business software.
             </p>
           </div>
 
@@ -590,7 +573,7 @@ export default function AboutPage() {
                 The Genesis &amp; Core Standards
               </h4>
               <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Founded in Jaipur by Shubham Kumar with a singular mission: eliminate bloated, sluggish agency templates by engineering bespoke, sub-second web platforms with modern TypeScript and Next.js.
+                Founded in Jaipur by Shubham Kumar with a clear focus: replace bloated templates with fast, maintainable web platforms built on TypeScript and Next.js.
               </p>
             </div>
 
@@ -600,10 +583,10 @@ export default function AboutPage() {
                 2024
               </div>
               <h4 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '10px' }}>
-                Proprietary SaaS Suite Launch
+                Modular Business Blueprints
               </h4>
               <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Engineered internal cloud platforms—ABSS ERP for multi-warehouse inventory, ABSS CRM for sales pipeline automation, and Indian GST e-invoicing pipelines for high-growth enterprises.
+                Developed reusable cloud blueprints for inventory, CRM pipelines, and GST invoicing workflows tailored for growing Indian businesses.
               </p>
             </div>
 
@@ -613,10 +596,10 @@ export default function AboutPage() {
                 2025
               </div>
               <h4 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '10px' }}>
-                National MSME &amp; InternNexus
+                InternNexus Mentorship Track
               </h4>
               <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Formalized enterprise registration under the Ministry of MSME, Govt. of India (UDYAM-RJ-17-0245464). Founded InternNexus to mentor university engineers through real-world production codebases.
+                Launched InternNexus to mentor student engineers through real Git workflows, code reviews, and full-stack web application builds.
               </p>
             </div>
 
@@ -626,10 +609,10 @@ export default function AboutPage() {
                 2026 &amp; Beyond
               </div>
               <h4 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '10px' }}>
-                33 Flagships &amp; Global Delivery
+                Live Portals &amp; 16 Disciplines
               </h4>
               <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Scaled to 33 live production case studies across 16 core IT disciplines. Delivering sub-second edge web apps, enterprise AI/RAG models, and zero-trust cloud infrastructure worldwide.
+                Expanded to 33 portfolio case studies and live deployments including our multi-role Hospital Management System (`hospital.abssnexus.in`).
               </p>
             </div>
           </div>

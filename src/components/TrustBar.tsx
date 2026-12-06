@@ -15,7 +15,7 @@ export default function TrustBar() {
     {
       name: 'Cloudflare Edge',
       subtitle: 'Global Anycast CDN',
-      tag: 'Sub-15ms Latency',
+      tag: 'Edge Cached',
       icon: (
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
@@ -25,7 +25,7 @@ export default function TrustBar() {
     {
       name: 'Next.js 16',
       subtitle: 'React 19 Server Engine',
-      tag: 'Turbopack Edge',
+      tag: 'Static & Edge',
       icon: (
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="10" />
@@ -35,9 +35,9 @@ export default function TrustBar() {
       ),
     },
     {
-      name: 'MSME Registered',
-      subtitle: 'Govt. of India Certified',
-      tag: 'UDYAM Verified',
+      name: 'Jaipur, India',
+      subtitle: 'Founder-Led Studio',
+      tag: 'Direct Engineering',
       icon: (
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -46,9 +46,9 @@ export default function TrustBar() {
       ),
     },
     {
-      name: 'OWASP Zero-Trust',
-      subtitle: 'Enterprise Data Security',
-      tag: 'ISO / SOC2 Ready',
+      name: 'OWASP Hardened',
+      subtitle: 'HTTPS & Schema Safe',
+      tag: 'Security-First',
       icon: (
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
