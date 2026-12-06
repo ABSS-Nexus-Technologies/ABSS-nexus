@@ -269,28 +269,28 @@ export default function ProjectReportPage() {
               <div className="report-grid-3">
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Cpu size={24} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 01: Enterprise IT Services</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 01: Core Client Services</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    16 specialized engineering disciplines spanning high-performance Next.js 16 web applications, custom enterprise software, cloud infrastructure, AI automation, and cybersecurity.
+                    5 primary service offerings spanning Websites, Custom Software &amp; Portals, E-Commerce, UI/UX Design, and Digital Growth / SEO.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Database size={24} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 02: Business Cloud SaaS</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 02: Live Portals &amp; Blueprints</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    Modular, cost-effective SaaS products including ABSS ERP, Cloud CRM, and Intelligent HRM suites designed specifically for commercial and operational agility.
+                    Live Hospital Management System (hospital.abssnexus.in) alongside modular ERP, CRM, and HRM blueprints currently in development.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Globe size={24} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 03: IntenNexus Talent Hub</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Pillar 03: IntenNexus Platform</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    A dedicated real-world engineering incubator (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>) that mentors developers on live production systems.
+                    A completed, live developer learning and internship platform (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>) guiding students on real web builds.
                   </p>
                 </div>
               </div>
               <div className="report-callout">
-                <strong>Benchmark Performance:</strong> The production deployment achieved a perfect <strong>100/100 Google Lighthouse score</strong> across Performance, Accessibility, Best Practices, and SEO, featuring sub-second Largest Contentful Paint (LCP &lt; 0.8s) and zero Cumulative Layout Shift (CLS = 0.00).
+                <strong>Architecture &amp; Build Verification:</strong> The production static export compiles cleanly across <strong>85 pre-rendered routes</strong> using Next.js 16 (<code>output: &apos;export&apos;</code>) and TypeScript strict mode, with responsive mobile-first layouts and zero-hydration static delivery.
               </div>
             </section>
 
@@ -345,32 +345,32 @@ export default function ProjectReportPage() {
                   <tbody>
                     <tr>
                       <td><strong>Pillar 01</strong></td>
-                      <td>Enterprise IT Services</td>
-                      <td>16 Disciplines (Next.js 16, Custom Software, Cloud Infrastructure, AI Automation)</td>
-                      <td>Mid-Market, Enterprises, Global Startups</td>
-                      <td>Project Retainers &amp; Milestone Contracts</td>
+                      <td>Core Client Services</td>
+                      <td>5 Primary Offerings (Websites, Custom Software, E-Commerce, UI/UX, Digital Growth)</td>
+                      <td>Startups, Coaching Institutes, Clinics, SMEs</td>
+                      <td>Milestone Contracts (50% / 30% / 20%) &amp; Care Retainers</td>
                     </tr>
                     <tr>
                       <td><strong>Pillar 02</strong></td>
-                      <td>Business Cloud SaaS</td>
-                      <td>Modular ERP, Cloud CRM, Smart HRM, Automated Billing &amp; Invoicing</td>
-                      <td>SMEs, Retailers, Distributed Teams</td>
-                      <td>Tiered Monthly/Annual ARR Subscriptions</td>
+                      <td>Live Portals &amp; Product Blueprints</td>
+                      <td>Live Hospital Portal (hospital.abssnexus.in) &amp; ERP/CRM/HRM (In Development)</td>
+                      <td>Clinics, Distributors &amp; Service Teams</td>
+                      <td>Custom Deployments &amp; Early Access Waitlist</td>
                     </tr>
                     <tr>
                       <td><strong>Pillar 03</strong></td>
-                      <td>IntenNexus Talent Hub</td>
-                      <td>Hands-on Production Apprenticeships, Code Review, Career Placement (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>)</td>
+                      <td>IntenNexus Platform</td>
+                      <td>Guided Learning, Git Workflows &amp; Project Reviews (<a href="https://www.intennexus.com" target="_blank" rel="noreferrer" style={{ color: "#f59e0b" }}>intennexus.com</a>)</td>
                       <td>Engineering Students &amp; Junior Developers</td>
-                      <td>Talent Placement &amp; Enterprise Hiring Fees</td>
+                      <td>Structured Training &amp; Mentorship Tracks</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <h3 className="report-section-heading">2.2 16 Specialized IT Disciplines</h3>
+              <h3 className="report-section-heading">2.2 Focused 5 Primary Services &amp; Specialized Support</h3>
               <p className="report-body-text">
-                Pillar 01 is structured into 16 standalone technical service lines, each documented with custom sub-second routing: Custom Web Application Development, Enterprise Mobile Solutions (iOS/Android), Cloud Migration &amp; AWS/GCP DevOps, Full-Stack Next.js 16 Engineering, API &amp; Microservices Architecture, UI/UX Design &amp; Rapid Prototyping, AI &amp; Intelligent Automation, E-Commerce Systems, Legacy System Modernization, Cybersecurity &amp; Compliance Audits, Database Optimization, Quality Assurance &amp; Automated Testing, Dedicated Developer Staffing, CMS Architecture, Analytics &amp; Business Intelligence, and 24/7 Managed IT Support.
+                Pillar 01 focuses on 5 core deliverables for small and growing businesses: Website Development, Custom Software &amp; Portals, E-Commerce Development, UI/UX Design, and Digital Growth / SEO &amp; Automation — supported by detailed technical capability routes and transparent pricing starting from ₹7,999.
               </p>
             </section>
 
@@ -396,13 +396,13 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>FR-01</strong></td>
                       <td>Multi-Route Static Pre-Rendering</td>
-                      <td>Next.js 16 App Router renders 50+ static pages in &lt;900ms build time with zero server hydration lag.</td>
+                      <td>Next.js 16 App Router compiles 85 static pages cleanly via webpack export with zero server hydration lag.</td>
                       <td><span className="report-status-badge badge-success"><CheckCircle size={12} /> Verified</span></td>
                     </tr>
                     <tr>
                       <td><strong>FR-02</strong></td>
-                      <td>Dynamic Dual-Theme Engine</td>
-                      <td>Instant toggle between Obsidian Space Matrix (Dark) and Crisp Mathematical Grid (Light) with persistent local storage.</td>
+                      <td>Consistent Day / Light Theme</td>
+                      <td>Clean, accessible Titanium &amp; Champagne Gold light-mode palette across all pages and A4 print stylesheets.</td>
                       <td><span className="report-status-badge badge-success"><CheckCircle size={12} /> Verified</span></td>
                     </tr>
                     <tr>
@@ -456,16 +456,16 @@ export default function ProjectReportPage() {
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><ShieldCheck size={22} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>Zero-Trust Security</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Transport &amp; Input Security</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    Automated TLS 1.3 encryption, Content Security Policies (CSP), HSTS headers, and DDoS mitigation at layer 7.
+                    Encrypted HTTPS delivery, Zod schema validation on API inputs, and role-based access controls on portals.
                   </p>
                 </div>
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><TrendingUp size={22} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>High Availability</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Static-First Reliability</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    99.98% uptime SLA guaranteed through decentralized edge replication and static pre-rendering.
+                    CDN-cached static HTML/CSS/JS delivery with zero origin database bottlenecks on public pages.
                   </p>
                 </div>
               </div>
@@ -490,8 +490,8 @@ export default function ProjectReportPage() {
                   <rect x="40" y="110" width="160" height="120" rx="14" fill="#18181b" stroke="#f59e0b" strokeWidth="2" />
                   <text x="120" y="145" textAnchor="middle" fill="#f59e0b" fontWeight="bold" fontSize="14">CLIENT LAYER</text>
                   <text x="120" y="170" textAnchor="middle" fill="#a1a1aa" fontSize="11">Next.js 16 Web App</text>
-                  <text x="120" y="190" textAnchor="middle" fill="#a1a1aa" fontSize="11">HTML5 Canvas (60 FPS)</text>
-                  <text x="120" y="210" textAnchor="middle" fill="#a1a1aa" fontSize="11">Dual-Theme Engine</text>
+                  <text x="120" y="190" textAnchor="middle" fill="#a1a1aa" fontSize="11">Responsive Day UI</text>
+                  <text x="120" y="210" textAnchor="middle" fill="#a1a1aa" fontSize="11">A4 Print Support</text>
 
                   {/* Flow Arrow 1 */}
                   <path d="M200 170 L280 170" stroke="#f59e0b" strokeWidth="2.5" strokeDasharray="6 4" />
@@ -499,12 +499,12 @@ export default function ProjectReportPage() {
 
                   {/* Edge Layer */}
                   <rect x="290" y="80" width="220" height="180" rx="16" fill="#18181b" stroke="#e4e4e7" strokeWidth="2" />
-                  <text x="400" y="115" textAnchor="middle" fill="#e4e4e7" fontWeight="bold" fontSize="14">CLOUDFLARE EDGE CDN</text>
+                  <text x="400" y="115" textAnchor="middle" fill="#e4e4e7" fontWeight="bold" fontSize="14">STATIC EDGE CDN</text>
                   <rect x="310" y="135" width="180" height="35" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
-                  <text x="400" y="157" textAnchor="middle" fill="#fafafa" fontSize="11">50+ Pre-Rendered Static Pages</text>
+                  <text x="400" y="157" textAnchor="middle" fill="#fafafa" fontSize="11">85 Pre-Rendered Static Pages</text>
                   <rect x="310" y="180" width="180" height="35" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
-                  <text x="400" y="202" textAnchor="middle" fill="#fafafa" fontSize="11">Edge Caching &amp; Brotli/Gzip</text>
-                  <text x="400" y="240" textAnchor="middle" fill="#10b981" fontSize="10">TTFB &lt; 50ms (300+ PoPs)</text>
+                  <text x="400" y="202" textAnchor="middle" fill="#fafafa" fontSize="11">CDN Caching &amp; Brotli/Gzip</text>
+                  <text x="400" y="240" textAnchor="middle" fill="#10b981" fontSize="10">HTTPS Static Export (dist/)</text>
 
                   {/* Flow Arrow 2 */}
                   <path d="M510 170 L590 170" stroke="#e4e4e7" strokeWidth="2.5" strokeDasharray="6 4" />
@@ -512,18 +512,18 @@ export default function ProjectReportPage() {
 
                   {/* Backend & Ecosystem Services */}
                   <rect x="600" y="50" width="240" height="240" rx="16" fill="#18181b" stroke="#d4d4d8" strokeWidth="2" />
-                  <text x="720" y="80" textAnchor="middle" fill="#d4d4d8" fontWeight="bold" fontSize="14">ECOSYSTEM SERVICES</text>
+                  <text x="720" y="80" textAnchor="middle" fill="#d4d4d8" fontWeight="bold" fontSize="14">ECOSYSTEM APPS</text>
                   
                   <rect x="620" y="95" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="120" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 01: IT Consultation API</text>
+                  <text x="720" y="120" textAnchor="middle" fill="#fafafa" fontSize="11">abssnexus.in (Main Portal)</text>
 
                   <rect x="620" y="145" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="170" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 02: Cloud SaaS Modules</text>
+                  <text x="720" y="170" textAnchor="middle" fill="#fafafa" fontSize="11">hospital.abssnexus.in (Live)</text>
 
                   <rect x="620" y="195" width="200" height="40" rx="8" fill="#18181b" stroke="rgba(255,255,255,0.1)" />
-                  <text x="720" y="220" textAnchor="middle" fill="#fafafa" fontSize="11">Pillar 03: IntenNexus Hub API</text>
+                  <text x="720" y="220" textAnchor="middle" fill="#fafafa" fontSize="11">intennexus.com (Live EdTech)</text>
 
-                  <text x="720" y="265" textAnchor="middle" fill="#a1a1aa" fontSize="10">REST API • Resend Email • Razorpay</text>
+                  <text x="720" y="265" textAnchor="middle" fill="#a1a1aa" fontSize="10">WhatsApp / Email &bull; Optional Resend API</text>
                 </svg>
                 <p style={{ fontSize: "0.85rem", color: "#71717a", margin: "0.75rem 0 0" }}>
                   Figure 4.1: ABSS Nexus Technologies Global Edge &amp; Microservices Architecture
@@ -629,15 +629,15 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>TC-01</strong></td>
                       <td>Static Build Export</td>
-                      <td>Execute <code>next build</code> with 50+ routes</td>
-                      <td>Clean static compilation in &lt;1.5 seconds</td>
+                      <td>Execute <code>npx next build --webpack</code> with 85 routes</td>
+                      <td>Clean static compilation across all 85 pages</td>
                       <td><span className="report-status-badge badge-success">Passed</span></td>
                     </tr>
                     <tr>
                       <td><strong>TC-02</strong></td>
-                      <td>Theme Switching</td>
-                      <td>Toggle between Dark &amp; Light modes</td>
-                      <td>Theme transitions smoothly with zero smudging</td>
+                      <td>Consistent Day Theme</td>
+                      <td>Verify Light Mode &amp; A4 print stylesheet across routes</td>
+                      <td>Clean contrast and zero dark-mode residue</td>
                       <td><span className="report-status-badge badge-success">Passed</span></td>
                     </tr>
                     <tr>
@@ -673,12 +673,12 @@ export default function ProjectReportPage() {
                 <h2 className="report-chapter-title">Business Model &amp; Commercial Viability</h2>
               </div>
               <p className="report-body-text">
-                ABSS Nexus Technologies utilizes a diversified <strong>Triple-Engine Revenue Architecture</strong>:
+                ABSS Nexus Technologies follows a focused <strong>Three-Engine Bootstrap Revenue Model</strong>:
               </p>
               <ul className="report-body-text" style={{ paddingLeft: "1.5rem" }}>
-                <li><strong>Enterprise IT Contracts:</strong> Customized software solutions priced from ₹50,000 to ₹10,00,000+ per milestone delivery.</li>
-                <li><strong>B2B SaaS MRR:</strong> Modular software subscriptions from ₹999/month to ₹14,999/month providing continuous high-margin recurring cash flow.</li>
-                <li><strong>Talent Apprenticeship &amp; Placement:</strong> IntenNexus candidate training, recruitment commissions, and corporate talent pipeline partnerships.</li>
+                <li><strong>Website &amp; Custom Software Projects:</strong> Landing pages (₹7,999), Business websites (₹14,999), Corporate sites (₹29,999), E-Commerce (₹39,999+), and Custom Web Apps (₹49,999+) on 50% / 30% / 20% milestones.</li>
+                <li><strong>Automation &amp; Integrations:</strong> Email marketing, WhatsApp lead routing, and workflow automations starting from ₹12,999+.</li>
+                <li><strong>Monthly Care Retainers:</strong> Essential Care (₹1,999/mo), Business Care (₹4,999/mo), and Growth Care (₹9,999/mo) for backups, monitoring, and ongoing updates.</li>
               </ul>
             </section>
 
