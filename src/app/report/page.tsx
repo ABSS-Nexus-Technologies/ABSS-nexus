@@ -185,6 +185,12 @@ export default function ProjectReportPage() {
               >
                 abssnexus.in <ExternalLink size={12} />
               </a>
+              <Link
+                href="/presentation"
+                style={{ color: "#10b981", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.3rem", marginTop: "0.75rem", fontWeight: 700 }}
+              >
+                Interactive Slide Deck &rarr;
+              </Link>
             </div>
           </aside>
 
