@@ -91,12 +91,12 @@ export default function ProjectReportPage() {
           {/* Academic Metadata Grid */}
           <div className="report-meta-grid">
             <div className="report-meta-item">
-              <span className="report-meta-label">Author &amp; Lead Architect</span>
+              <span className="report-meta-label">Author &amp; Founder</span>
               <span className="report-meta-value">Shubham Kumar</span>
             </div>
             <div className="report-meta-item">
               <span className="report-meta-label">Project Role</span>
-              <span className="report-meta-value">Founder &amp; Systems Architect</span>
+              <span className="report-meta-value">Founder &amp; Full-Stack Developer</span>
             </div>
             <div className="report-meta-item">
               <span className="report-meta-label">Degree &amp; Discipline</span>
@@ -438,7 +438,7 @@ export default function ProjectReportPage() {
                     <tr>
                       <td><strong>FR-08</strong></td>
                       <td>Accessibility &amp; Keyboard Navigation</td>
-                      <td>Full WCAG 2.1 AAA compliance with ARIA landmarks, focus rings, and screen-reader navigable semantics.</td>
+                      <td>Semantic HTML landmarks, keyboard focus indicators, and accessible color contrast across Day/Light UI.</td>
                       <td><span className="report-status-badge badge-success"><CheckCircle size={12} /> Verified</span></td>
                     </tr>
                   </tbody>
@@ -449,9 +449,9 @@ export default function ProjectReportPage() {
               <div className="report-grid-3">
                 <div className="report-mini-card">
                   <div className="report-mini-card-icon"><Zap size={22} /></div>
-                  <h4 style={{ margin: "0 0 0.5rem" }}>Sub-Second Latency</h4>
+                  <h4 style={{ margin: "0 0 0.5rem" }}>Static-First Speed</h4>
                   <p style={{ fontSize: "0.88rem", color: "#a1a1aa", margin: 0 }}>
-                    Global Edge Time-to-First-Byte (TTFB) &lt; 50ms across 300+ Cloudflare Anycast edge locations worldwide.
+                    Pre-rendered HTML/CSS/JS bundles served directly from CDN edge caches without server-side hydration bottlenecks.
                   </p>
                 </div>
                 <div className="report-mini-card">
@@ -564,56 +564,31 @@ export default function ProjectReportPage() {
                 </div>
               </div>
 
-              <h3 className="report-section-heading">5.2 Canvas Particle Engine Physics</h3>
+              <h3 className="report-section-heading">5.2 Interactive Canvas &amp; Visual Layer</h3>
               <p className="report-body-text">
-                The interactive background particle system computes node positions using Euclidean distance thresholds:
+                Lightweight HTML5 Canvas particle backgrounds scale smoothly with device pixel ratio and pause cleanly on route transitions without blocking main-thread rendering.
               </p>
-              <div className="report-code-block">
-                {`// Distance formula for dynamic constellation edge connection\nconst dx = p1.x - p2.x;\nconst dy = p1.y - p2.y;\nconst dist = Math.sqrt(dx * dx + dy * dy);\nif (dist < maxDistance) {\n  const alpha = (1 - dist / maxDistance) * (isLight ? 0.35 : 0.45);\n  ctx.strokeStyle = \`rgba(\${primaryRGB}, \${alpha})\`;\n  ctx.lineWidth = isLight ? 0.5 : 0.8;\n  ctx.stroke();\n}`}
-              </div>
             </section>
 
             {/* CHAPTER 6 */}
             <section id="chapter-6" className="report-chapter-card">
               <div className="report-chapter-header">
                 <span className="report-chapter-eyebrow">Chapter 06</span>
-                <h2 className="report-chapter-title">Modular Architecture &amp; Code Blueprints</h2>
+                <h2 className="report-chapter-title">Modular Architecture Overview</h2>
               </div>
               <p className="report-body-text">
-                All 20+ pages across the application share a unified, ultra-modular component hierarchy. The master backdrop component <code>HeroBackdrop.tsx</code> encapsulates the dynamic image wallpaper, CSS aurora mesh, mathematical micro-grid, and canvas particle layer:
+                All 85 static routes share a modular Next.js App Router layout combining shared navigation, Day/Light Titanium &amp; Champagne Gold styling, reusable pricing/estimator components, and structured case-study views.
               </p>
-              <div className="report-code-block">
-                {`<div className={\`hero-ambient-backdrop hero-variant-\${variant}\`}>\n  {/* 3D Cybernetic Grid Wallpaper (Dark Mode Only) */}\n  <div className="hero-backdrop-image" />\n  {/* Fluid Dynamic Aurora Mesh Waves */}\n  <div className={\`hero-aurora-mesh aurora-\${variant}\`} />\n  {/* Architectural Micro-Grid Overlay */}\n  <div className="hero-backdrop-grid" />\n  {/* Interactive Hardware-Accelerated 3D Particle Network */}\n  <HeroCanvas variant={variant} />\n</div>`}
-              </div>
             </section>
 
             {/* CHAPTER 7 */}
             <section id="chapter-7" className="report-chapter-card">
               <div className="report-chapter-header">
                 <span className="report-chapter-eyebrow">Chapter 07</span>
-                <h2 className="report-chapter-title">Testing, QA &amp; Lighthouse Benchmarks</h2>
-              </div>
-              
-              <h3 className="report-section-heading">7.1 Official Google Lighthouse Audit</h3>
-              <div className="report-grid-3">
-                <div className="report-mini-card" style={{ textAlign: "center" }}>
-                  <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
-                  <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Performance</div>
-                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>LCP 0.8s • CLS 0.00 • TBT 0ms</div>
-                </div>
-                <div className="report-mini-card" style={{ textAlign: "center" }}>
-                  <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
-                  <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Accessibility</div>
-                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>WCAG 2.1 AAA Contrast</div>
-                </div>
-                <div className="report-mini-card" style={{ textAlign: "center" }}>
-                  <div style={{ fontSize: "2.5rem", fontWeight: 850, color: "#10b981" }}>100</div>
-                  <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>Best Practices &amp; SEO</div>
-                  <div style={{ fontSize: "0.78rem", color: "#71717a" }}>Modern HTML5 &amp; OpenGraph</div>
-                </div>
+                <h2 className="report-chapter-title">Testing, QA &amp; Verification</h2>
               </div>
 
-              <h3 className="report-section-heading">7.2 Formal Test Cases (TC)</h3>
+              <h3 className="report-section-heading">7.1 Formal Test Cases (TC)</h3>
               <div className="report-table-wrapper">
                 <table className="report-table">
                   <thead>

@@ -655,22 +655,27 @@
     background: transparent !important;
     border: none !important;
     padding: 0 !important;
-    margin-bottom: 2rem !important;
+    margin-bottom: 1.75rem !important;
     box-shadow: none !important;
-    page-break-before: always;
-    break-before: page;
   }
 
-  .report-chapter-card:first-child {
-    page-break-before: avoid !important;
-    break-before: avoid !important;
+  .report-chapter-header,
+  .report-section-heading,
+  .report-callout,
+  .report-mini-card,
+  .report-diagram-box,
+  .report-table tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
   }
 
   .report-formal-frame {
     border: 2px solid #000 !important;
     background: none !important;
-    page-break-before: always;
-    break-before: page;
+    page-break-after: always;
+    break-after: page;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
   }
 
   .report-main-title,
