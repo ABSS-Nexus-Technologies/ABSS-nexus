@@ -142,70 +142,70 @@ export default function HomePage() {
       </section>
 
       {/* ====================================================================
-          SECTION 2.5: THE ABSS NEXUS ECOSYSTEM (3 CORE PILLARS)
+          SECTION 2.5: 3 CORE CLIENT OFFERINGS
           ==================================================================== */}
       <section className="bento-section ecosystem-section" id="ecosystem">
         <div className="bento-container">
           <div className="bento-section-header" style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 40px' }}>
-            <span className="bento-section-eyebrow">CONGLOMERATE ECOSYSTEM &bull; 3 PILLARS</span>
+            <span className="bento-section-eyebrow">WHAT WE BUILD &bull; 3 CORE OFFERINGS</span>
             <h2 className="bento-section-title">
-              Powering the Future Through Three Synergistic Divisions
+              Focused Digital Solutions for Growing Businesses
             </h2>
             <p className="bento-section-subtitle">
-              ABSS Nexus Technologies operates a high-impact corporate ecosystem encompassing client IT consulting, proprietary business cloud platforms (ERP, CRM, HRM), and tech talent incubation via IntenNexus.
+              No confusing conglomerate jargon. We partner directly with startups, coaching institutes, clinics, and SMEs on three clear deliverables.
             </p>
           </div>
 
           <div className="ecosystem-grid">
-            {/* PILLAR 1: IT Services */}
+            {/* OFFERING 1: Website Development */}
             <div className="ecosystem-card pillar-services">
               <div>
-                <span className="ecosystem-pillar-tag">Pillar 01 &bull; Client Consulting</span>
-                <h3 className="ecosystem-title">ABSS IT Services</h3>
+                <span className="ecosystem-pillar-tag">01 &bull; Core Offering</span>
+                <h3 className="ecosystem-title">Website Development</h3>
                 <p className="ecosystem-desc">
-                  Bespoke software development, Next.js 16 platforms, mobile apps, multi-cloud DevOps, and cybersecurity built for growing businesses and enterprises worldwide.
+                  Fast, mobile-first websites designed to convert visitors into real customer inquiries — without bloated agency templates.
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#f59e0b' }}>&bull;</span>
-                    <span><strong>16 Specialized Disciplines:</strong> Web, Software, AI, Cloud, QA</span>
+                    <span><strong>Landing &amp; Business Sites:</strong> Starting at ₹7,999 &amp; ₹14,999</span>
                   </div>
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#f59e0b' }}>&bull;</span>
-                    <span><strong>Next.js 16 &amp; Cloudflare Edge:</strong> Sub-second global performance</span>
+                    <span><strong>Corporate &amp; E-Commerce:</strong> Clean UI, SEO &amp; WhatsApp routing</span>
                   </div>
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#f59e0b' }}>&bull;</span>
-                    <span><strong>Founder-Led Execution:</strong> Direct architecture oversight by Shubham Kumar</span>
+                    <span><strong>Founder-Led Delivery:</strong> Direct communication with Shubham Kumar</span>
                   </div>
                 </div>
               </div>
               <div className="ecosystem-card-footer">
-                <Link href="/services" className="bento-btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-                  <span>View 16 Services</span>
+                <Link href="/pricing" className="bento-btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                  <span>View Website Pricing</span>
                   <span aria-hidden="true">&rarr;</span>
                 </Link>
                 <Link href="/work" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', textDecoration: 'none', whiteSpace: 'nowrap' }}>
-                  Case Studies &rarr;
+                  Explore Work &rarr;
                 </Link>
               </div>
             </div>
 
-            {/* PILLAR 2: Business SaaS */}
+            {/* OFFERING 2: Business Software & Automation */}
             <div className="ecosystem-card pillar-saas">
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', marginBottom: '16px', flexWrap: 'wrap' }}>
                   <span className="ecosystem-pillar-tag" style={{ margin: 0, fontSize: '0.70rem', padding: '3px 8px' }}>
-                    Pillar 02 &bull; Business Systems
+                    02 &bull; Custom Software
                   </span>
                   <span className="saas-subdomain-pill" style={{ fontSize: '0.68rem', padding: '3px 7px' }}>
                     <span className="dot" />
-                    <span>Custom Cloud Portals</span>
+                    <span>Live Portal Available</span>
                   </span>
                 </div>
-                <h3 className="ecosystem-title">ABSS Business SaaS</h3>
+                <h3 className="ecosystem-title">Business Software &amp; Automation</h3>
                 <p className="ecosystem-desc">
-                  Custom-built operational platforms and modular SaaS blueprints for clinics, SMEs, and growing enterprises.
+                  Custom admin dashboards, client/patient portals, and practical workflow automations that cut manual paperwork.
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
@@ -220,64 +220,58 @@ export default function HomePage() {
 
                   <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
-                      <strong>📦 Custom ERP &amp; Inventory</strong>
-                      <span className="saas-subdomain-pill">Modular Blueprint</span>
+                      <strong>📦 Custom CRM &amp; Inventory</strong>
+                      <span className="saas-subdomain-pill">Tailored Scope</span>
                     </div>
                     <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                      GST Invoicing, Real-Time Inventory, Ledger &amp; Supply Chain Operations.
+                      Lead Tracking, GST Invoicing, and Order Management Tools.
                     </span>
                   </div>
 
                   <div className="ecosystem-feature-item" style={{ flexDirection: 'column', gap: '4px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
-                      <strong>🤝 Custom CRM &amp; HRM</strong>
-                      <span className="saas-subdomain-pill">Modular Blueprint</span>
+                      <strong>⚡ API &amp; Email Automation</strong>
+                      <span className="saas-subdomain-pill">From ₹12,999</span>
                     </div>
                     <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                      Lead Pipelines, Client Support, Payroll &amp; Attendance Portals.
+                      WhatsApp Workflows, Payment Gateways &amp; Lead Notifications.
                     </span>
                   </div>
                 </div>
               </div>
               <div className="ecosystem-card-footer">
-                <Link href="/ecosystem#business-saas" className="bento-btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-                  <span>Explore SaaS Suite</span>
+                <Link href="/contact#project-inquiry" className="bento-btn-primary" style={{ padding: '8px 18px', fontSize: '0.85rem', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                  <span>Discuss Custom Tool</span>
                   <span aria-hidden="true">&rarr;</span>
                 </Link>
-                <Link href="/contact#project-inquiry" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', textDecoration: 'none', whiteSpace: 'nowrap' }}>
-                  Book Demo &rarr;
-                </Link>
+                <a href="https://hospital.abssnexus.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', textDecoration: 'none', whiteSpace: 'nowrap' }}>
+                  Live Demo &rarr;
+                </a>
               </div>
             </div>
 
-            {/* PILLAR 3: IntenNexus */}
+            {/* OFFERING 3: Website Maintenance & Care */}
             <div className="ecosystem-card pillar-intennexus">
               <div>
-                <a
-                  href="https://www.intennexus.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="ecosystem-pillar-tag"
-                  style={{ display: 'inline-block', textDecoration: 'none' }}
-                >
-                  Pillar 03 &bull; EdTech &amp; Talent
-                </a>
-                <h3 className="ecosystem-title">IntenNexus</h3>
+                <span className="ecosystem-pillar-tag" style={{ display: 'inline-block' }}>
+                  03 &bull; Ongoing Care
+                </span>
+                <h3 className="ecosystem-title">Website Maintenance &amp; Support</h3>
                 <p className="ecosystem-desc">
-                  An ABSS Nexus Technologies initiative bridging academic theory and real-world tech engineering through live student internships and career mentorship.
+                  Reliable monthly care so your website stays fast, backed up, and updated — without hiring a full-time developer.
                 </p>
                 <div className="ecosystem-feature-list">
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#fbbf24' }}>&bull;</span>
-                    <span><strong>Live Production Internships:</strong> Web Dev, React, Python, Cloud, AI</span>
+                    <span><strong>Essential Care (₹1,999/mo):</strong> Backups, uptime checks &amp; updates</span>
                   </div>
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#fbbf24' }}>&bull;</span>
-                    <span><strong>Verified Experience Credentials:</strong> QR-verifiable internship certificates</span>
+                    <span><strong>Bug Fixes &amp; Speed Polish:</strong> Ongoing performance improvements</span>
                   </div>
                   <div className="ecosystem-feature-item">
                     <span style={{ color: '#fbbf24' }}>&bull;</span>
-                    <span><strong>Direct Placement Pipeline:</strong> Top performers join ABSS Nexus ventures</span>
+                    <span><strong>Separate EdTech Initiative:</strong> <a href="https://www.intennexus.com" target="_blank" rel="noopener noreferrer" style={{ color: '#fbbf24', textDecoration: 'underline' }}>IntenNexus</a> (student learning &amp; internships)</span>
                   </div>
                 </div>
               </div>
