@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import ThemeToggle from './ThemeToggle';
 
 export default function Header() {
   const pathname = usePathname();
@@ -439,9 +438,8 @@ export default function Header() {
             </div>
           </div>
 
-          {/* Right Action: Theme Toggle & Start Project CTA */}
+          {/* Right Action: Start Project CTA */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <ThemeToggle />
             <Link className="bento-nav-cta" href="/contact#project-inquiry">
               Start Project
             </Link>

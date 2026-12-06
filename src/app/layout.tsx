@@ -125,12 +125,9 @@ export default function RootLayout({
             __html: `
               (function() {
                 try {
-                  var saved = localStorage.getItem('abss_theme');
-                  var theme = saved || 'dark';
-                  document.documentElement.setAttribute('data-theme', theme);
-                  if (theme === 'dark') {
-                    document.documentElement.classList.add('dark-theme');
-                  }
+                  localStorage.removeItem('abss_theme');
+                  document.documentElement.setAttribute('data-theme', 'light');
+                  document.documentElement.classList.remove('dark-theme');
                 } catch(e) {}
               })();
             `,
