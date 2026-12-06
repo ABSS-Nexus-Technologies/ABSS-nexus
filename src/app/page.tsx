@@ -358,44 +358,44 @@ export default function HomePage() {
       <section className="bento-section" id="infrastructure" style={{ paddingTop: '20px' }}>
         <div className="bento-container">
           <div className="bento-section-header">
-            <span className="bento-section-eyebrow">Production Telemetry &amp; Architecture</span>
-            <h2 className="bento-section-title">Engineered for Sub-Second Speed &amp; 99.98% Uptime</h2>
+            <span className="bento-section-eyebrow">Architecture &amp; UI Capabilities</span>
+            <h2 className="bento-section-title">Engineered for Clean Speed &amp; Reliability</h2>
             <p className="bento-section-subtitle">
-              Live multi-cloud edge analytics, zero-downtime Anycast routing, and type-safe serverless runtimes.
+              Static-first Next.js architecture, global CDN caching, and type-safe APIs built for maintainable business software.
             </p>
           </div>
 
           <div className="bento-grid-hero">
-            {/* Card 1: Real-Time Telemetry & Traffic Stream (Col 8) */}
+            {/* Card 1: Sample Operations Dashboard UI (Col 8) */}
             <div className="bento-card bento-col-8">
               <div className="bento-card-header">
                 <div>
-                  <h3 className="bento-card-title">Real-Time Telemetry &amp; Traffic Stream</h3>
-                  <p className="bento-card-desc">Live edge analytics across 14 multi-cloud global regions.</p>
+                  <h3 className="bento-card-title">Custom Operations &amp; Analytics Dashboards</h3>
+                  <p className="bento-card-desc">Interactive admin UI preview for tracking leads, orders, and workflows.</p>
                 </div>
                 <span className="bento-badge-live">
                   <span className="live-pulse-dot" aria-hidden="true" />
-                  <span>All Nodes Operational</span>
+                  <span>UI Blueprint Preview</span>
                 </span>
               </div>
 
               {/* Stats Row */}
               <div className="analytics-stats-row">
                 <div className="analytics-stat-item">
-                  <span className="val cyan">+184.2%</span>
-                  <span className="lbl">Throughput</span>
+                  <span className="val cyan">Static-First</span>
+                  <span className="lbl">Rendering</span>
                 </div>
                 <div className="analytics-stat-item">
-                  <span className="val">18ms</span>
-                  <span className="lbl">Global Latency</span>
+                  <span className="val">Type-Safe</span>
+                  <span className="lbl">Next.js + TS</span>
                 </div>
                 <div className="analytics-stat-item">
-                  <span className="val">99.99%</span>
-                  <span className="lbl">Availability</span>
+                  <span className="val">HTTPS</span>
+                  <span className="lbl">Edge CDN</span>
                 </div>
                 <div className="analytics-stat-item">
-                  <span className="val">0</span>
-                  <span className="lbl">Dropped Requests</span>
+                  <span className="val">100%</span>
+                  <span className="lbl">Code Ownership</span>
                 </div>
               </div>
 

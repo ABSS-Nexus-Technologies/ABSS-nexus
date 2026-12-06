@@ -154,27 +154,27 @@ export default function MetaHeroShowcase() {
           <div className="meta-tab-content" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '32px', alignItems: 'center' }}>
             <div>
               <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '4px 12px', borderRadius: '999px', background: 'rgba(217, 119, 6, 0.12)', color: '#d97706', fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '14px' }}>
-                <Activity size={14} /> Next-Gen Enterprise Engineering
+                <Activity size={14} /> Founder-Led Engineering
               </div>
               <h3 style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 800, margin: '0 0 14px', color: 'var(--text-main)', lineHeight: 1.2 }}>
-                High-Performance Platforms Built on Next.js 16 &amp; Cloud Edge
+                Fast, Maintainable Platforms Built on Next.js 16 &amp; Cloud CDN
               </h3>
               <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: 1.65, margin: '0 0 24px' }}>
-                We architect sub-second full-stack web applications, microservices, mobile apps, and AI automations. 16 distinct engineering disciplines with 99.98% uptime SLA.
+                We build clean business websites, custom admin portals, and practical workflow automations with transparent milestone delivery and full source-code ownership.
               </p>
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '28px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <CheckCircle2 size={18} color="#10b981" />
-                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>16 IT Disciplines</span>
+                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>5 Core Services</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <CheckCircle2 size={18} color="#10b981" />
-                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>&lt;50ms Edge Latency</span>
+                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>Static-First Speed</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <CheckCircle2 size={18} color="#10b981" />
-                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>Zero Hydration Lag</span>
+                  <span style={{ fontSize: '0.9rem', color: 'var(--text-main)', fontWeight: 600 }}>100% Code Ownership</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <CheckCircle2 size={18} color="#10b981" />
