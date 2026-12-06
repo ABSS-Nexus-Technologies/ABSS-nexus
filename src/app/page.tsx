@@ -584,24 +584,40 @@ export default function HomePage() {
           <ProjectFilter projects={portfolioData} maxItems={6} />
 
           <div style={{ textAlign: 'center', marginTop: '44px' }}>
-            <Link className="bento-btn-glass" href="/portfolio">
-              Explore All 33 Projects in Portfolio Archive &rarr;
+            <Link className="bento-btn-glass" href="/work">
+              Explore Full Portfolio Archive &rarr;
             </Link>
           </div>
         </div>
       </section>
 
       {/* ====================================================================
-          SECTION 5: CLEAR MILESTONE-BASED DELIVERY PROCESS
+          SECTION 5: WHY BUSINESSES CHOOSE ABSS NEXUS & DELIVERY PROCESS
           ==================================================================== */}
       <section className="bento-section" id="process">
         <div className="bento-container">
           <div className="bento-section-header">
-            <span className="bento-section-eyebrow">Direct Founder-Led Execution</span>
-            <h2 className="bento-section-title">How We Deliver Every Project</h2>
+            <span className="bento-section-eyebrow">Why Businesses Choose ABSS Nexus</span>
+            <h2 className="bento-section-title">Practical Promises &amp; Clear Milestone Delivery</h2>
             <p className="bento-section-subtitle">
-              No layers of account managers or hidden handoffs. Every engagement follows a transparent 3-step milestone process with written scope and direct founder communication.
+              No fake reviews and no layers of account managers. Every engagement is backed by six straightforward commitments and direct founder communication.
             </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '28px' }}>
+            {[
+              'Direct founder communication',
+              'Transparent pricing',
+              'Clear project scope',
+              'Milestone-based delivery',
+              'Source code handover',
+              'Post-launch support',
+            ].map((item) => (
+              <div key={item} className="bento-card" style={{ padding: '16px 20px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <span style={{ color: '#10b981', fontWeight: 800 }}>✓</span>
+                <span style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--text-main)' }}>{item}</span>
+              </div>
+            ))}
           </div>
 
           <div className="testimonials-bento-grid">
