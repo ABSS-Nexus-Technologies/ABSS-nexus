@@ -336,7 +336,7 @@ export default function AboutPage() {
                       <span style={{ color: '#10b981', fontWeight: 800 }}>✓</span> Multi-Cloud Cloudflare &amp; AWS SLAs
                     </div>
                     <div style={{ fontSize: '0.84rem', color: 'var(--text-main)', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <span style={{ color: '#10b981', fontWeight: 800 }}>✓</span> Zero-Trust WAF &amp; HIPAA Hardening
+                      <span style={{ color: '#10b981', fontWeight: 800 }}>✓</span> HTTPS, RBAC &amp; OWASP Hardening
                     </div>
                     <div style={{ fontSize: '0.84rem', color: 'var(--text-main)', display: 'flex', alignItems: 'center', gap: '8px' }}>
                       <span style={{ color: '#10b981', fontWeight: 800 }}>✓</span> High-Throughput Relational SQL Schemas

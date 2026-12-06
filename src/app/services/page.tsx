@@ -19,15 +19,14 @@ export default function ServicesPage() {
         <div className="bento-container" style={{ textAlign: 'center' }}>
           <div className="bento-pill-badge">
             <span className="live-pulse-dot" aria-hidden="true" />
-            <span>Complete Engineering Catalog &bull; 16 Disciplines</span>
+            <span>5 Core Services &bull; Specialized Engineering Support</span>
           </div>
           <h1 className="bento-hero-headline" style={{ fontSize: 'clamp(2rem, 4vw, 3.4rem)' }}>
-            Comprehensive IT, Web &amp; <span className="gradient-text-hero">Software Services</span>
+            Focused Web, Software &amp; <span className="gradient-text-hero">Automation Services</span>
           </h1>
           <p className="bento-hero-subtitle" style={{ maxWidth: '720px' }}>
-            From high-speed responsive business websites to modular cloud systems, AI integrations, and proactive managed
-            support. ABSS Nexus Technologies provides end-to-end digital engineering engineered for reliability, security,
-            and measurable conversion.
+            We focus on 5 core deliverables that drive measurable business growth: Websites, Custom Software &amp; Portals,
+            UI/UX Design, Business Automation, and Monthly Cloud Care — backed by specialized technical capabilities.
           </p>
 
           <div className="bento-hero-actions">
@@ -45,12 +44,33 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* All 16 Services Bento Grid */}
-      <section className="bento-section" style={{ paddingTop: '50px' }}>
+      {/* 5 Core Offerings Highlight */}
+      <section className="bento-section" style={{ paddingTop: '24px', paddingBottom: '10px' }}>
+        <div className="bento-container">
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '14px' }}>
+            {[
+              { num: '01', title: 'Web Development', desc: 'Landing pages, business & corporate sites, e-commerce.' },
+              { num: '02', title: 'Custom Software', desc: 'Admin panels, CRM/ERP workflows, clinical & client portals.' },
+              { num: '03', title: 'UI/UX & Product Design', desc: 'Figma wireframes, interactive prototypes, clean design systems.' },
+              { num: '04', title: 'Business Automation', desc: 'Email workflows, WhatsApp routing, payment & API integrations.' },
+              { num: '05', title: 'Cloud & Care Retainers', desc: 'Hosting setup, backups, monitoring & monthly maintenance.' },
+            ].map((core) => (
+              <div key={core.num} className="bento-card" style={{ padding: '20px' }}>
+                <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--accent-cyan)', letterSpacing: '0.08em' }}>{core.num} CORE</span>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-main)', margin: '6px 0' }}>{core.title}</h3>
+                <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.5, margin: 0 }}>{core.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Specialized Engineering Catalog Grid */}
+      <section className="bento-section" style={{ paddingTop: '40px' }}>
         <div className="bento-container">
           <div className="bento-section-header">
-            <span className="bento-section-eyebrow">16 Specialized Disciplines</span>
-            <h2 className="bento-section-title">Explore Our Complete Service Capabilities</h2>
+            <span className="bento-section-eyebrow">Full Technical Catalog</span>
+            <h2 className="bento-section-title">Explore Core &amp; Specialized Capabilities</h2>
             <p className="bento-section-subtitle">
               Every service is delivered with clean architecture, accessible contrast, transparent milestones, and
               founder-led communication.

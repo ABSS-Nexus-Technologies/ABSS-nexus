@@ -13,17 +13,17 @@ interface PlatformOption {
 }
 
 const PLATFORMS: PlatformOption[] = [
-  { id: 'web', name: 'High-Speed Web Platform', baseInr: 25000, baseUsd: 350, baseDays: 7, icon: '🌐' },
-  { id: 'ecommerce', name: 'E-Commerce Storefront', baseInr: 45000, baseUsd: 600, baseDays: 12, icon: '🛍️' },
-  { id: 'saas', name: 'Custom SaaS / Cloud App', baseInr: 75000, baseUsd: 990, baseDays: 18, icon: '⚡' },
-  { id: 'mobile', name: 'Mobile App (iOS & Android)', baseInr: 65000, baseUsd: 850, baseDays: 16, icon: '📱' },
-  { id: 'ai', name: 'AI & Cloud Automation', baseInr: 55000, baseUsd: 750, baseDays: 14, icon: '🤖' },
+  { id: 'landing', name: 'Landing Page', baseInr: 7999, baseUsd: 99, baseDays: 4, icon: '🚀' },
+  { id: 'web', name: 'Business Website', baseInr: 14999, baseUsd: 189, baseDays: 7, icon: '🌐' },
+  { id: 'ecommerce', name: 'E-Commerce Storefront', baseInr: 39999, baseUsd: 499, baseDays: 14, icon: '🛍️' },
+  { id: 'saas', name: 'Custom Web App / Portal', baseInr: 49999, baseUsd: 599, baseDays: 18, icon: '⚡' },
+  { id: 'ai', name: 'Email & Workflow Automation', baseInr: 12999, baseUsd: 160, baseDays: 6, icon: '🤖' },
 ];
 
 const TIERS = [
-  { id: 'mvp', name: 'MVP / Starter', multiplier: 1.0, daysAdd: 0, desc: 'Essential core features ready for early market launch' },
-  { id: 'growth', name: 'Growth Business', multiplier: 1.5, daysAdd: 5, desc: 'Advanced workflows, high concurrency, and conversion optimizations' },
-  { id: 'enterprise', name: 'Enterprise Scale', multiplier: 2.2, daysAdd: 12, desc: 'Multi-region redundancy, strict SLA, and custom enterprise controls' },
+  { id: 'mvp', name: 'Starter Scope', multiplier: 1.0, daysAdd: 0, desc: 'Clean core build ready for immediate business launch' },
+  { id: 'growth', name: 'Business Growth', multiplier: 1.4, daysAdd: 4, desc: 'Multi-page layout, custom integrations, and conversion polish' },
+  { id: 'enterprise', name: 'Custom Scale', multiplier: 2.0, daysAdd: 10, desc: 'Role-based workflows, custom APIs, and extended support' },
 ];
 
 interface AddonOption {
@@ -35,18 +35,18 @@ interface AddonOption {
 }
 
 const ADDONS: AddonOption[] = [
-  { id: 'auth', name: 'User Auth & Role Controls (RBAC)', priceInr: 10000, priceUsd: 130, days: 2 },
-  { id: 'payment', name: 'Payment Gateway (Razorpay/Stripe)', priceInr: 8000, priceUsd: 110, days: 2 },
-  { id: 'admin', name: 'Executive Analytics & Admin Portal', priceInr: 15000, priceUsd: 200, days: 4 },
-  { id: 'ai_bot', name: 'Custom AI Assistant / Automation', priceInr: 18000, priceUsd: 240, days: 4 },
-  { id: 'security', name: 'Zero-Trust Security & OWASP Hardening', priceInr: 12000, priceUsd: 160, days: 3 },
-  { id: 'seo', name: 'Enterprise Technical SEO & Schema', priceInr: 7000, priceUsd: 95, days: 2 },
+  { id: 'auth', name: 'User Auth & Role Controls (RBAC)', priceInr: 8000, priceUsd: 100, days: 2 },
+  { id: 'payment', name: 'Payment Gateway (Razorpay/Stripe)', priceInr: 6000, priceUsd: 80, days: 2 },
+  { id: 'admin', name: 'Admin Panel & Lead Dashboard', priceInr: 12000, priceUsd: 150, days: 4 },
+  { id: 'ai_bot', name: 'WhatsApp / Email Automation Flow', priceInr: 8000, priceUsd: 100, days: 3 },
+  { id: 'security', name: 'OWASP Security & Edge WAF Setup', priceInr: 6000, priceUsd: 80, days: 2 },
+  { id: 'seo', name: 'Technical SEO & Schema Setup', priceInr: 4000, priceUsd: 55, days: 2 },
 ];
 
 export default function ProjectCostEstimator() {
   const [selectedPlatform, setSelectedPlatform] = useState<string>('web');
-  const [selectedTier, setSelectedTier] = useState<string>('growth');
-  const [selectedAddons, setSelectedAddons] = useState<string[]>(['auth', 'admin', 'seo']);
+  const [selectedTier, setSelectedTier] = useState<string>('mvp');
+  const [selectedAddons, setSelectedAddons] = useState<string[]>(['seo']);
   const [timelineSpeed, setTimelineSpeed] = useState<'standard' | 'express'>('standard');
   const [currency, setCurrency] = useState<'INR' | 'USD'>('INR');
 
