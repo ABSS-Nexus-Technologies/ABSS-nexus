@@ -274,12 +274,15 @@ export default function AboutPage() {
                     Shubham Kumar
                   </div>
                   <div style={{ fontSize: '0.85rem', color: 'var(--accent-cyan)', fontWeight: 700, marginBottom: '6px' }}>
-                    Founder &amp; Principal Solutions Architect
+                    Founder &amp; Full-Stack Developer
                   </div>
                   <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', marginBottom: '16px' }}>
-                    Jaipur Headquarters &bull; Rajasthan, India
+                    Jaipur &bull; Rajasthan, India
                   </div>
-                  <span
+                  <a
+                    href="https://shubham.abssnexus.in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
@@ -287,15 +290,16 @@ export default function AboutPage() {
                       background: 'rgba(16, 185, 129, 0.15)',
                       border: '1px solid rgba(16, 185, 129, 0.4)',
                       borderRadius: '20px',
-                      padding: '4px 14px',
+                      padding: '5px 14px',
                       fontSize: '0.76rem',
                       fontWeight: 700,
                       color: '#10b981',
+                      textDecoration: 'none',
                     }}
                   >
                     <span className="live-pulse-dot" aria-hidden="true" />
-                    Verified Principal Leadership
-                  </span>
+                    View Founder Portfolio &rarr;
+                  </a>
                 </div>
               </div>
 
@@ -405,89 +409,41 @@ export default function AboutPage() {
       </section>
 
       {/* ====================================================================
-          3B. EXECUTIVE MANAGEMENT & DEPARTMENT HEADS
+          3B. CURRENT OPERATING MODEL (HONEST FOUNDER-LED STRUCTURE)
           ==================================================================== */}
       <section className="bento-section" style={{ paddingTop: '20px' }}>
         <div className="bento-container" style={{ maxWidth: '1060px' }}>
           <div className="bento-section-header" style={{ textAlign: 'left', marginBottom: '24px' }}>
-            <span className="bento-section-eyebrow">Executive Management</span>
-            <h3 className="bento-section-title" style={{ fontSize: '1.8rem' }}>Strategic Leadership &amp; Operational Governance</h3>
+            <span className="bento-section-eyebrow">How We Operate</span>
+            <h3 className="bento-section-title" style={{ fontSize: '1.8rem' }}>Lean, Founder-Led Execution</h3>
             <p className="bento-section-subtitle" style={{ margin: 0 }}>
-              Experienced leaders guiding growth, brand strategy, and multi-team delivery excellence.
+              No bloated hierarchy or imaginary departments — direct technical accountability from kickoff to launch.
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px' }}>
-            {/* Marketing & Growth Lead */}
-            <div className="bento-card" style={{ padding: '28px', display: 'flex', gap: '22px', alignItems: 'center' }}>
-              <div
-                style={{
-                  width: '110px',
-                  height: '130px',
-                  borderRadius: '14px',
-                  overflow: 'hidden',
-                  flexShrink: 0,
-                  border: '1px solid rgba(245, 158, 11, 0.3)',
-                  background: 'var(--bg-card)',
-                }}
-              >
-                <img
-                  src="/assets/images/marketing-lead.webp"
-                  alt="Head of Marketing &amp; Brand Strategy at ABSS Nexus Technologies"
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
-                  loading="lazy"
-                />
-              </div>
-              <div>
-                <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '6px', color: 'var(--accent-cyan)' }}>
-                  Marketing &amp; Growth
-                </span>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '4px 0 2px' }}>
-                  Head of Marketing &amp; Brand Strategy
-                </h4>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
-                  Growth Partnerships &bull; Client Acquisition
-                </div>
-                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5, margin: 0 }}>
-                  Drives brand positioning, omnichannel awareness, and strategic enterprise growth pipelines for ABSS Nexus Technologies.
-                </p>
-              </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '24px' }}>
+            <div className="bento-card" style={{ padding: '28px' }}>
+              <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '10px', color: 'var(--accent-cyan)' }}>
+                Direct Accountability
+              </span>
+              <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '6px 0 8px' }}>
+                Founder-Led Architecture &amp; Delivery
+              </h4>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
+                Every website, custom dashboard, and automation workflow is scoped, built, and reviewed directly by Shubham Kumar — ensuring fast turnaround and clear communication.
+              </p>
             </div>
 
-            {/* Management & Operations Head */}
-            <div className="bento-card" style={{ padding: '28px', display: 'flex', gap: '22px', alignItems: 'center' }}>
-              <div
-                style={{
-                  width: '110px',
-                  height: '130px',
-                  borderRadius: '14px',
-                  overflow: 'hidden',
-                  flexShrink: 0,
-                  border: '1px solid rgba(16, 185, 129, 0.3)',
-                  background: 'var(--bg-card)',
-                }}
-              >
-                <img
-                  src="/assets/images/management-head.webp"
-                  alt="Head of Corporate Operations &amp; Delivery at ABSS Nexus Technologies"
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
-                  loading="lazy"
-                />
-              </div>
-              <div>
-                <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '6px', color: '#10b981', borderColor: 'rgba(16, 185, 129, 0.4)' }}>
-                  Operations &amp; Delivery
-                </span>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '4px 0 2px' }}>
-                  Head of Corporate Operations &amp; Delivery
-                </h4>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
-                  Agile Sprint Governance &bull; Quality SLAs
-                </div>
-                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5, margin: 0 }}>
-                  Oversees engineering sprint delivery, cross-team milestone management, and strict SLA fulfillment across all enterprise clients.
-                </p>
-              </div>
+            <div className="bento-card" style={{ padding: '28px' }}>
+              <span className="bento-badge-live" style={{ fontSize: '0.72rem', marginBottom: '10px', color: '#10b981', borderColor: 'rgba(16, 185, 129, 0.4)' }}>
+                Flexible Capacity
+              </span>
+              <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-main)', margin: '6px 0 8px' }}>
+                Specialist Collaborators on Demand
+              </h4>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
+                When projects require specialized UI/UX polish or additional development capacity, we bring in trusted freelance specialists on a scoped milestone basis.
+              </p>
             </div>
           </div>
         </div>
