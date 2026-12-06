@@ -2,231 +2,78 @@
 
 import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { ChevronLeft, ChevronRight, Download, Maximize2, Minimize2, FileText } from 'lucide-react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  Download,
+  Maximize2,
+  Minimize2,
+  FileText,
+  LayoutGrid,
+  X,
+  ArrowRight,
+  ShieldCheck,
+  CheckCircle2,
+  AlertTriangle,
+  Sparkles,
+  Globe,
+  Cpu,
+  Layers,
+  Lock,
+  Activity,
+  Rocket,
+  ExternalLink,
+  Code2,
+  MonitorSmartphone,
+  Server,
+} from 'lucide-react';
 
-interface SlideItem {
+interface SlideMeta {
   num: number;
+  shortLabel: string;
   eyebrow: string;
   title: string;
-  type: 'cover' | 'two-col' | 'single' | 'three-col' | 'showcase' | 'closing';
-  subtitle?: string;
-  leftTitle?: string;
-  leftPoints?: { lead?: string; text: string }[];
-  rightTitle?: string;
-  rightPoints?: { lead?: string; text: string }[];
-  col3Title?: string;
-  col3Points?: { lead?: string; text: string }[];
-  image?: string;
+  kicker?: string;
 }
 
-const SLIDES: SlideItem[] = [
-  {
-    num: 1,
-    eyebrow: 'Academic Project Presentation • 2025 – 2026',
-    title: 'ABSS Nexus Technologies',
-    subtitle: 'Full-Stack Web Platform, Live Clinical Portal & Modular Business Ecosystem',
-    type: 'cover',
-  },
-  {
-    num: 2,
-    eyebrow: 'Chapter 01',
-    title: 'Introduction & Problem Statement',
-    type: 'two-col',
-    leftTitle: 'Problems Identified',
-    leftPoints: [
-      { lead: 'High Agency Costs', text: 'Small businesses and coaching institutes struggle with steep retainers for basic websites.' },
-      { lead: 'Manual Paperwork', text: 'Clinics and SMEs rely on scattered spreadsheets and manual WhatsApp follow-ups.' },
-      { lead: 'Slow Legacy Templates', text: 'Bloated templates suffer from weak mobile UX, unclear pricing, and poor lead capture.' },
-      { lead: 'Practical Skill Gap', text: 'Students lack hands-on exposure to real Next.js, TypeScript, Git, and deployment workflows.' },
-    ],
-    rightTitle: 'Proposed Solution (ABSS Nexus)',
-    rightPoints: [
-      { lead: 'Fast Static-First Web', text: 'Pre-rendered Next.js 16 architecture delivering clean speed without server bloat.' },
-      { lead: 'Practical Software Portals', text: 'Role-based web apps like our live Hospital Management System (hospital.abssnexus.in).' },
-      { lead: 'Transparent Pricing', text: 'Clear starting packages (₹7,999+) and milestone billing (50% / 30% / 20%).' },
-      { lead: 'Guided Learning Hub', text: 'IntenNexus (intennexus.com) bridges academic theory with real web builds.' },
-    ],
-  },
-  {
-    num: 3,
-    eyebrow: 'Chapter 02',
-    title: 'Project Objectives & Scope',
-    type: 'single',
-    leftTitle: 'Core Engineering Objectives',
-    leftPoints: [
-      { lead: 'Multi-Route Web Platform', text: 'Build and statically export 85+ pre-rendered routes covering Services, Work, Pricing, About, Trust, and Report.' },
-      { lead: 'Live Clinical Web Application', text: 'Deploy a working multi-role Hospital Management System (Staff & Admin, Patient Portal, Pharmacy) at hospital.abssnexus.in.' },
-      { lead: 'Transparent Commercial Engine', text: 'Provide a unified Pricing Table and interactive Project Cost Estimator in INR and USD.' },
-      { lead: 'Lead Capture & Fallback Reliability', text: 'Implement Zod-validated /api/contact endpoint with Resend email plus WhatsApp & Email fallback on static hosts.' },
-      { lead: 'Governance & Trust', text: 'Publish dedicated /trust verification page, Privacy Policy, Terms & Conditions, and A4-printable /report.' },
-    ],
-  },
-  {
-    num: 4,
-    eyebrow: 'Chapter 03',
-    title: 'ABSS Nexus Ecosystem Overview',
-    type: 'three-col',
-    leftTitle: '01. Core Client Services',
-    leftPoints: [
-      { lead: 'Focus', text: '5 Primary Client Offerings' },
-      { lead: 'Offerings', text: 'Website Dev, Custom Software, E-Commerce, UI/UX Design, Digital Growth.' },
-      { lead: 'Pricing', text: '₹7,999 to ₹49,999+ & Care plans from ₹1,999/mo.' },
-    ],
-    rightTitle: '02. Portals & Blueprints',
-    rightPoints: [
-      { lead: 'Live Portal', text: 'hospital.abssnexus.in (Admin Command Center, Patient & Pharmacy).' },
-      { lead: 'Live Showcase', text: 'shubham.abssnexus.in (Founder Portfolio).' },
-      { lead: 'In Development', text: 'ABSS ERP, CRM & HRM modular blueprints (/products/*).' },
-    ],
-    col3Title: '03. IntenNexus Hub',
-    col3Points: [
-      { lead: 'Platform', text: 'intennexus.com (Completed & Live).' },
-      { lead: 'Focus', text: 'Developer learning, Git workflows, and supervised project builds.' },
-      { lead: 'Outcome', text: 'Clear completion criteria & verifiable certificates.' },
-    ],
-  },
-  {
-    num: 5,
-    eyebrow: 'Chapter 04',
-    title: 'Technology Stack & Tools Used',
-    type: 'two-col',
-    leftTitle: 'Frontend & Design Stack',
-    leftPoints: [
-      { lead: 'Framework', text: 'Next.js 16.4.6 (App Router, Static Export output: "export")' },
-      { lead: 'UI Library', text: 'React 19.3.1 & Lucide React 1.73.0 Icons' },
-      { lead: 'Language', text: 'TypeScript 7.0.2 (Strict Type Checking)' },
-      { lead: 'Styling', text: 'Modular CSS (Day/Light Titanium & Champagne Gold) + A4 Print CSS' },
-    ],
-    rightTitle: 'Backend, Validation & Deployment',
-    rightPoints: [
-      { lead: 'Validation', text: 'Zod 4.6.7 Schema Input Sanitization' },
-      { lead: 'Email & Routing', text: 'Resend 6.34.1 API + WhatsApp/Email Static Fallbacks' },
-      { lead: 'Error Monitoring', text: 'Sentry Node SDK 11.9.0 Integration' },
-      { lead: 'Hosting & VCS', text: 'Static Edge CDN (dist/) + Dual Git Remote Sync' },
-    ],
-  },
-  {
-    num: 6,
-    eyebrow: 'Chapter 05',
-    title: 'System Architecture & Data Flow',
-    type: 'three-col',
-    leftTitle: '1. Client Layer',
-    leftPoints: [
-      { lead: 'Responsive UI', text: 'Mobile (360px/390px), Tablet (768px), Desktop (1440px).' },
-      { lead: 'Client State', text: 'Interactive filters, pricing toggles, and cost estimator.' },
-      { lead: 'Print Engine', text: 'Dedicated @media print A4 formatting on /report.' },
-    ],
-    rightTitle: '2. Static Edge Layer',
-    rightPoints: [
-      { lead: 'Static Export', text: '85+ pre-rendered HTML/CSS/JS pages in dist/.' },
-      { lead: 'CDN Delivery', text: 'Fast cached static assets with zero origin DB lag.' },
-      { lead: 'SEO & Sitemap', text: 'Dynamic sitemap.xml & robots.txt generation.' },
-    ],
-    col3Title: '3. Services & API Layer',
-    col3Points: [
-      { lead: 'Lead Capture', text: '8-field Project Inquiry Form -> /api/contact or WhatsApp/Email.' },
-      { lead: 'Live Portals', text: 'hospital.abssnexus.in & intennexus.com integrations.' },
-      { lead: 'Security', text: 'HTTPS transport, rate limiting & Zod validation.' },
-    ],
-  },
-  {
-    num: 7,
-    eyebrow: 'Chapter 06',
-    title: 'Core Website Modules Implemented',
-    type: 'two-col',
-    leftTitle: 'Discovery & Showcase Modules',
-    leftPoints: [
-      { lead: 'Homepage (/)', text: 'Clear value proposition, 3 core offerings, 5 primary services, 6 client commitments, 3-step delivery process.' },
-      { lead: 'Services (/services/[slug])', text: '5 core offerings highlighted with full capability detail pages.' },
-      { lead: 'Portfolio (/work)', text: '33 case studies filterable into Live & Client, ABSS Internal Products, and Demo & Concept Blueprints.' },
-    ],
-    rightTitle: 'Conversion & Governance Modules',
-    rightPoints: [
-      { lead: 'Pricing (/pricing)', text: 'One-time packages (₹7,999 – ₹49,999+), Monthly Care (₹1,999+), and synchronized Cost Estimator.' },
-      { lead: 'Trust & Legal (/trust)', text: 'Honest business identity, Privacy Policy, Terms, Refund & Support policies.' },
-      { lead: 'Contact (/contact)', text: '8-field inquiry form with Company & Timeline fields + pre-filled WhatsApp/Email fallback.' },
-    ],
-  },
-  {
-    num: 8,
-    eyebrow: 'Chapter 07',
-    title: 'Live Deployment: Hospital Management System',
-    type: 'showcase',
-    leftTitle: 'hospital.abssnexus.in Features',
-    leftPoints: [
-      { lead: 'Live URL', text: 'https://hospital.abssnexus.in' },
-      { lead: 'Staff & Admin Portal', text: 'Admin Command Center with KPI cards, user management, departments & financial overview.' },
-      { lead: 'Patient Portal', text: 'Self-service login/registration for appointments, prescriptions & lab reports.' },
-      { lead: 'Pharmacy Module', text: 'Dedicated workflow portal for medicine dispensing & stock tracking.' },
-      { lead: 'Role-Based Auth', text: 'Supports 7+ hospital roles across clinical & admin teams.' },
-    ],
-    image: '/assets/images/projects/hospital-abssnexus-live.png',
-  },
-  {
-    num: 9,
-    eyebrow: 'Chapter 08',
-    title: 'Security, Validation & Trust Governance',
-    type: 'two-col',
-    leftTitle: 'Technical Safeguards',
-    leftPoints: [
-      { lead: 'Input Validation', text: 'Strict Zod schema validation on /api/contact for name, email, phone, company, service, budget, timeline & message.' },
-      { lead: 'Rate Limiting', text: 'In-memory sliding window rate limiter (5 requests per 10 min) protecting against form spam.' },
-      { lead: 'Transport Security', text: 'Encrypted HTTPS delivery across main domain and live subdomains.' },
-    ],
-    rightTitle: 'Commercial & Trust Standards',
-    rightPoints: [
-      { lead: 'Honest Claims Policy', text: 'Removed unverified metrics, placeholder testimonials, and unverified MSME/UDYAM badges.' },
-      { lead: '100% IP Ownership', text: 'Full source code and repository ownership transferred to client upon final milestone.' },
-      { lead: 'Clear Milestones', text: 'Written SOW + 50% advance, 30% staging approval, and 20% final handover.' },
-    ],
-  },
-  {
-    num: 10,
-    eyebrow: 'Chapter 09',
-    title: 'Testing, Quality Assurance & Verification',
-    type: 'single',
-    leftTitle: 'Verification Summary',
-    leftPoints: [
-      { lead: 'Static Production Build', text: 'npx next build --webpack compiled cleanly across all static pages with zero TypeScript errors.' },
-      { lead: 'Cross-Viewport Responsive QA', text: 'Verified 360px, 390px (mobile), 768px (tablet), and 1440px (desktop) layouts with zero horizontal overflow.' },
-      { lead: 'Live Subdomain Verification', text: 'Tested hospital.abssnexus.in Admin Dashboard and shubham.abssnexus.in live rendering with zero console errors.' },
-      { lead: 'Contact Form & Fallback QA', text: 'Tested /contact form validation and verified WhatsApp/Email fallback buttons on static hosting.' },
-      { lead: 'Asset & Code Hygiene', text: 'Removed Day/Night toggle and deleted 173 unused files (15.20 MB freed) with clean sitemap.xml updates.' },
-    ],
-  },
-  {
-    num: 11,
-    eyebrow: 'Chapter 10',
-    title: 'Key Outcomes & Future Roadmap',
-    type: 'two-col',
-    leftTitle: 'Project Outcomes Achieved',
-    leftPoints: [
-      { lead: 'Production Deployment', text: 'Live website at abssnexus.in synced across GitHub main & nextjs-migration branches.' },
-      { lead: 'Real Live Proof', text: 'Hospital Management System (hospital.abssnexus.in), Founder Portfolio, and IntenNexus live.' },
-      { lead: 'Sales-Ready Assets', text: 'Client Closing Kit (outreach scripts, SOW, 50/30/20 contract) and Official A4 Report ready.' },
-    ],
-    rightTitle: 'Future Scope (2026 – 2027)',
-    rightPoints: [
-      { lead: 'First Paid Clients', text: 'Acquire initial coaching, clinic, and SME clients under ₹7,999 – ₹49,999+ packages.' },
-      { lead: 'Recurring Retainers', text: 'Build predictable monthly maintenance revenue via Essential & Business Care plans.' },
-      { lead: 'SaaS Validation', text: 'Graduate ABSS ERP, CRM, and HRM from In Development to validated paying deployments.' },
-    ],
-  },
-  {
-    num: 12,
-    eyebrow: 'Conclusion',
-    title: 'THANK YOU',
-    subtitle: 'Questions & Live Demonstration',
-    type: 'closing',
-  },
+const SLIDES: SlideMeta[] = [
+  { num: 1, shortLabel: 'Cover', eyebrow: 'Academic Project Presentation • 2025 – 2026', title: 'ABSS Nexus Technologies', kicker: 'Full-Stack Web Platform, Live Clinical Portal & Modular Business Ecosystem' },
+  { num: 2, shortLabel: 'Problem & Solution', eyebrow: 'Chapter 01 • Context', title: 'Problem Statement vs. ABSS Nexus Solution' },
+  { num: 3, shortLabel: 'Objectives', eyebrow: 'Chapter 02 • Scope', title: 'Core Engineering Objectives & Deliverables' },
+  { num: 4, shortLabel: 'Ecosystem', eyebrow: 'Chapter 03 • Architecture', title: 'ABSS Nexus 3-Pillar Ecosystem Overview' },
+  { num: 5, shortLabel: 'Tech Stack', eyebrow: 'Chapter 04 • Engineering', title: 'Technology Stack & Production Tooling' },
+  { num: 6, shortLabel: 'System Flow', eyebrow: 'Chapter 05 • Data Flow', title: 'System Architecture & Static-Edge Pipeline' },
+  { num: 7, shortLabel: 'Web Modules', eyebrow: 'Chapter 06 • Platform', title: 'Core Website Modules & Commercial Engine' },
+  { num: 8, shortLabel: 'Hospital Live', eyebrow: 'Chapter 07 • Live Proof', title: 'Live Clinical Portal: hospital.abssnexus.in' },
+  { num: 9, shortLabel: 'Portfolio & Hub', eyebrow: 'Chapter 08 • Live Proof', title: 'Founder Showcase & IntenNexus Learning Hub' },
+  { num: 10, shortLabel: 'Security & Trust', eyebrow: 'Chapter 09 • Governance', title: 'Security Safeguards, Validation & Trust Standards' },
+  { num: 11, shortLabel: 'QA & Testing', eyebrow: 'Chapter 10 • Verification', title: 'Testing, Responsive QA & Build Verification' },
+  { num: 12, shortLabel: 'Outcomes & Q&A', eyebrow: 'Conclusion • 2026 – 2027', title: 'Key Outcomes, Roadmap & Live Q&A' },
 ];
 
 export default function PresentationPage() {
   const [current, setCurrent] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [showGrid, setShowGrid] = useState(false);
 
   const prev = useCallback(() => setCurrent((c) => Math.max(0, c - 1)), []);
   const next = useCallback(() => setCurrent((c) => Math.min(SLIDES.length - 1, c + 1)), []);
+
+  const toggleFullscreen = useCallback(() => {
+    const el = document.getElementById('presentation-stage');
+    if (!el) return;
+    if (!document.fullscreenElement) {
+      el.requestFullscreen().then(() => setIsFullscreen(true)).catch(() => {});
+    } else {
+      document.exitFullscreen().then(() => setIsFullscreen(false)).catch(() => {});
+    }
+  }, []);
+
+  useEffect(() => {
+    const onFsChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -236,44 +83,92 @@ export default function PresentationPage() {
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         prev();
+      } else if (e.key.toLowerCase() === 'g') {
+        setShowGrid((g) => !g);
+      } else if (e.key.toLowerCase() === 'f') {
+        toggleFullscreen();
+      } else if (e.key === 'Escape' && showGrid) {
+        setShowGrid(false);
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [next, prev]);
-
-  const toggleFullscreen = () => {
-    const el = document.getElementById('presentation-stage');
-    if (!el) return;
-    if (!document.fullscreenElement) {
-      el.requestFullscreen().then(() => setIsFullscreen(true)).catch(() => {});
-    } else {
-      document.exitFullscreen().then(() => setIsFullscreen(false)).catch(() => {});
-    }
-  };
+  }, [next, prev, toggleFullscreen, showGrid]);
 
   const slide = SLIDES[current];
+  const progressPct = ((current + 1) / SLIDES.length) * 100;
 
   return (
-    <main style={{ padding: '28px 0 70px' }}>
-      <div className="bento-container" style={{ maxWidth: '1160px' }}>
+    <main style={{ padding: '24px 0 96px', background: 'linear-gradient(180deg, #fafaf9 0%, #f4f4f5 100%)', minHeight: 'calc(100vh - 80px)' }}>
+      <div className="bento-container" style={{ maxWidth: '1220px' }}>
         {/* Top Controls Bar */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '20px' }}>
-          <div>
-            <span style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--accent-cyan)', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
-              Interactive Project Presentation
-            </span>
-            <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.4rem, 2.5vw, 2rem)', margin: '2px 0 0', color: 'var(--text-main)' }}>
-              ABSS Nexus Technologies &mdash; College Viva Slide Deck
-            </h1>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '14px',
+            marginBottom: '18px',
+            background: '#ffffff',
+            border: '1px solid #e4e4e7',
+            borderRadius: '16px',
+            padding: '14px 20px',
+            boxShadow: '0 4px 20px rgba(0,0,0,0.04)',
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <div
+              style={{
+                width: '40px',
+                height: '40px',
+                borderRadius: '10px',
+                background: 'linear-gradient(135deg, #18181b 0%, #27272a 100%)',
+                border: '1px solid #d97706',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#fbbf24',
+                fontWeight: 800,
+                fontSize: '0.9rem',
+              }}
+            >
+              {String(slide.num).padStart(2, '0')}
+            </div>
+            <div>
+              <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#b45309', letterSpacing: '0.09em', textTransform: 'uppercase' }}>
+                Interactive Keynote Deck &bull; {SLIDES.length} Slides
+              </span>
+              <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.15rem, 2vw, 1.45rem)', margin: '1px 0 0', color: '#18181b', fontWeight: 800 }}>
+                ABSS Nexus Technologies &mdash; College Viva Presentation
+              </h1>
+            </div>
           </div>
 
-          <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
+            <button
+              type="button"
+              onClick={() => setShowGrid((g) => !g)}
+              className="bento-btn-glass"
+              style={{
+                padding: '8px 14px',
+                fontSize: '0.84rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                cursor: 'pointer',
+                background: showGrid ? '#fef3c7' : undefined,
+                borderColor: showGrid ? '#d97706' : undefined,
+              }}
+            >
+              <LayoutGrid size={15} />
+              <span>All Slides (G)</span>
+            </button>
             <a
               href="/ABSS_NEXUS_COLLEGE_PPT.pptx"
               download
               className="bento-btn-primary"
-              style={{ padding: '9px 16px', fontSize: '0.86rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+              style={{ padding: '8px 15px', fontSize: '0.84rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
             >
               <Download size={15} />
               <span>Download .PPTX</span>
@@ -281,201 +176,989 @@ export default function PresentationPage() {
             <Link
               href="/report"
               className="bento-btn-glass"
-              style={{ padding: '9px 16px', fontSize: '0.86rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+              style={{ padding: '8px 14px', fontSize: '0.84rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
             >
               <FileText size={15} />
-              <span>Project Report</span>
+              <span>Official Report</span>
             </Link>
             <button
               type="button"
               onClick={toggleFullscreen}
               className="bento-btn-glass"
-              style={{ padding: '9px 14px', fontSize: '0.86rem', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer' }}
+              style={{ padding: '8px 14px', fontSize: '0.84rem', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer' }}
             >
               {isFullscreen ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
-              <span>{isFullscreen ? 'Exit' : 'Fullscreen'}</span>
+              <span>{isFullscreen ? 'Exit' : 'Present (F)'}</span>
             </button>
           </div>
         </div>
 
-        {/* 16:9 Slide Stage */}
+        {/* Slide Overview Grid Drawer */}
+        {showGrid && (
+          <div
+            style={{
+              marginBottom: '18px',
+              background: '#18181b',
+              borderRadius: '18px',
+              padding: '20px',
+              border: '1px solid #3f3f46',
+              boxShadow: '0 20px 50px rgba(0,0,0,0.2)',
+            }}
+          >
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
+              <span style={{ color: '#fbbf24', fontWeight: 700, fontSize: '0.88rem', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+                Jump to Any Slide (1 &ndash; 12)
+              </span>
+              <button
+                type="button"
+                onClick={() => setShowGrid(false)}
+                style={{ background: 'transparent', border: 'none', color: '#a1a1aa', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.84rem' }}
+              >
+                <X size={16} /> Close
+              </button>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(185px, 1fr))', gap: '10px' }}>
+              {SLIDES.map((s, idx) => {
+                const active = idx === current;
+                return (
+                  <button
+                    key={s.num}
+                    type="button"
+                    onClick={() => {
+                      setCurrent(idx);
+                      setShowGrid(false);
+                    }}
+                    style={{
+                      textAlign: 'left',
+                      padding: '12px 14px',
+                      borderRadius: '12px',
+                      border: active ? '2px solid #fbbf24' : '1px solid #3f3f46',
+                      background: active ? 'rgba(217, 119, 6, 0.18)' : '#27272a',
+                      cursor: 'pointer',
+                      color: '#fafafa',
+                    }}
+                  >
+                    <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#fbbf24', marginBottom: '4px' }}>
+                      SLIDE {String(s.num).padStart(2, '0')}
+                    </div>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#ffffff', lineHeight: 1.3 }}>
+                      {s.shortLabel}
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* Main 16:9 Slide Stage */}
         <div
           id="presentation-stage"
           style={{
-            borderRadius: '18px',
+            borderRadius: isFullscreen ? '0px' : '22px',
             overflow: 'hidden',
-            border: '1px solid var(--border-subtle)',
-            boxShadow: '0 20px 50px rgba(0, 0, 0, 0.1)',
-            background: slide.type === 'cover' || slide.type === 'closing' ? '#18181b' : '#ffffff',
-            minHeight: '540px',
+            border: isFullscreen ? 'none' : '1px solid #d4d4d8',
+            boxShadow: '0 28px 70px rgba(24, 24, 27, 0.14)',
+            background: current === 0 || current === 11 ? '#121215' : '#ffffff',
+            minHeight: isFullscreen ? '100vh' : '610px',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'space-between',
+            position: 'relative',
           }}
         >
-          {/* Slide Content */}
-          {slide.type === 'cover' && (
-            <div style={{ padding: '54px 48px', color: '#fafafa', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', borderBottom: '6px solid #d97706' }}>
-              <div>
-                <img src="/assets/images/logo/abss-nexus-official-logo-dark.png" alt="ABSS Nexus Logo" style={{ height: '56px', width: 'auto', marginBottom: '36px' }} />
-                <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#fbbf24', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '10px' }}>
-                  {slide.eyebrow}
-                </div>
-                <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.1rem, 4vw, 3.2rem)', fontWeight: 800, margin: '0 0 14px', color: '#ffffff' }}>
-                  {slide.title}
-                </h2>
-                <p style={{ fontSize: '1.2rem', color: '#d4d4d8', maxWidth: '760px', lineHeight: 1.5, margin: 0 }}>
-                  {slide.subtitle}
-                </p>
-              </div>
-              <div style={{ marginTop: '48px', paddingTop: '20px', borderTop: '1px solid rgba(255,255,255,0.12)' }}>
-                <div style={{ fontSize: '1.05rem', fontWeight: 700, color: '#ffffff', marginBottom: '4px' }}>
-                  Presented By: Shubham Kumar (Founder &amp; Full-Stack Developer)
-                </div>
-                <div style={{ fontSize: '0.9rem', color: '#fbbf24' }}>
-                  Jaipur, Rajasthan, India &bull; https://abssnexus.in &bull; +91 76888 99205
-                </div>
-              </div>
-            </div>
-          )}
-
-          {slide.type === 'closing' && (
-            <div style={{ padding: '70px 48px', color: '#fafafa', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', borderBottom: '6px solid #d97706' }}>
-              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.4rem, 5vw, 3.8rem)', fontWeight: 800, color: '#fbbf24', margin: '0 0 12px' }}>
-                {slide.title}
-              </h2>
-              <p style={{ fontSize: '1.35rem', fontWeight: 700, color: '#ffffff', margin: '0 0 28px' }}>
-                {slide.subtitle}
-              </p>
-              <div style={{ fontSize: '1rem', color: '#d4d4d8', marginBottom: '8px' }}>
-                Shubham Kumar &bull; ABSS Nexus Technologies &bull; Jaipur, Rajasthan, India
-              </div>
-              <div style={{ fontSize: '0.95rem', color: '#fbbf24' }}>
-                https://abssnexus.in &bull; https://hospital.abssnexus.in &bull; +91 76888 99205 &bull; abssnexus@gmail.com
-              </div>
-            </div>
-          )}
-
-          {slide.type !== 'cover' && slide.type !== 'closing' && (
-            <>
-              {/* Slide Header */}
-              <div style={{ background: '#18181b', padding: '18px 32px', borderBottom: '3px solid #d97706', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <div>
-                  <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#fbbf24', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
-                    {slide.eyebrow}
-                  </div>
-                  <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.25rem, 2.2vw, 1.7rem)', fontWeight: 700, color: '#ffffff', margin: '2px 0 0' }}>
-                    {slide.title}
-                  </h2>
-                </div>
-                <span style={{ fontSize: '0.88rem', fontWeight: 700, color: '#fbbf24' }}>
-                  {slide.num} / {SLIDES.length}
-                </span>
-              </div>
-
-              {/* Slide Body */}
-              <div style={{ padding: '28px 32px', flex: 1, display: 'grid', gridTemplateColumns: slide.type === 'single' ? '1fr' : slide.type === 'three-col' ? 'repeat(auto-fit, minmax(240px, 1fr))' : 'repeat(auto-fit, minmax(290px, 1fr))', gap: '20px', alignItems: 'stretch' }}>
-                {slide.leftPoints && (
-                  <div style={{ background: '#f4f4f5', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '22px' }}>
-                    {slide.leftTitle && <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#b45309', margin: '0 0 12px' }}>{slide.leftTitle}</h3>}
-                    <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '10px', color: '#3f3f46', fontSize: '0.94rem', lineHeight: 1.5 }}>
-                      {slide.leftPoints.map((pt, i) => (
-                        <li key={i}>
-                          {pt.lead && <strong style={{ color: '#18181b' }}>{pt.lead}: </strong>}
-                          <span>{pt.text}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {slide.rightPoints && (
-                  <div style={{ background: '#f4f4f5', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '22px' }}>
-                    {slide.rightTitle && <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#b45309', margin: '0 0 12px' }}>{slide.rightTitle}</h3>}
-                    <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '10px', color: '#3f3f46', fontSize: '0.94rem', lineHeight: 1.5 }}>
-                      {slide.rightPoints.map((pt, i) => (
-                        <li key={i}>
-                          {pt.lead && <strong style={{ color: '#18181b' }}>{pt.lead}: </strong>}
-                          <span>{pt.text}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {slide.col3Points && (
-                  <div style={{ background: '#f4f4f5', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '22px' }}>
-                    {slide.col3Title && <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#b45309', margin: '0 0 12px' }}>{slide.col3Title}</h3>}
-                    <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '10px', color: '#3f3f46', fontSize: '0.94rem', lineHeight: 1.5 }}>
-                      {slide.col3Points.map((pt, i) => (
-                        <li key={i}>
-                          {pt.lead && <strong style={{ color: '#18181b' }}>{pt.lead}: </strong>}
-                          <span>{pt.text}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {slide.image && (
-                  <div style={{ background: '#18181b', borderRadius: '12px', padding: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <img src={slide.image} alt={slide.title} style={{ width: '100%', height: 'auto', borderRadius: '8px', objectFit: 'contain' }} />
-                  </div>
-                )}
-              </div>
-
-              {/* Slide Footer */}
-              <div style={{ padding: '10px 32px', borderTop: '1px solid #e4e4e7', fontSize: '0.78rem', color: '#71717a', display: 'flex', justifyContent: 'space-between' }}>
-                <span>ABSS Nexus Technologies &bull; abssnexus.in</span>
-                <span>Use &larr; / &rarr; arrow keys to navigate</span>
-              </div>
-            </>
-          )}
-        </div>
-
-        {/* Bottom Navigation Controls & Slide Dots */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px', marginTop: '20px' }}>
-          <button
-            type="button"
-            onClick={prev}
-            disabled={current === 0}
-            className="bento-btn-glass"
-            style={{ padding: '10px 18px', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: current === 0 ? 'not-allowed' : 'pointer', opacity: current === 0 ? 0.45 : 1 }}
-          >
-            <ChevronLeft size={16} />
-            <span>Previous Slide</span>
-          </button>
-
-          <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', justifyContent: 'center' }}>
-            {SLIDES.map((s, idx) => (
-              <button
-                key={s.num}
-                type="button"
-                onClick={() => setCurrent(idx)}
-                aria-label={`Go to slide ${s.num}`}
-                style={{
-                  width: idx === current ? '28px' : '10px',
-                  height: '10px',
-                  borderRadius: '999px',
-                  border: 'none',
-                  cursor: 'pointer',
-                  background: idx === current ? '#d97706' : '#d4d4d8',
-                  transition: 'all 0.2s ease',
-                }}
-              />
-            ))}
+          {/* Top Progress Bar */}
+          <div style={{ height: '4px', width: '100%', background: current === 0 || current === 11 ? '#27272a' : '#f4f4f5' }}>
+            <div
+              style={{
+                height: '100%',
+                width: `${progressPct}%`,
+                background: 'linear-gradient(90deg, #d97706 0%, #fbbf24 100%)',
+                transition: 'width 0.3s ease',
+              }}
+            />
           </div>
 
-          <button
-            type="button"
-            onClick={next}
-            disabled={current === SLIDES.length - 1}
-            className="bento-btn-primary"
-            style={{ padding: '10px 18px', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: current === SLIDES.length - 1 ? 'not-allowed' : 'pointer', opacity: current === SLIDES.length - 1 ? 0.45 : 1 }}
+          {/* Standard Dark Header for Content Slides (Slides 2 - 11) */}
+          {current !== 0 && current !== 11 && (
+            <div
+              style={{
+                background: 'linear-gradient(135deg, #18181b 0%, #27272a 100%)',
+                padding: '20px 36px',
+                borderBottom: '3px solid #d97706',
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                gap: '16px',
+              }}
+            >
+              <div>
+                <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#fbbf24', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                  {slide.eyebrow}
+                </div>
+                <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.3rem, 2.3vw, 1.8rem)', fontWeight: 800, color: '#ffffff', margin: '3px 0 0' }}>
+                  {slide.title}
+                </h2>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                <span
+                  style={{
+                    background: 'rgba(251, 191, 36, 0.14)',
+                    border: '1px solid rgba(251, 191, 36, 0.35)',
+                    color: '#fbbf24',
+                    padding: '5px 12px',
+                    borderRadius: '999px',
+                    fontSize: '0.8rem',
+                    fontWeight: 800,
+                  }}
+                >
+                  {String(slide.num).padStart(2, '0')} / {SLIDES.length}
+                </span>
+              </div>
+            </div>
+          )}
+
+          {/* SLIDE BODY */}
+          <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+            {/* SLIDE 1: EXECUTIVE COVER */}
+            {current === 0 && (
+              <div
+                style={{
+                  padding: '44px 48px',
+                  flex: 1,
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+                  gap: '36px',
+                  alignItems: 'center',
+                  background: 'radial-gradient(circle at 85% 20%, rgba(217, 119, 6, 0.22) 0%, rgba(18, 18, 21, 0) 55%), #121215',
+                  color: '#fafafa',
+                }}
+              >
+                <div>
+                  <img
+                    src="/assets/images/logo/abss-nexus-official-logo-dark.png"
+                    alt="ABSS Nexus Logo"
+                    style={{ height: '54px', width: 'auto', marginBottom: '26px' }}
+                  />
+                  <div
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      background: 'rgba(251, 191, 36, 0.12)',
+                      border: '1px solid rgba(251, 191, 36, 0.35)',
+                      color: '#fbbf24',
+                      padding: '6px 14px',
+                      borderRadius: '999px',
+                      fontSize: '0.78rem',
+                      fontWeight: 800,
+                      letterSpacing: '0.08em',
+                      textTransform: 'uppercase',
+                      marginBottom: '16px',
+                    }}
+                  >
+                    <Sparkles size={14} />
+                    <span>{slide.eyebrow}</span>
+                  </div>
+                  <h2
+                    style={{
+                      fontFamily: 'var(--font-heading)',
+                      fontSize: 'clamp(2.2rem, 4vw, 3.35rem)',
+                      fontWeight: 900,
+                      margin: '0 0 14px',
+                      lineHeight: 1.08,
+                      color: '#ffffff',
+                    }}
+                  >
+                    {slide.title}
+                  </h2>
+                  <p style={{ fontSize: '1.12rem', color: '#d4d4d8', lineHeight: 1.55, margin: '0 0 28px', maxWidth: '560px' }}>
+                    {slide.kicker}
+                  </p>
+
+                  {/* 4 Key Proof Metrics */}
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(130px, 1fr))', gap: '12px', marginBottom: '26px' }}>
+                    {[
+                      { val: '86+', lbl: 'Static Export Routes' },
+                      { val: '3 Live', lbl: 'Production Domains' },
+                      { val: '5 Core', lbl: 'Client Services' },
+                      { val: '₹7,999+', lbl: 'Transparent Pricing' },
+                    ].map((m) => (
+                      <div
+                        key={m.lbl}
+                        style={{
+                          background: 'rgba(255,255,255,0.04)',
+                          border: '1px solid rgba(255,255,255,0.12)',
+                          borderRadius: '12px',
+                          padding: '12px 14px',
+                        }}
+                      >
+                        <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#fbbf24' }}>{m.val}</div>
+                        <div style={{ fontSize: '0.78rem', color: '#a1a1aa' }}>{m.lbl}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div style={{ borderTop: '1px solid rgba(255,255,255,0.12)', paddingTop: '16px' }}>
+                    <div style={{ fontSize: '1rem', fontWeight: 700, color: '#ffffff' }}>
+                      Presented By: Shubham Kumar &bull; Founder &amp; Full-Stack Developer
+                    </div>
+                    <div style={{ fontSize: '0.86rem', color: '#fbbf24', marginTop: '3px' }}>
+                      Jaipur, Rajasthan, India &bull; abssnexus.in &bull; +91 76888 99205
+                    </div>
+                  </div>
+                </div>
+
+                {/* Right Brand Visual Card */}
+                <div
+                  style={{
+                    background: 'rgba(255,255,255,0.03)',
+                    border: '1px solid rgba(251, 191, 36, 0.25)',
+                    borderRadius: '18px',
+                    padding: '16px',
+                    boxShadow: '0 24px 60px rgba(0,0,0,0.45)',
+                  }}
+                >
+                  <img
+                    src="/assets/images/abss-nexus-3d-branding-mockup.jpg"
+                    alt="ABSS Nexus 3D Brand Identity"
+                    style={{ width: '100%', height: 'auto', borderRadius: '12px', display: 'block', objectFit: 'cover' }}
+                  />
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '12px', fontSize: '0.8rem', color: '#d4d4d8' }}>
+                    <span>Next.js 16.4 &bull; React 19 &bull; TypeScript 7</span>
+                    <span style={{ color: '#10b981', fontWeight: 700 }}>● Production Live</span>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 2: PROBLEM VS SOLUTION MATRIX */}
+            {current === 1 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '22px' }}>
+                <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '16px', padding: '24px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
+                    <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: '#fee2e2', color: '#dc2626', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <AlertTriangle size={18} />
+                    </div>
+                    <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 800, color: '#991b1b' }}>Market &amp; Academic Gaps</h3>
+                  </div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    {[
+                      { title: 'High Agency Retainers', desc: 'SMEs and coaching institutes face steep upfront fees for basic web presence.' },
+                      { title: 'Manual Spreadsheets & Paperwork', desc: 'Clinics and small offices rely on fragmented WhatsApp chats and paper registers.' },
+                      { title: 'Slow Bloated Templates', desc: 'Legacy sites suffer from weak mobile UX, opaque pricing, and broken lead capture.' },
+                      { title: 'Theory-Practice Skill Gap', desc: 'Students rarely ship real Next.js, TypeScript, Git, and live subdomain deployments.' },
+                    ].map((item) => (
+                      <div key={item.title} style={{ background: '#ffffff', border: '1px solid #fecaca', borderRadius: '10px', padding: '12px 14px' }}>
+                        <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.94rem' }}>{item.title}</div>
+                        <div style={{ color: '#52525b', fontSize: '0.86rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div style={{ background: '#ecfdf5', border: '1px solid #a7f3d0', borderRadius: '16px', padding: '24px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
+                    <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: '#d1fae5', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <CheckCircle2 size={18} />
+                    </div>
+                    <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 800, color: '#065f46' }}>ABSS Nexus Engineering Solution</h3>
+                  </div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    {[
+                      { title: 'Static-First Edge Speed', desc: 'Pre-rendered Next.js 16 export (86+ routes) delivering instant loads without server bloat.' },
+                      { title: 'Live Role-Based Clinical Portal', desc: 'Working Hospital Management System live at hospital.abssnexus.in (Admin, Patient, Pharmacy).' },
+                      { title: 'Transparent Commercial Engine', desc: 'Clear ₹7,999+ starter packages, interactive cost estimator, and 50/30/20 milestone billing.' },
+                      { title: 'IntenNexus Practical Hub', desc: 'Live learning portal (intennexus.com) bridging student training with real production builds.' },
+                    ].map((item) => (
+                      <div key={item.title} style={{ background: '#ffffff', border: '1px solid #a7f3d0', borderRadius: '10px', padding: '12px 14px' }}>
+                        <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.94rem' }}>{item.title}</div>
+                        <div style={{ color: '#52525b', fontSize: '0.86rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 3: 5-PILLAR OBJECTIVES */}
+            {current === 2 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
+                {[
+                  {
+                    num: '01',
+                    icon: <Globe size={20} />,
+                    title: 'Multi-Route Platform',
+                    desc: 'Build and statically export 86+ pre-rendered routes covering Services, Work, Pricing, About, Trust, and Report.',
+                    badge: 'Next.js 16 SSG',
+                  },
+                  {
+                    num: '02',
+                    icon: <Activity size={20} />,
+                    title: 'Live Clinical Software',
+                    desc: 'Deploy a multi-role Hospital Management System with Admin Command Center, Patient & Pharmacy portals.',
+                    badge: 'hospital.abssnexus.in',
+                  },
+                  {
+                    num: '03',
+                    icon: <Layers size={20} />,
+                    title: 'Transparent Pricing Engine',
+                    desc: 'Provide unified INR/USD packages (₹7,999 – ₹49,999+) and interactive Project Cost Estimator.',
+                    badge: '50 / 30 / 20 Billing',
+                  },
+                  {
+                    num: '04',
+                    icon: <Code2 size={20} />,
+                    title: 'Reliable Lead Pipeline',
+                    desc: 'Implement Zod-validated /api/contact endpoint with Resend API plus WhatsApp & Email static fallback.',
+                    badge: 'Zero Lost Leads',
+                  },
+                  {
+                    num: '05',
+                    icon: <ShieldCheck size={20} />,
+                    title: 'Governance & Academic Docs',
+                    desc: 'Publish /trust verification, Privacy/Terms policies, A4-printable /report, and this /presentation deck.',
+                    badge: 'Full Transparency',
+                  },
+                ].map((obj) => (
+                  <div
+                    key={obj.num}
+                    style={{
+                      background: '#fafafa',
+                      border: '1px solid #e4e4e7',
+                      borderTop: '4px solid #d97706',
+                      borderRadius: '14px',
+                      padding: '20px',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                    }}
+                  >
+                    <div>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
+                        <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: '#fef3c7', color: '#b45309', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                          {obj.icon}
+                        </div>
+                        <span style={{ fontSize: '1.3rem', fontWeight: 900, color: '#d4d4d8' }}>{obj.num}</span>
+                      </div>
+                      <h3 style={{ fontSize: '1.02rem', fontWeight: 800, color: '#18181b', margin: '0 0 8px' }}>{obj.title}</h3>
+                      <p style={{ fontSize: '0.86rem', color: '#52525b', lineHeight: 1.5, margin: 0 }}>{obj.desc}</p>
+                    </div>
+                    <span
+                      style={{
+                        alignSelf: 'flex-start',
+                        fontSize: '0.74rem',
+                        fontWeight: 700,
+                        background: '#18181b',
+                        color: '#fbbf24',
+                        padding: '4px 10px',
+                        borderRadius: '6px',
+                      }}
+                    >
+                      {obj.badge}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* SLIDE 4: ECOSYSTEM OVERVIEW */}
+            {current === 3 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+                {[
+                  {
+                    tag: 'PILLAR 01 • REVENUE ENGINE',
+                    status: 'ACTIVE',
+                    statusColor: '#10b981',
+                    title: 'Core Client Services',
+                    summary: '5 focused digital engineering offerings tailored for clinics, coaching institutes, and growing SMEs.',
+                    bullets: [
+                      'Website Development (₹7,999+)',
+                      'Custom Software & Portals',
+                      'E-Commerce Storefronts',
+                      'UI/UX Design & Digital Growth',
+                      'Monthly Care Plans (₹1,999/mo+)',
+                    ],
+                    cta: 'abssnexus.in/services',
+                  },
+                  {
+                    tag: 'PILLAR 02 • LIVE SOFTWARE & SAAS',
+                    status: 'LIVE + R&D',
+                    statusColor: '#d97706',
+                    title: 'Portals & Product Blueprints',
+                    summary: 'Real deployed subdomain applications paired with modular internal SaaS blueprints.',
+                    bullets: [
+                      'hospital.abssnexus.in (Live Clinical HMS)',
+                      'shubham.abssnexus.in (Live Founder Portfolio)',
+                      'ABSS ERP Blueprint (In Development)',
+                      'ABSS CRM Blueprint (In Development)',
+                      'ABSS HRM Blueprint (In Development)',
+                    ],
+                    cta: 'hospital.abssnexus.in',
+                  },
+                  {
+                    tag: 'PILLAR 03 • TALENT & TRAINING',
+                    status: 'COMPLETED & LIVE',
+                    statusColor: '#0ea5e9',
+                    title: 'IntenNexus Learning Hub',
+                    summary: 'Structured developer learning portal turning academic concepts into supervised Git & web builds.',
+                    bullets: [
+                      'Live Portal: intennexus.com',
+                      'Hands-on Next.js & Git Workflows',
+                      'Supervised Production Projects',
+                      'Clear Completion Milestones',
+                      'Verifiable Completion Certificates',
+                    ],
+                    cta: 'intennexus.com',
+                  },
+                ].map((pillar) => (
+                  <div
+                    key={pillar.title}
+                    style={{
+                      background: '#ffffff',
+                      border: '1px solid #e4e4e7',
+                      borderRadius: '16px',
+                      padding: '22px',
+                      boxShadow: '0 8px 24px rgba(0,0,0,0.04)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'space-between',
+                    }}
+                  >
+                    <div>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', gap: '8px' }}>
+                        <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#71717a', letterSpacing: '0.06em' }}>{pillar.tag}</span>
+                        <span style={{ fontSize: '0.7rem', fontWeight: 800, background: pillar.statusColor, color: '#ffffff', padding: '3px 8px', borderRadius: '999px' }}>
+                          {pillar.status}
+                        </span>
+                      </div>
+                      <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#18181b', margin: '0 0 8px' }}>{pillar.title}</h3>
+                      <p style={{ fontSize: '0.86rem', color: '#52525b', lineHeight: 1.45, margin: '0 0 14px' }}>{pillar.summary}</p>
+                      <ul style={{ margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.86rem', color: '#27272a' }}>
+                        {pillar.bullets.map((b) => (
+                          <li key={b}>{b}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div style={{ marginTop: '16px', paddingTop: '12px', borderTop: '1px solid #f4f4f5', fontSize: '0.8rem', fontWeight: 700, color: '#b45309', display: 'flex', alignItems: 'center', gap: '5px' }}>
+                      <ExternalLink size={13} /> {pillar.cta}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* SLIDE 5: TECH STACK */}
+            {current === 4 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px' }}>
+                {[
+                  {
+                    icon: <MonitorSmartphone size={20} />,
+                    cat: 'Frontend & UI Architecture',
+                    accent: '#d97706',
+                    items: [
+                      { name: 'Next.js 16.4.6', role: 'App Router & Static Export (output: "export")' },
+                      { name: 'React 19.3.1', role: 'Component Architecture & Client Interactivity' },
+                      { name: 'TypeScript 7.0.2', role: 'Strict Compile-Time Type Safety' },
+                      { name: 'Lucide React 1.73.0', role: 'Crisp Vector Iconography Across All Routes' },
+                    ],
+                  },
+                  {
+                    icon: <Server size={20} />,
+                    cat: 'Validation, Messaging & Monitoring',
+                    accent: '#059669',
+                    items: [
+                      { name: 'Zod 4.6.7', role: 'Strict 8-Field Schema Sanitization on /api/contact' },
+                      { name: 'Resend 6.34.1', role: 'Transactional Lead Notification Delivery' },
+                      { name: 'Sentry Node SDK 11.9.0', role: 'Runtime Error & Exception Telemetry' },
+                      { name: 'WhatsApp / Mailto Fallback', role: 'Zero-Backend Static Hosting Lead Continuity' },
+                    ],
+                  },
+                  {
+                    icon: <Cpu size={20} />,
+                    cat: 'Design System, Print & DevOps',
+                    accent: '#2563eb',
+                    items: [
+                      { name: 'Titanium & Champagne Gold', role: 'High-Contrast Day/Light Enterprise Theme' },
+                      { name: 'A4 @media print CSS', role: 'Exact A4 Report Pagination on /report' },
+                      { name: 'Dual Git Remote Sync', role: 'Origin & ABSS-Org Main + Migration Branches' },
+                      { name: 'Static Edge Dist/', role: '86+ Pre-rendered HTML/CSS/JS Artifacts' },
+                    ],
+                  },
+                ].map((group) => (
+                  <div key={group.cat} style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderRadius: '16px', padding: '22px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
+                      <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: '#18181b', color: '#fbbf24', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        {group.icon}
+                      </div>
+                      <h3 style={{ margin: 0, fontSize: '1.04rem', fontWeight: 800, color: '#18181b' }}>{group.cat}</h3>
+                    </div>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                      {group.items.map((it) => (
+                        <div key={it.name} style={{ background: '#ffffff', border: '1px solid #e4e4e7', borderLeft: `4px solid ${group.accent}`, borderRadius: '10px', padding: '10px 12px' }}>
+                          <div style={{ fontWeight: 800, fontSize: '0.9rem', color: '#18181b' }}>{it.name}</div>
+                          <div style={{ fontSize: '0.8rem', color: '#52525b', marginTop: '2px' }}>{it.role}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* SLIDE 6: VISUAL SYSTEM ARCHITECTURE DIAGRAM */}
+            {current === 5 && (
+              <div style={{ padding: '28px 36px', display: 'flex', flexDirection: 'column', gap: '20px' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr auto 1fr auto 1fr', gap: '12px', alignItems: 'center' }}>
+                  {/* Layer 1 */}
+                  <div style={{ background: '#fffbeb', border: '2px solid #f59e0b', borderRadius: '16px', padding: '20px' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#b45309', textTransform: 'uppercase' }}>Layer 01</div>
+                    <h3 style={{ margin: '4px 0 10px', fontSize: '1.08rem', fontWeight: 800, color: '#18181b' }}>Client &amp; Print UI</h3>
+                    <ul style={{ margin: 0, paddingLeft: '16px', fontSize: '0.84rem', color: '#3f3f46', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                      <li>360px / 768px / 1440px Responsive</li>
+                      <li>Pricing &amp; Cost Estimator State</li>
+                      <li>33-Case Portfolio Category Filters</li>
+                      <li>A4 Print Engine (/report) &amp; Deck</li>
+                    </ul>
+                  </div>
+
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', color: '#d97706', fontWeight: 800, fontSize: '0.72rem' }}>
+                    <span>HTTPS</span>
+                    <ArrowRight size={24} />
+                  </div>
+
+                  {/* Layer 2 */}
+                  <div style={{ background: '#18181b', border: '2px solid #fbbf24', borderRadius: '16px', padding: '20px', color: '#fafafa' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#fbbf24', textTransform: 'uppercase' }}>Layer 02</div>
+                    <h3 style={{ margin: '4px 0 10px', fontSize: '1.08rem', fontWeight: 800, color: '#ffffff' }}>Static Edge CDN</h3>
+                    <ul style={{ margin: 0, paddingLeft: '16px', fontSize: '0.84rem', color: '#d4d4d8', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                      <li>86+ Pre-rendered Static Routes</li>
+                      <li>Zero Origin DB Cold-Start Lag</li>
+                      <li>Auto-generated sitemap.xml</li>
+                      <li>Optimized SVG &amp; PNG Assets</li>
+                    </ul>
+                  </div>
+
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', color: '#d97706', fontWeight: 800, fontSize: '0.72rem' }}>
+                    <span>REST / LINK</span>
+                    <ArrowRight size={24} />
+                  </div>
+
+                  {/* Layer 3 */}
+                  <div style={{ background: '#ecfdf5', border: '2px solid #10b981', borderRadius: '16px', padding: '20px' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#047857', textTransform: 'uppercase' }}>Layer 03</div>
+                    <h3 style={{ margin: '4px 0 10px', fontSize: '1.08rem', fontWeight: 800, color: '#18181b' }}>APIs &amp; Live Portals</h3>
+                    <ul style={{ margin: 0, paddingLeft: '16px', fontSize: '0.84rem', color: '#3f3f46', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                      <li>/api/contact (Zod + Rate Limit)</li>
+                      <li>Resend Email + WhatsApp Fallback</li>
+                      <li>hospital.abssnexus.in (Clinical)</li>
+                      <li>intennexus.com &amp; shubham.*</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Bottom Data Flow Summary Strip */}
+                <div style={{ background: '#f4f4f5', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '14px 20px', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px', fontSize: '0.84rem', color: '#27272a' }}>
+                  <span><strong>Resilience Rule:</strong> If static hosting disables Node API routes, /contact automatically routes leads via pre-filled WhatsApp &amp; Email.</span>
+                  <span style={{ color: '#059669', fontWeight: 800 }}>100% Static Export Safe</span>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 7: WEBSITE MODULES & COMMERCIAL ENGINE */}
+            {current === 6 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '12px' }}>
+                  {[
+                    { route: '/', name: 'Homepage', desc: '3 offerings, 5 services, 6 commitments, 3-step delivery.' },
+                    { route: '/services', name: 'Services Hub', desc: '5 core offerings + 16 capability detail pages.' },
+                    { route: '/work', name: '33 Case Studies', desc: 'Filterable: Live & Client, Internal Products, Blueprints.' },
+                    { route: '/pricing', name: 'Pricing & Estimator', desc: 'INR/USD toggle, packages & live cost calculator.' },
+                    { route: '/trust', name: 'Trust & Policies', desc: 'Honest identity, Privacy, Terms & Refund standards.' },
+                    { route: '/contact', name: 'Lead Capture', desc: '8-field inquiry form + WhatsApp/Email fallback.' },
+                  ].map((mod) => (
+                    <div key={mod.route} style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '14px' }}>
+                      <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#b45309', fontFamily: 'monospace' }}>{mod.route}</span>
+                      <div style={{ fontSize: '0.94rem', fontWeight: 800, color: '#18181b', margin: '2px 0 4px' }}>{mod.name}</div>
+                      <div style={{ fontSize: '0.8rem', color: '#52525b', lineHeight: 1.4 }}>{mod.desc}</div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Right Commercial Package & Milestone Card */}
+                <div style={{ background: '#18181b', borderRadius: '16px', padding: '24px', color: '#fafafa', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+                  <div>
+                    <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#fbbf24', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '6px' }}>
+                      Commercial Structure
+                    </div>
+                    <h3 style={{ margin: '0 0 14px', fontSize: '1.15rem', fontWeight: 800, color: '#ffffff' }}>Transparent Pricing &amp; Milestones</h3>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginBottom: '18px' }}>
+                      {[
+                        { tier: 'Starter Website', price: '₹7,999+' },
+                        { tier: 'Business Growth Web', price: '₹19,999+' },
+                        { tier: 'Custom Portal / SaaS MVP', price: '₹49,999+' },
+                        { tier: 'Monthly Care Retainer', price: '₹1,999 / mo+' },
+                      ].map((p) => (
+                        <div key={p.tier} style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 12px', background: 'rgba(255,255,255,0.06)', borderRadius: '8px', fontSize: '0.88rem' }}>
+                          <span style={{ color: '#e4e4e7' }}>{p.tier}</span>
+                          <strong style={{ color: '#fbbf24' }}>{p.price}</strong>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <div style={{ fontSize: '0.78rem', color: '#a1a1aa', marginBottom: '6px' }}>Standard Milestone Split</div>
+                    <div style={{ display: 'flex', borderRadius: '8px', overflow: 'hidden', fontSize: '0.76rem', fontWeight: 800, textAlign: 'center' }}>
+                      <div style={{ width: '50%', background: '#d97706', color: '#fff', padding: '7px 4px' }}>50% Advance</div>
+                      <div style={{ width: '30%', background: '#f59e0b', color: '#18181b', padding: '7px 4px' }}>30% Staging</div>
+                      <div style={{ width: '20%', background: '#10b981', color: '#fff', padding: '7px 4px' }}>20% Live</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 8: LIVE HOSPITAL DEPLOYMENT SHOWCASE */}
+            {current === 7 && (
+              <div style={{ padding: '26px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))', gap: '24px', alignItems: 'center' }}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                  <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', alignSelf: 'flex-start', background: '#ecfdf5', border: '1px solid #a7f3d0', color: '#047857', padding: '5px 12px', borderRadius: '999px', fontSize: '0.76rem', fontWeight: 800 }}>
+                    <span>● LIVE PRODUCTION APPLICATION</span>
+                  </div>
+                  {[
+                    { title: 'Admin Command Center', desc: 'KPI cards, staff & user management, department routing, and financial overview.' },
+                    { title: 'Patient Self-Service Portal', desc: 'Registration/login for appointment booking, prescriptions, and lab report tracking.' },
+                    { title: 'Pharmacy Workflow Module', desc: 'Medicine dispensing queue, batch inventory tracking, and billing sync.' },
+                    { title: '7+ Role-Based Access Control', desc: 'Dedicated views across Doctors, Nurses, Reception, Lab, Pharmacy, and Admin.' },
+                  ].map((f) => (
+                    <div key={f.title} style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '12px 14px' }}>
+                      <div style={{ fontWeight: 800, fontSize: '0.92rem', color: '#b45309' }}>{f.title}</div>
+                      <div style={{ fontSize: '0.83rem', color: '#3f3f46', marginTop: '2px', lineHeight: 1.45 }}>{f.desc}</div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Browser Frame Mockup */}
+                <div style={{ background: '#18181b', borderRadius: '16px', overflow: 'hidden', border: '1px solid #3f3f46', boxShadow: '0 20px 45px rgba(0,0,0,0.22)' }}>
+                  <div style={{ background: '#27272a', padding: '10px 14px', display: 'flex', alignItems: 'center', gap: '8px', borderBottom: '1px solid #3f3f46' }}>
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ef4444' }} />
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#f59e0b' }} />
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#10b981' }} />
+                    <span style={{ marginLeft: '8px', background: '#18181b', color: '#d4d4d8', fontSize: '0.75rem', padding: '3px 10px', borderRadius: '6px', flex: 1 }}>
+                      https://hospital.abssnexus.in
+                    </span>
+                  </div>
+                  <div style={{ padding: '10px', background: '#121215' }}>
+                    <img
+                      src="/assets/images/projects/hospital-abssnexus-live.png"
+                      alt="Hospital Management System Live Dashboard"
+                      style={{ width: '100%', height: 'auto', borderRadius: '8px', display: 'block', objectFit: 'contain' }}
+                    />
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 9: FOUNDER PORTFOLIO & INTENNEXUS */}
+            {current === 8 && (
+              <div style={{ padding: '26px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))', gap: '24px', alignItems: 'center' }}>
+                {/* Left Browser Frame for Founder Portfolio */}
+                <div style={{ background: '#18181b', borderRadius: '16px', overflow: 'hidden', border: '1px solid #3f3f46', boxShadow: '0 20px 45px rgba(0,0,0,0.22)' }}>
+                  <div style={{ background: '#27272a', padding: '10px 14px', display: 'flex', alignItems: 'center', gap: '8px', borderBottom: '1px solid #3f3f46' }}>
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ef4444' }} />
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#f59e0b' }} />
+                    <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#10b981' }} />
+                    <span style={{ marginLeft: '8px', background: '#18181b', color: '#d4d4d8', fontSize: '0.75rem', padding: '3px 10px', borderRadius: '6px', flex: 1 }}>
+                      https://shubham.abssnexus.in
+                    </span>
+                  </div>
+                  <div style={{ padding: '10px', background: '#121215' }}>
+                    <img
+                      src="/assets/images/projects/shubham-abssnexus-live.png"
+                      alt="Shubham Kumar Live Portfolio"
+                      style={{ width: '100%', height: 'auto', borderRadius: '8px', display: 'block', objectFit: 'contain' }}
+                    />
+                  </div>
+                </div>
+
+                {/* Right Cards */}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                  <div style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderLeft: '4px solid #d97706', borderRadius: '14px', padding: '18px' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#b45309', textTransform: 'uppercase' }}>Live Subdomain Showcase</div>
+                    <h3 style={{ margin: '4px 0 8px', fontSize: '1.1rem', fontWeight: 800, color: '#18181b' }}>shubham.abssnexus.in</h3>
+                    <p style={{ margin: 0, fontSize: '0.86rem', color: '#52525b', lineHeight: 1.5 }}>
+                      Personal engineering portfolio showcasing full-stack architecture, live projects, and direct client consultation channels.
+                    </p>
+                  </div>
+
+                  <div style={{ background: '#f0f9ff', border: '1px solid #bae6fd', borderLeft: '4px solid #0284c7', borderRadius: '14px', padding: '18px' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#0369a1', textTransform: 'uppercase' }}>Completed &amp; Live Hub</div>
+                    <h3 style={{ margin: '4px 0 8px', fontSize: '1.1rem', fontWeight: 800, color: '#18181b' }}>IntenNexus (intennexus.com)</h3>
+                    <p style={{ margin: '0 0 10px', fontSize: '0.86rem', color: '#3f3f46', lineHeight: 1.5 }}>
+                      Developer learning ecosystem guiding students through structured Git workflows, real TypeScript codebases, and verifiable completion certificates.
+                    </p>
+                    <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                      {['Git Workflows', 'Supervised Builds', 'Verifiable Certificates'].map((tag) => (
+                        <span key={tag} style={{ fontSize: '0.74rem', fontWeight: 700, background: '#ffffff', border: '1px solid #bae6fd', color: '#0369a1', padding: '3px 9px', borderRadius: '999px' }}>
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 10: SECURITY & TRUST GOVERNANCE */}
+            {current === 9 && (
+              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))', gap: '22px' }}>
+                <div style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderRadius: '16px', padding: '24px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
+                    <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: '#18181b', color: '#fbbf24', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <Lock size={18} />
+                    </div>
+                    <h3 style={{ margin: 0, fontSize: '1.08rem', fontWeight: 800, color: '#18181b' }}>Technical Safeguards</h3>
+                  </div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    <div style={{ background: '#18181b', color: '#e4e4e7', borderRadius: '10px', padding: '12px 14px', fontFamily: 'monospace', fontSize: '0.78rem', lineHeight: 1.5 }}>
+                      <div style={{ color: '#fbbf24', fontWeight: 700, marginBottom: '4px' }}>// Zod 8-Field Contact Schema</div>
+                      name, email, phone, company, service, budget, timeline, message &rarr; sanitized before Resend dispatch.
+                    </div>
+                    <div style={{ background: '#ffffff', border: '1px solid #e4e4e7', borderRadius: '10px', padding: '12px 14px' }}>
+                      <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#18181b' }}>Sliding Window Rate Limiter</div>
+                      <div style={{ fontSize: '0.82rem', color: '#52525b', marginTop: '2px' }}>5 requests per 10 minutes per IP window to prevent automated form abuse.</div>
+                    </div>
+                    <div style={{ background: '#ffffff', border: '1px solid #e4e4e7', borderRadius: '10px', padding: '12px 14px' }}>
+                      <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#18181b' }}>Encrypted HTTPS Across All Hosts</div>
+                      <div style={{ fontSize: '0.82rem', color: '#52525b', marginTop: '2px' }}>SSL/TLS enforced across abssnexus.in, hospital.abssnexus.in, and shubham.abssnexus.in.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '16px', padding: '24px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
+                    <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: '#fef3c7', color: '#b45309', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      <ShieldCheck size={18} />
+                    </div>
+                    <h3 style={{ margin: 0, fontSize: '1.08rem', fontWeight: 800, color: '#92400e' }}>Honest Business &amp; Trust Policy</h3>
+                  </div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    {[
+                      { title: 'Zero Inflated Metrics', desc: 'Removed unverified badges, synthetic client testimonials, and unverified MSME/UDYAM claims.' },
+                      { title: '100% Client IP Ownership', desc: 'Full source code, repository access, and deployment keys transferred upon final milestone.' },
+                      { title: 'Dedicated /trust & Legal Pages', desc: 'Published clear Privacy Policy, Terms & Conditions, Refund Policy, and Official A4 Report.' },
+                    ].map((c) => (
+                      <div key={c.title} style={{ background: '#ffffff', border: '1px solid #fde68a', borderRadius: '10px', padding: '12px 14px' }}>
+                        <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#18181b' }}>{c.title}</div>
+                        <div style={{ fontSize: '0.82rem', color: '#52525b', marginTop: '2px', lineHeight: 1.45 }}>{c.desc}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 11: QA & VERIFICATION DASHBOARD */}
+            {current === 10 && (
+              <div style={{ padding: '28px 36px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
+                  {[
+                    { metric: '86 / 86', label: 'Static Pages Compiled' },
+                    { metric: '0 Errors', label: 'TypeScript & Console QA' },
+                    { metric: '4 Viewports', label: '360 / 390 / 768 / 1440px' },
+                    { metric: '15.20 MB', label: 'Freed (173 Unused Files)' },
+                  ].map((stat) => (
+                    <div key={stat.label} style={{ background: '#18181b', borderRadius: '14px', padding: '18px', borderBottom: '4px solid #10b981', color: '#ffffff' }}>
+                      <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#fbbf24' }}>{stat.metric}</div>
+                      <div style={{ fontSize: '0.82rem', color: '#d4d4d8', marginTop: '3px' }}>{stat.label}</div>
+                    </div>
+                  ))}
+                </div>
+
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '14px' }}>
+                  {[
+                    { check: 'Static Production Build (npx next build --webpack)', detail: 'All 86 routes pre-rendered cleanly into static output with zero compilation errors.' },
+                    { check: 'Live Subdomain Visual & Console QA', detail: 'Verified hospital.abssnexus.in Admin Dashboard & shubham.abssnexus.in in live browser.' },
+                    { check: 'Responsive Overflow & Print Audit', detail: 'Zero horizontal scroll across mobile/tablet/desktop; A4 pagination verified on /report.' },
+                    { check: 'Contact Form & Fallback Verification', detail: 'Tested 8-field Zod validation and verified pre-filled WhatsApp/Email fallback links.' },
+                  ].map((row) => (
+                    <div key={row.check} style={{ background: '#fafafa', border: '1px solid #e4e4e7', borderRadius: '12px', padding: '14px 16px', display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+                      <CheckCircle2 size={18} style={{ color: '#10b981', flexShrink: 0, marginTop: '2px' }} />
+                      <div>
+                        <div style={{ fontWeight: 800, fontSize: '0.9rem', color: '#18181b' }}>{row.check}</div>
+                        <div style={{ fontSize: '0.82rem', color: '#52525b', marginTop: '3px', lineHeight: 1.45 }}>{row.detail}</div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* SLIDE 12: OUTCOMES, ROADMAP & THANK YOU */}
+            {current === 11 && (
+              <div
+                style={{
+                  padding: '38px 44px',
+                  flex: 1,
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))',
+                  gap: '28px',
+                  alignItems: 'center',
+                  background: 'radial-gradient(circle at 20% 80%, rgba(217, 119, 6, 0.2) 0%, rgba(18, 18, 21, 0) 55%), #121215',
+                  color: '#fafafa',
+                }}
+              >
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
+                  <div style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '14px', padding: '18px' }}>
+                    <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#10b981', textTransform: 'uppercase', marginBottom: '8px' }}>
+                      Outcomes Achieved
+                    </div>
+                    <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '0.88rem', color: '#e4e4e7', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                      <li>Production site live at <strong>abssnexus.in</strong> (dual Git remotes synced)</li>
+                      <li>Live Hospital Portal, Founder Portfolio &amp; IntenNexus deployed</li>
+                      <li>Sales-ready Closing Kit, SOW &amp; Official A4 Report published</li>
+                    </ul>
+                  </div>
+
+                  <div style={{ background: 'rgba(251, 191, 36, 0.08)', border: '1px solid rgba(251, 191, 36, 0.3)', borderRadius: '14px', padding: '18px' }}>
+                    <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#fbbf24', textTransform: 'uppercase', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                      <Rocket size={14} /> 2026 &ndash; 2027 Roadmap
+                    </div>
+                    <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '0.88rem', color: '#e4e4e7', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                      <li>Onboard initial coaching, clinic &amp; SME clients (₹7,999 – ₹49,999+)</li>
+                      <li>Scale recurring monthly Care retainers (₹1,999/mo+)</li>
+                      <li>Graduate ABSS ERP, CRM &amp; HRM from R&amp;D to paid SaaS</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div style={{ textAlign: 'center', padding: '24px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(251, 191, 36, 0.28)', borderRadius: '20px' }}>
+                  <img
+                    src="/assets/images/logo/abss-nexus-official-logo-dark.png"
+                    alt="ABSS Nexus Logo"
+                    style={{ height: '50px', width: 'auto', margin: '0 auto 18px' }}
+                  />
+                  <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.2rem, 4.5vw, 3.3rem)', fontWeight: 900, color: '#fbbf24', margin: '0 0 8px' }}>
+                    THANK YOU
+                  </h2>
+                  <p style={{ fontSize: '1.15rem', fontWeight: 700, color: '#ffffff', margin: '0 0 20px' }}>
+                    Questions &amp; Live Demonstration
+                  </p>
+                  <div style={{ fontSize: '0.92rem', color: '#d4d4d8', marginBottom: '8px' }}>
+                    Shubham Kumar &bull; ABSS Nexus Technologies &bull; Jaipur, India
+                  </div>
+                  <div style={{ fontSize: '0.86rem', color: '#fbbf24', marginBottom: '20px' }}>
+                    abssnexus.in &bull; hospital.abssnexus.in &bull; +91 76888 99205
+                  </div>
+                  <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                    <a
+                      href="https://abssnexus.in"
+                      target="_blank"
+                      rel="noreferrer"
+                      style={{ background: '#d97706', color: '#fff', padding: '9px 16px', borderRadius: '10px', fontSize: '0.84rem', fontWeight: 700, textDecoration: 'none' }}
+                    >
+                      Open Live Site
+                    </a>
+                    <a
+                      href="https://hospital.abssnexus.in"
+                      target="_blank"
+                      rel="noreferrer"
+                      style={{ background: '#27272a', border: '1px solid #52525b', color: '#fbbf24', padding: '9px 16px', borderRadius: '10px', fontSize: '0.84rem', fontWeight: 700, textDecoration: 'none' }}
+                    >
+                      Open Hospital Demo
+                    </a>
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Slide Stage Footer */}
+          <div
+            style={{
+              padding: '10px 36px',
+              borderTop: current === 0 || current === 11 ? '1px solid rgba(255,255,255,0.1)' : '1px solid #e4e4e7',
+              background: current === 0 || current === 11 ? '#121215' : '#fafafa',
+              fontSize: '0.78rem',
+              color: current === 0 || current === 11 ? '#a1a1aa' : '#71717a',
+              display: 'flex',
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: '8px',
+            }}
           >
-            <span>Next Slide</span>
-            <ChevronRight size={16} />
-          </button>
+            <span>ABSS Nexus Technologies &bull; abssnexus.in</span>
+            <span>Keys: &larr; / &rarr; Navigate &bull; G All Slides &bull; F Fullscreen</span>
+          </div>
+        </div>
+
+        {/* Bottom Filmstrip / Quick Jump Pills + Prev/Next */}
+        <div
+          style={{
+            marginTop: '18px',
+            background: '#ffffff',
+            border: '1px solid #e4e4e7',
+            borderRadius: '16px',
+            padding: '14px 18px',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '12px',
+          }}
+        >
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              onClick={prev}
+              disabled={current === 0}
+              className="bento-btn-glass"
+              style={{ padding: '9px 16px', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: current === 0 ? 'not-allowed' : 'pointer', opacity: current === 0 ? 0.45 : 1 }}
+            >
+              <ChevronLeft size={16} />
+              <span>Previous</span>
+            </button>
+
+            <div style={{ fontSize: '0.86rem', fontWeight: 700, color: '#27272a' }}>
+              Slide {slide.num} of {SLIDES.length}: <span style={{ color: '#b45309' }}>{slide.shortLabel}</span>
+            </div>
+
+            <button
+              type="button"
+              onClick={next}
+              disabled={current === SLIDES.length - 1}
+              className="bento-btn-primary"
+              style={{ padding: '9px 16px', display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: current === SLIDES.length - 1 ? 'not-allowed' : 'pointer', opacity: current === SLIDES.length - 1 ? 0.45 : 1 }}
+            >
+              <span>Next Slide</span>
+              <ChevronRight size={16} />
+            </button>
+          </div>
+
+          <div style={{ display: 'flex', gap: '6px', overflowX: 'auto', paddingBottom: '2px' }}>
+            {SLIDES.map((s, idx) => {
+              const active = idx === current;
+              return (
+                <button
+                  key={s.num}
+                  type="button"
+                  onClick={() => setCurrent(idx)}
+                  style={{
+                    flexShrink: 0,
+                    padding: '6px 11px',
+                    borderRadius: '8px',
+                    border: active ? '1px solid #d97706' : '1px solid #e4e4e7',
+                    background: active ? '#18181b' : '#f4f4f5',
+                    color: active ? '#fbbf24' : '#3f3f46',
+                    fontSize: '0.76rem',
+                    fontWeight: 700,
+                    cursor: 'pointer',
+                  }}
+                >
+                  {String(s.num).padStart(2, '0')}. {s.shortLabel}
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
     </main>
