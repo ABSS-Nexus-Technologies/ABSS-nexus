@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Our Conglomerate Ecosystem & Ventures | ABSS Nexus Technologies',
+  title: 'Our Ecosystem & Ventures',
   description:
     'Discover the ABSS Nexus Technologies corporate ecosystem: Global IT Services, Proprietary Business SaaS (ABSS ERP, CRM & HRM), and the IntenNexus talent incubator.',
   keywords: [

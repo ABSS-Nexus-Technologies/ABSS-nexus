@@ -6,7 +6,7 @@ import FaqAccordion from '@/src/components/FaqAccordion';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'Contact Us & Start Your Project | ABSS Nexus Technologies',
+  title: 'Contact Us & Start Your Project',
   description:
     'Get in touch with ABSS Nexus Technologies for new project inquiries, software consulting, and technical advisory. Reach us via phone, email, or WhatsApp.',
 };

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: WorkPageProps): Promise<Metad
     title: `${project.title} | Case Study`,
     description: project.shortDesc,
     openGraph: {
-      title: `${project.title} | ABSS Nexus Technologies`,
+      title: project.title,
       description: project.shortDesc,
       url: `https://abssnexus.in/work/${project.slug}`,
       images: [{ url: project.image }],

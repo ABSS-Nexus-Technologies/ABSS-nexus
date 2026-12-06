@@ -5,9 +5,9 @@ import { careerRoles } from '@/src/lib/data/careers';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'Careers at ABSS Nexus Technologies | Engineering & Design Roles',
+  title: 'Collaborate & Talent Network | Engineering & Design',
   description:
-    'Join our fast-growing engineering team in Jaipur or remote across India. Explore openings for full-stack developers, UI/UX designers, and cloud architects at ABSS Nexus Technologies.',
+    'Connect with ABSS Nexus Technologies for freelance engineering collaborations, UI/UX project partnerships, and InternNexus developer mentorship in Jaipur & remote India.',
 };
 
 export default function CareersPage() {
@@ -18,12 +18,12 @@ export default function CareersPage() {
         <div className="site-hero__container container">
           <span className="site-hero__eyebrow section-badge-apple">
             <span className="site-hero__pulse-dot" aria-hidden="true"></span>
-            <span>We Are Hiring &bull; 2026 Openings</span>
+            <span>Talent Network &bull; Project Collaborators</span>
           </span>
-          <h1 className="site-hero__title">Build World-Class Software With Complete Autonomy</h1>
+          <h1 className="site-hero__title">Collaborate With Us on Real Software Builds</h1>
           <p className="site-hero__description">
-            We are looking for passionate engineers, system architects, and UI/UX designers who care about craft, performance,
-            and shipping production systems that empower genuine businesses.
+            We operate as a lean, founder-led studio in Jaipur and partner with skilled freelance developers, UI/UX designers,
+            and InternNexus trainees on client web platforms and automation projects.
           </p>
 
           <div className="site-hero__actions hero-actions">

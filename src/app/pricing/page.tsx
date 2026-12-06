@@ -8,7 +8,7 @@ import PricingTable from '@/src/components/PricingTable';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'Transparent Pricing & Engineering Packages | ABSS Nexus Technologies',
+  title: 'Transparent Pricing & Engineering Packages',
   description:
     'Honest, transparent pricing for landing pages, multi-page business websites, custom web apps, and monthly maintenance AMC retainers with zero hidden fees.',
 };

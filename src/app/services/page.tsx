@@ -5,7 +5,7 @@ import { servicesData } from '@/src/lib/data/services';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'All 16 IT Services & Engineering Disciplines | ABSS Nexus Technologies',
+  title: 'IT Services & Engineering Disciplines',
   description:
     'Comprehensive catalog of corporate IT services: custom website development, enterprise software, cloud computing, cybersecurity, mobile apps, and 24/7 managed support.',
 };

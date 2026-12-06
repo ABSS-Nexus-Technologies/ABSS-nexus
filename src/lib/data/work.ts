@@ -197,27 +197,27 @@ export const portfolioData: ProjectItem[] = [
     serviceName: 'Mobile App Development',
     category: 'mobile',
     categoryLabel: 'Mobile App • iOS & Android',
-    badge: 'Production Live',
+    badge: 'Reference Blueprint',
     featured: true,
-    urlPreview: 'fitpulse.app.link',
+    urlPreview: 'fitpulse.abssnexus.in',
     image: '/assets/images/projects/fitpulse-mobile.svg',
-    shortDesc: 'Cross-platform iOS and Android fitness app featuring offline workout video caching, real-time Bluetooth heart rate monitor synchronization, and recurring subscriptions.',
-    fullDesc: 'Cross-platform iOS and Android fitness app featuring offline workout video caching, real-time Bluetooth heart rate monitor synchronization, and recurring subscriptions.',
-    client: 'FitPulse Health Technologies Inc',
+    shortDesc: 'Cross-platform iOS and Android fitness app architecture featuring offline workout video caching, Bluetooth heart rate monitor synchronization, and recurring subscriptions.',
+    fullDesc: 'Cross-platform iOS and Android fitness app architecture featuring offline workout video caching, Bluetooth heart rate monitor synchronization, and recurring subscriptions.',
+    client: 'Fitness & Wellness Concept Architecture',
     impactMetrics: [
-      { label: 'App Store Rating', value: '4.8/5' },
-      { label: 'Active Users', value: '85,000+' },
-      { label: 'Offline Playback', value: '100%' }
+      { label: 'Architecture', value: 'iOS + Android' },
+      { label: 'BLE Sensor Sync', value: 'Real-Time' },
+      { label: 'Offline Playback', value: 'Supported' }
     ],
     technologies: ['React Native', 'TypeScript', 'Firebase', 'BLE Heart Rate Sync', 'Stripe Mobile SDK'],
     caseStudyUrl: '/work/fitpulse-mobile-fitness-app',
-    overview: 'Developed an on-demand training app allowing fitness enthusiasts to stream 4K workout videos, track biometric heart zones, and compete on social leaderboards.',
-    problem: 'High cellular bandwidth usage caused gym streaming buffers, leading to subscription cancellations.',
-    solution: 'Implemented encrypted background video caching, smart video pre-fetching, and low-latency Bluetooth Low Energy (BLE) sensor drivers.',
+    overview: 'Designed an on-demand training app blueprint allowing fitness users to stream workout videos, track biometric heart zones, and manage subscriptions.',
+    problem: 'High cellular bandwidth usage causes gym streaming buffers and subscription drop-offs.',
+    solution: 'Architected encrypted background video caching, smart video pre-fetching, and low-latency Bluetooth Low Energy (BLE) sensor drivers.',
     keyOutcomes: [
-      'Achieved a 4.8-star rating across both Apple App Store and Google Play',
-      'Zero-buffer workout playback even in underground gym environments',
-      'Integrated in-app purchases and subscription renewals with Stripe'
+      'Cross-platform React Native architecture for iOS and Android',
+      'Offline-ready workout playback for low-connectivity gym environments',
+      'Built-in subscription billing integration with Stripe Mobile SDK'
     ]
   },
   {
@@ -326,17 +326,17 @@ export const portfolioData: ProjectItem[] = [
     serviceName: 'AI & Machine Learning Solutions',
     category: 'ai',
     categoryLabel: 'AI Engine • RAG',
-    badge: 'AI Production',
+    badge: 'AI Blueprint',
     featured: true,
-    urlPreview: 'documind.nexus-ai.internal',
+    urlPreview: 'documind.abssnexus.in',
     image: '/assets/images/projects/documind-rag.svg',
-    shortDesc: 'Grounded Retrieval-Augmented Generation (RAG) platform indexing 500,000+ contracts, tax filings, and compliance reports with cryptographic citation grounding.',
-    fullDesc: 'Grounded Retrieval-Augmented Generation (RAG) platform indexing 500,000+ contracts, tax filings, and compliance reports with cryptographic citation grounding.',
-    client: 'Lexis & Associates Legal & Financial Services',
+    shortDesc: 'Grounded Retrieval-Augmented Generation (RAG) architecture for indexing contracts, tax filings, and compliance reports with source citation grounding.',
+    fullDesc: 'Grounded Retrieval-Augmented Generation (RAG) architecture for indexing contracts, tax filings, and compliance reports with source citation grounding.',
+    client: 'Legal & Compliance AI Reference Architecture',
     impactMetrics: [
-      { label: 'Query Speed', value: '<1.2s' },
-      { label: 'Hallucination Rate', value: '0.00%' },
-      { label: 'Analyst Time Saved', value: '650 hrs/mo' }
+      { label: 'Search Mode', value: 'Hybrid RAG' },
+      { label: 'Citations', value: 'Source-Linked' },
+      { label: 'Stack', value: 'Python + Next.js' }
     ],
     technologies: ['Python', 'LangChain', 'OpenAI API', 'Pinecone Vector DB', 'FastAPI', 'Next.js 16'],
     caseStudyUrl: '/work/documind-rag-enterprise-search',
@@ -450,32 +450,32 @@ export const portfolioData: ProjectItem[] = [
   {
     id: 'vaultshield-zero-trust-waf-hardening',
     slug: 'vaultshield-zero-trust-waf-hardening',
-    title: 'VaultShield - Zero-Trust API Gateway & OWASP Edge WAF Hardening',
+    title: 'VaultShield - API Gateway & OWASP Edge WAF Blueprint',
     serviceSlug: 'cybersecurity',
     serviceName: 'Cybersecurity & Edge Hardening',
     category: 'security',
-    categoryLabel: 'Cybersecurity • Zero Trust',
-    badge: 'Security Audited',
+    categoryLabel: 'Cybersecurity • Edge WAF',
+    badge: 'Security Blueprint',
     featured: true,
-    urlPreview: 'shield.securecapital-bank.com',
+    urlPreview: 'vaultshield.abssnexus.in',
     image: '/assets/images/projects/vaultshield-waf.svg',
-    shortDesc: 'Enterprise edge security layer with automated IP reputation scoring, mutual TLS authentication, bot challenge gates, and strict CSP/HSTS header enforcement.',
-    fullDesc: 'Enterprise edge security layer with automated IP reputation scoring, mutual TLS authentication, bot challenge gates, and strict CSP/HSTS header enforcement.',
-    client: 'SecureCapital Digital Banking Group',
+    shortDesc: 'Edge security blueprint featuring IP rate limiting, bot challenge gates, input validation, and strict CSP/HSTS header enforcement.',
+    fullDesc: 'Edge security blueprint featuring IP rate limiting, bot challenge gates, input validation, and strict CSP/HSTS header enforcement.',
+    client: 'Fintech & API Security Reference Architecture',
     impactMetrics: [
-      { label: 'Blocked Attacks', value: '4.2M/day' },
-      { label: 'False Positives', value: '<0.01%' },
-      { label: 'Security Grade', value: 'A+ SSL Labs' }
+      { label: 'Protection', value: 'Edge WAF' },
+      { label: 'Input Safety', value: 'Zod Validated' },
+      { label: 'Transport', value: 'HTTPS / HSTS' }
     ],
-    technologies: ['Cloudflare WAF', 'mTLS', 'OWASP Top 10', 'Rate Limiting', 'Zod', 'Zero Trust Access'],
+    technologies: ['Cloudflare WAF', 'OWASP Top 10', 'Rate Limiting', 'Zod', 'CSP / HSTS'],
     caseStudyUrl: '/work/vaultshield-zero-trust-waf-hardening',
-    overview: 'Implemented hardened perimeter security shielding sensitive banking APIs from credential stuffing, distributed denial of service (DDoS), and SQL injection.',
-    problem: 'Automated bot networks hammered user login endpoints with 4 million malicious credential stuffing attempts daily, degrading server performance.',
-    solution: 'Configured managed Cloudflare WAF rulesets, cryptographic Turnstile challenges, and strict IP rate-limiting per customer token.',
+    overview: 'Designed a hardened perimeter security architecture shielding APIs from credential stuffing, DDoS, and injection attacks.',
+    problem: 'Unprotected login and form endpoints are frequent targets for automated bot traffic and credential stuffing.',
+    solution: 'Configured Cloudflare WAF rulesets, Turnstile bot challenges, strict CSP/HSTS headers, and IP rate-limiting.',
     keyOutcomes: [
-      'Blocked 100% of automated credential stuffing assaults without impacting real users',
-      'Achieved A+ rating on Qualys SSL Labs security audit',
-      'Eliminated unauthorized API endpoint discovery with mutual TLS enforcement'
+      'Rate-limiting and Turnstile bot protection on authentication endpoints',
+      'Strict CSP, HSTS, and OWASP Top 10 header hardening',
+      'Schema-validated API inputs using Zod'
     ]
   },
   {
@@ -520,16 +520,16 @@ export const portfolioData: ProjectItem[] = [
     serviceName: 'Data Analytics & Business Intelligence',
     category: 'analytics',
     categoryLabel: 'BI Dashboard • Real-Time',
-    badge: 'Executive BI',
-    urlPreview: 'bi.apex-growth.internal',
+    badge: 'BI Blueprint',
+    urlPreview: 'revops.abssnexus.in',
     image: '/assets/images/projects/revops-bi.svg',
-    shortDesc: 'Unified executive intelligence suite centralizing sales, marketing ad spend, and recurring customer subscriptions into drill-down interactive cohort charts.',
-    fullDesc: 'Unified executive intelligence suite centralizing sales, marketing ad spend, and recurring customer subscriptions into drill-down interactive cohort charts.',
-    client: 'Apex Growth Ventures & D2C Brands',
+    shortDesc: 'Executive intelligence suite blueprint centralizing sales, marketing ad spend, and recurring subscriptions into interactive cohort charts.',
+    fullDesc: 'Executive intelligence suite blueprint centralizing sales, marketing ad spend, and recurring subscriptions into interactive cohort charts.',
+    client: 'D2C & SaaS Analytics Reference Architecture',
     impactMetrics: [
-      { label: 'Reporting Speed', value: 'Real-Time' },
-      { label: 'Reconciliation Error', value: '0.00%' },
-      { label: 'Executive Adoption', value: '100%' }
+      { label: 'Reporting Mode', value: 'Automated ETL' },
+      { label: 'Data Sync', value: 'API Driven' },
+      { label: 'Charts', value: 'Interactive' }
     ],
     technologies: ['Apache Superset', 'PostgreSQL', 'Python Pandas', 'Stripe API', 'Chart.js', 'Cloudflare D1'],
     caseStudyUrl: '/work/revops-360-executive-bi-dashboard',
@@ -649,27 +649,27 @@ export const portfolioData: ProjectItem[] = [
     serviceName: 'SaaS Platform Development',
     category: 'webapp',
     categoryLabel: 'SaaS • Multi-Tenant',
-    badge: 'Production SaaS',
+    badge: 'SaaS Blueprint',
     featured: true,
-    urlPreview: 'app.taskmatrix.io',
+    urlPreview: 'taskmatrix.abssnexus.in',
     image: '/assets/images/projects/taskmatrix-saas.svg',
-    shortDesc: 'Turnkey enterprise project management SaaS with isolated organizational tenants, automated tiered Stripe billing, interactive Kanban drag-and-drop boards, and team audit logs.',
-    fullDesc: 'Turnkey enterprise project management SaaS with isolated organizational tenants, automated tiered Stripe billing, interactive Kanban drag-and-drop boards, and team audit logs.',
-    client: 'AgileSprint Technologies Inc',
+    shortDesc: 'Multi-tenant project management SaaS architecture with isolated organizational tenants, tiered billing, interactive Kanban boards, and audit logs.',
+    fullDesc: 'Multi-tenant project management SaaS architecture with isolated organizational tenants, tiered billing, interactive Kanban boards, and audit logs.',
+    client: 'Multi-Tenant SaaS Reference Architecture',
     impactMetrics: [
-      { label: 'Active Workspaces', value: '4,500+' },
-      { label: 'Monthly MRR Growth', value: '+24%' },
-      { label: 'API Latency', value: '32ms' }
+      { label: 'Architecture', value: 'Multi-Tenant' },
+      { label: 'Billing', value: 'Stripe Ready' },
+      { label: 'Board UI', value: 'Drag & Drop' }
     ],
     technologies: ['Next.js 16', 'TypeScript', 'PostgreSQL', 'Stripe Billing', 'Tailwind CSS', 'Redis'],
     caseStudyUrl: '/work/taskmatrix-multitenant-project-saas',
-    overview: 'Architected a collaborative productivity SaaS application scaling effortlessly across thousands of distributed product and engineering teams.',
-    problem: 'Off-the-shelf project tools lacked granular organization workspace segregation and custom billing tiers for agency clients.',
-    solution: 'Engineered a schema-partitioned PostgreSQL database ensuring absolute data isolation between tenants, paired with Stripe automated subscription metering.',
+    overview: 'Architected a collaborative productivity SaaS blueprint designed for distributed product and engineering teams.',
+    problem: 'Off-the-shelf project tools often lack granular organization workspace segregation and custom billing tiers.',
+    solution: 'Engineered a schema-partitioned PostgreSQL database ensuring clean data isolation between tenants, paired with Stripe subscription metering.',
     keyOutcomes: [
-      'Scaled to 4,500 active company workspaces with zero cross-tenant data leaks',
-      'Automated seat-based subscription billing, upgrades, and invoice generation',
-      'Sub-35ms response times across all Kanban board drag-and-drop state changes'
+      'Isolated multi-tenant PostgreSQL schema design with clean RBAC',
+      'Seat-based subscription billing and automated invoice generation flow',
+      'Responsive Kanban board UI built with Next.js 16 and TypeScript'
     ]
   },
   {
@@ -1076,9 +1076,9 @@ export const portfolioData: ProjectItem[] = [
       { label: 'Device Compliance', value: '100%' },
       { label: 'Employee Onboarding', value: '1 Day' }
     ],
-    technologies: ['Zero Trust Access', 'Okta SSO', 'MDM Policy', 'Automated Patching', 'Slack Helpdesk Bot', 'Zendesk'],
+    technologies: ['SSO Auth', 'MDM Policy', 'Automated Patching', 'Helpdesk Workflows'],
     caseStudyUrl: '/work/securedesk-hybrid-workforce-it-support',
-    overview: 'Managed IT support and zero-trust device management operations supporting 250 remote software engineers and data scientists across 4 continents.',
+    overview: 'Designed a centralized IT support and device management blueprint for distributed remote software teams.',
     problem: 'New engineer laptop provisioning took over 8 days, while ex-employee account deactivations were delayed, posing serious data security vulnerabilities.',
     solution: 'Deployed centralized Mobile Device Management (MDM) with automated Okta SSO provisioning, self-service software portals, and instant 1-click offboarding.',
     keyOutcomes: [

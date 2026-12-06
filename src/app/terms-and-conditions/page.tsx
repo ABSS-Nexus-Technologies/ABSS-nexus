@@ -4,7 +4,7 @@ import Link from 'next/link';
 import HeroBackdrop from '@/src/components/HeroBackdrop';
 
 export const metadata: Metadata = {
-  title: 'Terms & Conditions | ABSS Nexus Technologies',
+  title: 'Terms & Conditions',
   description:
     'Comprehensive legal and commercial terms, IP ownership, 30-day warranty, support SLA, refund policy, and technical disclaimer for ABSS Nexus Technologies.',
 };

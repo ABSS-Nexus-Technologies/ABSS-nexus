@@ -13,17 +13,17 @@ export default function EcosystemPage() {
         <div className="bento-container" style={{ textAlign: 'center' }}>
           <div className="bento-pill-badge">
             <span className="live-pulse-dot" aria-hidden="true" />
-            <span>Parent Enterprise &bull; 3 Operating Pillars</span>
+            <span>ABSS Nexus &bull; 3 Core Focus Areas</span>
           </div>
 
           <h1 className="bento-hero-headline" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', maxWidth: '960px', margin: '0 auto 20px' }}>
             The ABSS Nexus Ecosystem: <br />
-            <span className="gradient-text-hero">Platforms, Cloud SaaS &amp; Emerging Talent</span>
+            <span className="gradient-text-hero">Client Engineering, Custom Portals &amp; IntenNexus</span>
           </h1>
 
           <p className="bento-hero-subtitle" style={{ maxWidth: '780px', margin: '0 auto 36px' }}>
-            Operating with a Meta/Alphabet holding structure, <strong>ABSS Nexus Technologies</strong> powers three synergistic divisions:
-            high-impact Enterprise IT Consulting, proprietary Business SaaS suites (ABSS ERP, CRM &amp; HRM), and developer talent incubation via IntenNexus.
+            Led from Jaipur, <strong>ABSS Nexus Technologies</strong> connects three practical pillars:
+            bespoke IT &amp; web engineering, modular business software blueprints (ERP, CRM &amp; clinical portals), and developer mentorship via IntenNexus.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -65,8 +65,8 @@ export default function EcosystemPage() {
                     <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Web, Mobile, Cloud, AI, Security</div>
                   </div>
                   <div className="ecosystem-nested-card" style={{ padding: '16px' }}>
-                    <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem', fontWeight: 800, color: '#10B981' }}>99.98% Uptime</div>
-                    <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Cloudflare Edge &amp; AWS resilient SLAs</div>
+                    <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem', fontWeight: 800, color: '#10B981' }}>100% Ownership</div>
+                    <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Full source code &amp; zero lock-in</div>
                   </div>
                 </div>
 

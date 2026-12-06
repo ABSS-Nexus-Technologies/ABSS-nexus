@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     title: `${service.title} | Enterprise IT Services`,
     description: service.shortDesc,
     openGraph: {
-      title: `${service.title} | ABSS Nexus Technologies`,
+      title: service.title,
       description: service.shortDesc,
       url: `https://abssnexus.in/services/${service.slug}`,
     },
