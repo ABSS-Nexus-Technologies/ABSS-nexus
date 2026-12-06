@@ -61,19 +61,37 @@ export default function PresentationPage() {
 
   const toggleFullscreen = useCallback(() => {
     const el = document.getElementById('presentation-stage');
-    if (!el) return;
-    if (!document.fullscreenElement) {
-      el.requestFullscreen().then(() => setIsFullscreen(true)).catch(() => {});
+    if (!isFullscreen) {
+      setIsFullscreen(true);
+      if (el && !document.fullscreenElement && el.requestFullscreen) {
+        el.requestFullscreen().catch(() => {});
+      }
     } else {
-      document.exitFullscreen().then(() => setIsFullscreen(false)).catch(() => {});
+      setIsFullscreen(false);
+      if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
     }
-  }, []);
+  }, [isFullscreen]);
 
   useEffect(() => {
-    const onFsChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    const onFsChange = () => {
+      if (!document.fullscreenElement) {
+        // Only sync exit if native fullscreen was exited via browser UI
+      }
+    };
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = isFullscreen ? 'hidden' : '';
+    document.documentElement.classList.toggle('presentation-fullscreen-active', isFullscreen);
+    return () => {
+      document.body.style.overflow = '';
+      document.documentElement.classList.remove('presentation-fullscreen-active');
+    };
+  }, [isFullscreen]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -87,19 +105,33 @@ export default function PresentationPage() {
         setShowGrid((g) => !g);
       } else if (e.key.toLowerCase() === 'f') {
         toggleFullscreen();
-      } else if (e.key === 'Escape' && showGrid) {
-        setShowGrid(false);
+      } else if (e.key === 'Escape') {
+        if (showGrid) {
+          setShowGrid(false);
+        } else if (isFullscreen) {
+          setIsFullscreen(false);
+          if (document.fullscreenElement && document.exitFullscreen) {
+            document.exitFullscreen().catch(() => {});
+          }
+        }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [next, prev, toggleFullscreen, showGrid]);
+  }, [next, prev, toggleFullscreen, showGrid, isFullscreen]);
 
   const slide = SLIDES[current];
   const progressPct = ((current + 1) / SLIDES.length) * 100;
 
   return (
     <main style={{ padding: '24px 0 96px', background: 'linear-gradient(180deg, #fafaf9 0%, #f4f4f5 100%)', minHeight: 'calc(100vh - 80px)' }}>
+      <style>{`
+        .presentation-fullscreen-active header,
+        .presentation-fullscreen-active footer,
+        .presentation-fullscreen-active .abss-announcement-bar {
+          display: none !important;
+        }
+      `}</style>
       <div className="bento-container" style={{ maxWidth: '1220px' }}>
         {/* Top Controls Bar */}
         <div
@@ -251,22 +283,124 @@ export default function PresentationPage() {
           </div>
         )}
 
-        {/* Main 16:9 Slide Stage */}
+        {/* Main 16:9 Slide Stage (Cinema Framed in Fullscreen) */}
         <div
           id="presentation-stage"
           style={{
             borderRadius: isFullscreen ? '0px' : '22px',
-            overflow: 'hidden',
+            overflow: isFullscreen ? 'auto' : 'hidden',
             border: isFullscreen ? 'none' : '1px solid #d4d4d8',
-            boxShadow: '0 28px 70px rgba(24, 24, 27, 0.14)',
-            background: current === 0 || current === 11 ? '#121215' : '#ffffff',
+            boxShadow: isFullscreen ? 'none' : '0 28px 70px rgba(24, 24, 27, 0.14)',
+            background: isFullscreen
+              ? 'radial-gradient(circle at 50% 0%, rgba(217, 119, 6, 0.14) 0%, #09090b 65%)'
+              : current === 0 || current === 11
+              ? '#121215'
+              : '#ffffff',
+            height: isFullscreen ? '100vh' : 'auto',
             minHeight: isFullscreen ? '100vh' : '610px',
+            padding: isFullscreen ? '24px 32px' : '0px',
             display: 'flex',
             flexDirection: 'column',
-            justifyContent: 'space-between',
-            position: 'relative',
+            justifyContent: isFullscreen ? 'center' : 'space-between',
+            alignItems: 'center',
+            position: isFullscreen ? 'fixed' : 'relative',
+            inset: isFullscreen ? 0 : undefined,
+            width: isFullscreen ? '100vw' : undefined,
+            zIndex: isFullscreen ? 2147483647 : undefined,
           }}
         >
+          {/* Fullscreen Slide Grid Overlay (Modal so it never pushes presenter bar offscreen) */}
+          {isFullscreen && showGrid && (
+            <div
+              onClick={() => setShowGrid(false)}
+              style={{
+                position: 'fixed',
+                inset: 0,
+                zIndex: 2147483647,
+                background: 'rgba(9, 9, 11, 0.85)',
+                backdropFilter: 'blur(8px)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: '24px',
+              }}
+            >
+              <div
+                onClick={(e) => e.stopPropagation()}
+                style={{
+                  width: '100%',
+                  maxWidth: '980px',
+                  maxHeight: '88vh',
+                  overflowY: 'auto',
+                  background: '#18181b',
+                  borderRadius: '18px',
+                  padding: '22px',
+                  border: '1px solid #3f3f46',
+                  boxShadow: '0 24px 70px rgba(0,0,0,0.65)',
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
+                  <span style={{ color: '#fbbf24', fontWeight: 700, fontSize: '0.88rem', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+                    Jump to Any Slide (1 &ndash; 12)
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setShowGrid(false)}
+                    style={{ background: 'transparent', border: 'none', color: '#a1a1aa', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.84rem' }}
+                  >
+                    <X size={16} /> Close
+                  </button>
+                </div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(175px, 1fr))', gap: '10px' }}>
+                  {SLIDES.map((s, idx) => {
+                    const active = idx === current;
+                    return (
+                      <button
+                        key={s.num}
+                        type="button"
+                        onClick={() => {
+                          setCurrent(idx);
+                          setShowGrid(false);
+                        }}
+                        style={{
+                          textAlign: 'left',
+                          padding: '12px 14px',
+                          borderRadius: '10px',
+                          border: active ? '2px solid #fbbf24' : '1px solid #3f3f46',
+                          background: active ? 'rgba(217, 119, 6, 0.22)' : '#27272a',
+                          cursor: 'pointer',
+                          color: '#fafafa',
+                        }}
+                      >
+                        <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#fbbf24', marginBottom: '3px' }}>
+                          SLIDE {String(s.num).padStart(2, '0')}
+                        </div>
+                        <div style={{ fontSize: '0.86rem', fontWeight: 700, color: '#ffffff' }}>{s.shortLabel}</div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Inner Slide Canvas */}
+          <div
+            style={{
+              width: '100%',
+              maxWidth: isFullscreen ? '1280px' : '100%',
+              borderRadius: isFullscreen ? '20px' : '0px',
+              overflow: 'hidden',
+              border: isFullscreen ? '1px solid #27272a' : 'none',
+              boxShadow: isFullscreen ? '0 32px 90px rgba(0,0,0,0.65)' : 'none',
+              background: current === 0 || current === 11 ? '#121215' : '#ffffff',
+              minHeight: isFullscreen ? '640px' : '610px',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              flex: isFullscreen ? '0 1 auto' : 1,
+            }}
+          >
           {/* Top Progress Bar */}
           <div style={{ height: '4px', width: '100%', background: current === 0 || current === 11 ? '#27272a' : '#f4f4f5' }}>
             <div
@@ -1084,6 +1218,7 @@ export default function PresentationPage() {
               color: current === 0 || current === 11 ? '#a1a1aa' : '#71717a',
               display: 'flex',
               justifyContent: 'space-between',
+              alignItems: 'center',
               flexWrap: 'wrap',
               gap: '8px',
             }}
@@ -1091,6 +1226,117 @@ export default function PresentationPage() {
             <span>ABSS Nexus Technologies &bull; abssnexus.in</span>
             <span>Keys: &larr; / &rarr; Navigate &bull; G All Slides &bull; F Fullscreen</span>
           </div>
+          </div>
+
+          {/* In-Fullscreen Floating Presenter Control Bar */}
+          {isFullscreen && (
+            <div
+              style={{
+                width: '100%',
+                maxWidth: '1280px',
+                marginTop: '14px',
+                background: 'rgba(24, 24, 27, 0.92)',
+                border: '1px solid #3f3f46',
+                borderRadius: '14px',
+                padding: '10px 18px',
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                gap: '12px',
+                flexWrap: 'wrap',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <button
+                  type="button"
+                  onClick={prev}
+                  disabled={current === 0}
+                  style={{
+                    background: '#27272a',
+                    color: '#fafafa',
+                    border: '1px solid #3f3f46',
+                    borderRadius: '8px',
+                    padding: '7px 14px',
+                    fontSize: '0.82rem',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    cursor: current === 0 ? 'not-allowed' : 'pointer',
+                    opacity: current === 0 ? 0.45 : 1,
+                  }}
+                >
+                  <ChevronLeft size={15} /> Prev
+                </button>
+                <button
+                  type="button"
+                  onClick={next}
+                  disabled={current === SLIDES.length - 1}
+                  style={{
+                    background: '#d97706',
+                    color: '#ffffff',
+                    border: 'none',
+                    borderRadius: '8px',
+                    padding: '7px 14px',
+                    fontSize: '0.82rem',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    cursor: current === SLIDES.length - 1 ? 'not-allowed' : 'pointer',
+                    opacity: current === SLIDES.length - 1 ? 0.45 : 1,
+                  }}
+                >
+                  Next <ChevronRight size={15} />
+                </button>
+              </div>
+
+              <div style={{ color: '#e4e4e7', fontSize: '0.84rem', fontWeight: 700 }}>
+                Slide <span style={{ color: '#fbbf24' }}>{slide.num} / {SLIDES.length}</span> &mdash; {slide.shortLabel}
+              </div>
+
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <button
+                  type="button"
+                  onClick={() => setShowGrid((g) => !g)}
+                  style={{
+                    background: showGrid ? '#fef3c7' : '#27272a',
+                    color: showGrid ? '#18181b' : '#fafafa',
+                    border: '1px solid #3f3f46',
+                    borderRadius: '8px',
+                    padding: '7px 12px',
+                    fontSize: '0.82rem',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <LayoutGrid size={14} /> Slides (G)
+                </button>
+                <button
+                  type="button"
+                  onClick={toggleFullscreen}
+                  style={{
+                    background: '#27272a',
+                    color: '#fbbf24',
+                    border: '1px solid #52525b',
+                    borderRadius: '8px',
+                    padding: '7px 12px',
+                    fontSize: '0.82rem',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <Minimize2 size={14} /> Exit (Esc)
+                </button>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Bottom Filmstrip / Quick Jump Pills + Prev/Next */}
