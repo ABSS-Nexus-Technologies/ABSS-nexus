@@ -136,66 +136,59 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Column 2: Ecosystem & SaaS Suite */}
+          {/* Column 2: Live Platforms & Initiatives */}
           <div>
-            <h3 className="bento-footer-col-title">Ecosystem Pillars</h3>
+            <h3 className="bento-footer-col-title">Platforms &amp; Initiatives</h3>
             <div className="bento-footer-links">
               <Link className="bento-footer-link" href="/services">
                 <span style={{ color: '#f59e0b' }}>⚡</span>
-                <span>ABSS IT Services</span>
+                <span>Core Client Services</span>
               </Link>
-              <Link className="bento-footer-link" href="/ecosystem#business-saas">
-                <span>📦</span>
-                <span>ABSS ERP (erp.abssnexus.in)</span>
-              </Link>
-              <Link className="bento-footer-link" href="/ecosystem#business-saas">
-                <span>🤝</span>
-                <span>ABSS CRM (crm.abssnexus.in)</span>
-              </Link>
-              <Link className="bento-footer-link" href="/ecosystem#business-saas">
-                <span>👥</span>
-                <span>ABSS HRM (hrm.abssnexus.in)</span>
-              </Link>
+              <a className="bento-footer-link" href="https://hospital.abssnexus.in/" target="_blank" rel="noopener noreferrer">
+                <span>🏥</span>
+                <span>Hospital Portal (Live)</span>
+              </a>
+              <a className="bento-footer-link" href="https://shubham.abssnexus.in/" target="_blank" rel="noopener noreferrer">
+                <span>👤</span>
+                <span>Founder Portfolio (Live)</span>
+              </a>
               <a className="bento-footer-link" href="https://www.intennexus.com" target="_blank" rel="noopener noreferrer">
                 <span style={{ color: '#fbbf24' }}>🎓</span>
-                <span>IntenNexus Talent Hub</span>
+                <span>IntenNexus (EdTech)</span>
               </a>
               <Link className="bento-footer-link" href="/ecosystem" style={{ color: 'var(--accent-cyan)', fontWeight: 600, marginTop: '6px' }}>
                 <span>✦</span>
-                <span>Ecosystem Architecture &rarr;</span>
+                <span>Ecosystem Overview &rarr;</span>
               </Link>
             </div>
           </div>
 
-          {/* Column 3: Engineering Disciplines */}
+          {/* Column 3: Core Offerings */}
           <div>
-            <h3 className="bento-footer-col-title">Core Disciplines</h3>
+            <h3 className="bento-footer-col-title">Core Services</h3>
             <div className="bento-footer-links">
               <Link className="bento-footer-link" href="/services/website-development">Website Development</Link>
-              <Link className="bento-footer-link" href="/services/software-development">Custom Software &amp; SaaS</Link>
-              <Link className="bento-footer-link" href="/services/mobile-app-development">Mobile Apps (iOS &amp; Android)</Link>
-              <Link className="bento-footer-link" href="/services/cloud-computing">Cloud &amp; DevOps Pipelines</Link>
-              <Link className="bento-footer-link" href="/services/ai-machine-learning">AI &amp; Intelligent Workflows</Link>
-              <Link className="bento-footer-link" href="/services/ecommerce-development">E-Commerce Platforms</Link>
-              <Link className="bento-footer-link" href="/services/cybersecurity">Cybersecurity &amp; Audits</Link>
+              <Link className="bento-footer-link" href="/services/software-development">Custom Software</Link>
+              <Link className="bento-footer-link" href="/services/ecommerce-development">E-Commerce Stores</Link>
+              <Link className="bento-footer-link" href="/services/ui-ux-design">UI/UX &amp; Product Design</Link>
+              <Link className="bento-footer-link" href="/services/digital-marketing-seo">Digital Growth &amp; SEO</Link>
+              <Link className="bento-footer-link" href="/services/website-maintenance">Website Maintenance</Link>
               <Link className="bento-footer-link" href="/services" style={{ color: 'var(--accent-cyan)', fontWeight: 600, marginTop: '6px' }}>
-                <span>View All 16 Disciplines &rarr;</span>
+                <span>Explore All Services &rarr;</span>
               </Link>
             </div>
           </div>
 
           {/* Column 4: Company & Trust */}
           <div>
-            <h3 className="bento-footer-col-title">Company &amp; Proof</h3>
+            <h3 className="bento-footer-col-title">Company &amp; Trust</h3>
             <div className="bento-footer-links">
               <Link className="bento-footer-link" href="/about">About ABSS Nexus</Link>
-              <Link className="bento-footer-link" href="/portfolio">Portfolio &amp; Case Studies</Link>
-              <Link className="bento-footer-link" href="/solutions">Enterprise Solutions</Link>
-              <Link className="bento-footer-link" href="/industries">Industries We Serve</Link>
+              <Link className="bento-footer-link" href="/trust" style={{ color: '#10b981', fontWeight: 600 }}>Trust &amp; Verification</Link>
+              <Link className="bento-footer-link" href="/work">Portfolio &amp; Case Studies</Link>
               <Link className="bento-footer-link" href="/pricing">Pricing &amp; Cost Estimator</Link>
-              <Link className="bento-footer-link" href="/brand">Brand Identity &amp; Logos</Link>
               <Link className="bento-footer-link" href="/blog">Tech Blog &amp; Insights</Link>
-              <Link className="bento-footer-link" href="/careers">Careers &amp; Culture</Link>
+              <Link className="bento-footer-link" href="/careers">Talent Network</Link>
               <Link className="bento-footer-link" href="/faq">FAQ &amp; Knowledge Base</Link>
             </div>
           </div>
@@ -240,8 +233,9 @@ export default function Footer() {
 
         {/* Footer Bottom Bar */}
         <div className="bento-footer-bottom">
-          <p>&copy; {currentYear} ABSS Nexus Technologies. All Rights Reserved. &bull; Parent Holding Entity of IntenNexus &amp; ABSS Cloud Platforms.</p>
+          <p>&copy; {currentYear} ABSS Nexus Technologies. All Rights Reserved. &bull; Founder-Led Software Studio, Jaipur, India.</p>
           <div className="bento-footer-legal-links">
+            <Link href="/trust">Trust &amp; Verification</Link>
             <Link href="/privacy-policy">Privacy Policy</Link>
             <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
             <Link href="/cookie-policy">Cookie Policy</Link>
