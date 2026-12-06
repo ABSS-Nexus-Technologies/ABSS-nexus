@@ -39,40 +39,39 @@ export default function HomePage() {
                 ABSS <span className="brand-coral-nexus">Nexus</span>
               </span>
               <span className="bento-brand-bottom" style={{ fontSize: '0.52rem', letterSpacing: '0.2em' }}>
-                ENTERPRISE ECOSYSTEM
+                FOUNDER-LED SOFTWARE STUDIO
               </span>
             </div>
             <span style={{ width: '1px', height: '18px', background: 'var(--border-subtle)', marginInline: '4px' }} />
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
               <span className="live-pulse-dot" aria-hidden="true" />
-              <span style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--text-muted)' }}>2026 Ready</span>
+              <span style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--text-muted)' }}>Jaipur &bull; India</span>
             </div>
           </div>
 
           {/* Radiant Hero Headline */}
           <h1 className="bento-hero-headline">
-            We Build Digital Experiences That{' '}
-            <span className="gradient-text-hero">Move Businesses Forward</span>
+            Technology That Helps Your{' '}
+            <span className="gradient-text-hero">Business Grow</span>
           </h1>
 
           {/* Subtitle */}
           <p className="bento-hero-subtitle">
-            From modern Next.js 16 platforms and custom software to scalable cloud architectures,
-            we empower businesses with high-converting digital products, sub-second performance,
-            and reliable engineering support.
+            ABSS Nexus Technologies helps startups, small businesses, and growing organizations build professional websites,
+            custom software, and practical digital automation. Founder-led, transparent pricing, and direct communication.
           </p>
 
           {/* Hero Actions */}
           <div className="bento-hero-actions">
             <Link className="bento-btn-primary" href="/contact#project-inquiry">
-              <span>Start Your Project Now</span>
+              <span>Start Your Project</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
               </svg>
             </Link>
-            <Link className="bento-btn-glass" href="/services">
-              <span>Explore Services</span>
+            <Link className="bento-btn-glass" href="/work">
+              <span>Explore Our Work</span>
             </Link>
             <Link className="bento-btn-glass" href="/pricing">
               <span>View Transparent Pricing</span>
@@ -593,83 +592,53 @@ export default function HomePage() {
       </section>
 
       {/* ====================================================================
-          SECTION 5: VERIFIED CLIENT ENDORSEMENTS
+          SECTION 5: CLEAR MILESTONE-BASED DELIVERY PROCESS
           ==================================================================== */}
-      <section className="bento-section" id="testimonials">
+      <section className="bento-section" id="process">
         <div className="bento-container">
           <div className="bento-section-header">
-            <span className="bento-section-eyebrow">Client Endorsements</span>
-            <h2 className="bento-section-title">Trusted by Founders &amp; Growing Brands</h2>
+            <span className="bento-section-eyebrow">Direct Founder-Led Execution</span>
+            <h2 className="bento-section-title">How We Deliver Every Project</h2>
             <p className="bento-section-subtitle">
-              Here is what startup founders, business owners, and academic leaders have to say
-              about our hands-on engineering, sub-second performance, and founder-led execution.
+              No layers of account managers or hidden handoffs. Every engagement follows a transparent 3-step milestone process with written scope and direct founder communication.
             </p>
           </div>
 
           <div className="testimonials-bento-grid">
             <article className="testimonial-bento-card">
-              <div className="testimonial-stars" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, i) => (
-                  <svg viewBox="0 0 24 24" key={i}>
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                  </svg>
-                ))}
+              <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--accent-cyan)', letterSpacing: '0.08em', marginBottom: '10px' }}>
+                STEP 01 &bull; SCOPE &amp; PROPOSAL
               </div>
-              <p className="testimonial-quote">
-                &ldquo;ABSS Nexus Technologies engineered and delivered our SaaS analytics dashboard in just 8 days.
-                Having direct access to Shubham without account manager friction eliminated miscommunication.
-                The edge loading speeds and clean modular architecture exceeded our expectations.&rdquo;
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: '0 0 10px' }}>
+                Discovery &amp; Written SOW
+              </h3>
+              <p className="testimonial-quote" style={{ margin: 0 }}>
+                We review your business workflow, finalize exact pages or software features, agree on timeline and pricing upfront, and kick off with a clear 50% advance milestone.
               </p>
-              <div className="testimonial-author-row">
-                <div className="testimonial-avatar">AV</div>
-                <div>
-                  <div className="testimonial-author-name">Aman Verma</div>
-                  <div className="testimonial-author-role">Founder &bull; FinEdge Labs</div>
-                </div>
-              </div>
             </article>
 
             <article className="testimonial-bento-card">
-              <div className="testimonial-stars" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, i) => (
-                  <svg viewBox="0 0 24 24" key={i}>
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                  </svg>
-                ))}
+              <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#10b981', letterSpacing: '0.08em', marginBottom: '10px' }}>
+                STEP 02 &bull; BUILD &amp; REVIEW
               </div>
-              <p className="testimonial-quote">
-                &ldquo;Our retail e-commerce storefront saw a 42% lift in customer inquiries within the first 30 days.
-                The direct WhatsApp catalog checkout is intuitive and frictionless.
-                Their transparent pricing and adherence to delivery deadlines is rare among digital agencies.&rdquo;
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: '0 0 10px' }}>
+                Iterative Staging Previews
+              </h3>
+              <p className="testimonial-quote" style={{ margin: 0 }}>
+                You review live staging links directly with the founder during development, approve UI/functionality at the 30% milestone, and request structured refinements without middlemen.
               </p>
-              <div className="testimonial-author-row">
-                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #f59e0b, #f59e0b)' }}>PR</div>
-                <div>
-                  <div className="testimonial-author-name">Pooja Rathore</div>
-                  <div className="testimonial-author-role">Operations Director &bull; Heritage Crafts India</div>
-                </div>
-              </div>
             </article>
 
             <article className="testimonial-bento-card">
-              <div className="testimonial-stars" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, i) => (
-                  <svg viewBox="0 0 24 24" key={i}>
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                  </svg>
-                ))}
+              <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#fbbf24', letterSpacing: '0.08em', marginBottom: '10px' }}>
+                STEP 03 &bull; LAUNCH &amp; OWNERSHIP
               </div>
-              <p className="testimonial-quote">
-                &ldquo;Structuring our multi-department institute website with complex admission forms and student notices was handled masterfully.
-                The site loads instantaneously on mobile devices even on 3G connections. Truly high-caliber technical craftsmanship.&rdquo;
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: '0 0 10px' }}>
+                Deployment &amp; Full Code Handover
+              </h3>
+              <p className="testimonial-quote" style={{ margin: 0 }}>
+                After final QA and the remaining 20% milestone, we deploy to production, transfer 100% source code repository ownership, and offer optional monthly care starting at ₹1,999/mo.
               </p>
-              <div className="testimonial-author-row">
-                <div className="testimonial-avatar" style={{ background: 'linear-gradient(135deg, #10b981, #e4e4e7)' }}>RM</div>
-                <div>
-                  <div className="testimonial-author-name">Dr. R. K. Meena</div>
-                  <div className="testimonial-author-role">Registrar &bull; Apex Educational Academy</div>
-                </div>
-              </div>
             </article>
           </div>
         </div>

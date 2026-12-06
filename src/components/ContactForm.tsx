@@ -7,10 +7,12 @@ function ContactFormInner() {
   const searchParams = useSearchParams();
   const [formData, setFormData] = useState({
     name: '',
+    company: '',
     email: '',
     phone: '',
     service: 'Website Development',
-    budget: '₹25,000 - ₹50,000',
+    budget: '₹15,000 - ₹30,000',
+    timeline: 'Within 2-4 Weeks',
     message: ''
   });
 
@@ -99,7 +101,7 @@ function ContactFormInner() {
           <p style={{ margin: '0 0 10px', fontWeight: 600 }}>{errorMessage}</p>
           <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
             <a
-              href={`https://wa.me/917688899205?text=${encodeURIComponent(`Hi Shubham, I'm ${formData.name || 'a client'} (${formData.email || ''}). Service: ${formData.service}, Budget: ${formData.budget}. ${formData.message}`)}`}
+              href={`https://wa.me/917688899205?text=${encodeURIComponent(`Hi Shubham, I'm ${formData.name || 'a client'}${formData.company ? ` from ${formData.company}` : ''} (${formData.email || ''}). Service: ${formData.service}, Budget: ${formData.budget}, Timeline: ${formData.timeline}. ${formData.message}`)}`}
               target="_blank"
               rel="noopener noreferrer"
               style={{ padding: '8px 14px', borderRadius: '6px', background: '#10b981', color: '#09090b', fontWeight: 700, textDecoration: 'none', fontSize: '0.82rem' }}
@@ -107,7 +109,7 @@ function ContactFormInner() {
               Send via WhatsApp &rarr;
             </a>
             <a
-              href={`mailto:abssnexus@gmail.com?subject=${encodeURIComponent(`Project Inquiry: ${formData.service}`)}&body=${encodeURIComponent(`Name: ${formData.name}\nPhone: ${formData.phone}\nBudget: ${formData.budget}\n\n${formData.message}`)}`}
+              href={`mailto:abssnexus@gmail.com?subject=${encodeURIComponent(`Project Inquiry: ${formData.service}`)}&body=${encodeURIComponent(`Name: ${formData.name}\nBusiness/Company: ${formData.company || 'N/A'}\nPhone: ${formData.phone}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\n${formData.message}`)}`}
               style={{ padding: '8px 14px', borderRadius: '6px', background: '#18181b', color: '#fafafa', border: '1px solid rgba(245, 158, 11, 0.4)', fontWeight: 600, textDecoration: 'none', fontSize: '0.82rem' }}
             >
               Send via Email &rarr;
@@ -129,10 +131,27 @@ function ContactFormInner() {
             value={formData.name}
             onChange={handleChange}
             placeholder="e.g. Aman Verma"
-            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)' }}
+            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
           />
         </div>
 
+        <div className="form-group">
+          <label htmlFor="company" style={{ display: 'block', fontSize: '0.9rem', fontWeight: 600, marginBottom: '6px' }}>
+            Business / Company Name
+          </label>
+          <input
+            id="company"
+            name="company"
+            type="text"
+            value={formData.company}
+            onChange={handleChange}
+            placeholder="e.g. Sharma Coaching / Clinic"
+            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
+          />
+        </div>
+      </div>
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginTop: '16px' }}>
         <div className="form-group">
           <label htmlFor="email" style={{ display: 'block', fontSize: '0.9rem', fontWeight: 600, marginBottom: '6px' }}>
             Email Address *
@@ -145,8 +164,26 @@ function ContactFormInner() {
             value={formData.email}
             onChange={handleChange}
             placeholder="yourname@company.com"
-            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)' }}
+            style={{ width: '100%', padding: '12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
           />
+        </div>
+
+        <div className="form-group">
+          <label htmlFor="timeline" style={{ display: 'block', fontSize: '0.9rem', fontWeight: 600, marginBottom: '6px' }}>
+            Expected Timeline
+          </label>
+          <select
+            id="timeline"
+            name="timeline"
+            value={formData.timeline}
+            onChange={handleChange}
+            style={{ width: '100%', minHeight: '46px', lineHeight: 1.4, padding: '10px 12px', borderRadius: '8px', border: '1px solid var(--border-subtle)', background: 'var(--bg-card)', color: 'var(--text-main)', boxSizing: 'border-box' }}
+          >
+            <option value="Urgent (1-2 Weeks)">Urgent (1–2 Weeks)</option>
+            <option value="Within 2-4 Weeks">Within 2–4 Weeks</option>
+            <option value="1-2 Months">1–2 Months</option>
+            <option value="Flexible / Exploring">Flexible / Exploring</option>
+          </select>
         </div>
       </div>
 
