@@ -51,27 +51,27 @@ export default function HomePage() {
 
           {/* Radiant Hero Headline */}
           <h1 className="bento-hero-headline">
-            Technology That Helps Your{' '}
-            <span className="gradient-text-hero">Business Grow</span>
+            Building Digital Solutions That{' '}
+            <span className="gradient-text-hero">Grow Your Business</span>
           </h1>
 
           {/* Subtitle */}
           <p className="bento-hero-subtitle">
-            ABSS Nexus Technologies helps startups, small businesses, and growing organizations build professional websites,
-            custom software, and practical digital automation. Founder-led, transparent pricing, and direct communication.
+            We help startups, small businesses, and growing companies build professional websites,
+            custom software, and business automation solutions.
           </p>
 
           {/* Hero Actions */}
           <div className="bento-hero-actions">
             <Link className="bento-btn-primary" href="/contact#project-inquiry">
-              <span>Start Your Project</span>
+              <span>Get a Free Consultation</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
               </svg>
             </Link>
             <Link className="bento-btn-glass" href="/work">
-              <span>Explore Our Work</span>
+              <span>View Our Work</span>
             </Link>
             <Link className="bento-btn-glass" href="/pricing">
               <span>View Transparent Pricing</span>
