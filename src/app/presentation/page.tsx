@@ -197,8 +197,8 @@ export default function PresentationPage() {
               <span>All Slides (G)</span>
             </button>
             <a
-              href="/ABSS_NEXUS_COLLEGE_PPT.pptx"
-              download
+              href="/ABSS_NEXUS_COLLEGE_PPT.pptx?v=2"
+              download="ABSS_Nexus_College_Presentation_2026.pptx"
               className="bento-btn-primary"
               style={{ padding: '8px 15px', fontSize: '0.84rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
             >
