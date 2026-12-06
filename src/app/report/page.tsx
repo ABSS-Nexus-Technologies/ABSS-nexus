@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import HeroBackdrop from "@/src/components/HeroBackdrop";
-import { CorporateSealLogo, SITE_NAME } from "@/src/components/BrandLogos";
+import { SITE_NAME } from "@/src/components/BrandLogos";
 import {
   FileText,
   Printer,
@@ -195,7 +195,11 @@ export default function ProjectReportPage() {
               <div className="report-formal-frame">
                 <div className="report-formal-inner-border">
                   <div style={{ display: "flex", justifyContent: "center", marginBottom: "1.5rem" }}>
-                    <CorporateSealLogo size={90} />
+                    <img
+                      src="/assets/images/logo/abss-nexus-official-logo.png"
+                      alt="ABSS Nexus Technologies Official Logo"
+                      style={{ height: "72px", width: "auto", objectFit: "contain", display: "block" }}
+                    />
                   </div>
                   <h2 style={{ fontSize: "1.8rem", fontWeight: 800, margin: "0 0 0.5rem" }}>
                     CERTIFICATE OF ORIGINALITY
