@@ -38,10 +38,12 @@ if (typeof setInterval !== 'undefined') {
 
 const contactSchema = z.object({
   name: z.string().trim().min(2, 'Name must be at least 2 characters').max(100),
+  company: z.string().trim().max(150).optional(),
   email: z.string().trim().email('Invalid email address').max(150),
   phone: z.string().trim().max(30).optional(),
   service: z.string().trim().max(100),
   budget: z.string().trim().max(100),
+  timeline: z.string().trim().max(100).optional(),
   message: z.string().trim().min(10, 'Message must be at least 10 characters').max(3000),
 });
 
@@ -77,19 +79,24 @@ export async function POST(request: Request) {
       );
     }
 
-    const { name, email, phone, service, budget, message } = result.data;
+    const { name, company, email, phone, service, budget, timeline, message } = result.data;
     const timestamp = new Date().toISOString();
+    const followUpBy = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
 
-    // 3. Log securely in production telemetry
+    // 3. Log securely in production telemetry with initial CRM status
     console.log('[Inquiry Received]', {
+      leadStatus: 'New',
       name,
+      company: company || 'N/A',
       email,
       phone: phone || 'N/A',
       service,
       budget,
+      timeline: timeline || 'Flexible',
       length: message.length,
       clientIp,
       timestamp,
+      followUpBy,
     });
 
     // 4. Dispatch Email via Resend if configured
@@ -116,6 +123,10 @@ export async function POST(request: Request) {
                   <td style="padding: 10px 0; color: #18181b; font-weight: 700;">${name}</td>
                 </tr>
                 <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Business / Company:</td>
+                  <td style="padding: 10px 0; color: #18181b;">${company || 'Not provided'}</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
                   <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Email:</td>
                   <td style="padding: 10px 0; color: #d97706;"><a href="mailto:${email}" style="color: #d97706;">${email}</a></td>
                 </tr>
@@ -131,6 +142,14 @@ export async function POST(request: Request) {
                   <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Estimated Budget:</td>
                   <td style="padding: 10px 0; color: #10B981; font-weight: 700;">${budget}</td>
                 </tr>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Expected Timeline:</td>
+                  <td style="padding: 10px 0; color: #18181b;">${timeline || 'Flexible'}</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #f4f4f5;">
+                  <td style="padding: 10px 0; color: #71717a; font-weight: 600;">Lead Status:</td>
+                  <td style="padding: 10px 0; color: #d97706; font-weight: 700;">New (Follow-up within 24h)</td>
+                </tr>
               </table>
 
               <div style="background: #fafafa; border-left: 4px solid #d97706; padding: 16px; border-radius: 6px; margin: 20px 0;">
@@ -140,6 +159,28 @@ export async function POST(request: Request) {
 
               <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 12px; color: #a1a1aa; text-align: center;">
                 ABSS Nexus Technologies &bull; Jaipur, Rajasthan, India &bull; Direct: +91 76888 99205
+              </div>
+            </div>
+          `,
+        });
+
+        // Customer confirmation email
+        await resend.emails.send({
+          from: senderEmail,
+          to: email,
+          replyTo: recipientEmail,
+          subject: `We received your inquiry — ABSS Nexus Technologies`,
+          html: `
+            <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #E2E8F0; border-radius: 12px; background: #ffffff;">
+              <h2 style="color: #18181b; margin-top: 0;">Thanks for reaching out, ${name}!</h2>
+              <p style="color: #3f3f46; line-height: 1.6;">
+                We have received your project inquiry for <strong>${service}</strong> (${budget}). Our founder Shubham Kumar will review your requirements and respond within 24 hours.
+              </p>
+              <p style="color: #71717a; font-size: 14px;">
+                For urgent inquiries, message us directly on WhatsApp: <strong>+91 76888 99205</strong>.
+              </p>
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #E2E8F0; font-size: 12px; color: #a1a1aa;">
+                ABSS Nexus Technologies &bull; Jaipur, Rajasthan, India &bull; https://abssnexus.in
               </div>
             </div>
           `,
