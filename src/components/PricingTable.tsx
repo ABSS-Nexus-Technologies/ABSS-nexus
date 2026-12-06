@@ -29,12 +29,12 @@ const ONETIME_TIERS: PricingTier[] = [
     timeline: '⏱ 3-5 Days',
     description: 'High-conversion single-page website for launches, local businesses, coaching centers, and personal brands.',
     features: [
-      'Single-Page High-Conversion Layout',
-      'Mobile-First Responsive Design',
-      'Fast Static-First Performance & Clean Code',
-      'Interactive Contact & WhatsApp Routing',
-      'Technical SEO & Social Share Preview',
-      '50% Advance • 30% Milestone • 20% Handover',
+      '1 Custom Responsive Page (Mobile + Desktop)',
+      'Contact Form & WhatsApp Lead Integration',
+      'On-Page SEO Setup & Social Preview Tags',
+      'Up to 2 Structured Revision Rounds',
+      '14 Days Post-Launch Bug-Fix Support',
+      'Domain & Hosting Billed Separately (Client-Owned)',
     ],
     cta: 'Start Landing Page',
     popular: false,
@@ -49,11 +49,11 @@ const ONETIME_TIERS: PricingTier[] = [
     description: 'Multi-page business or corporate website engineered for clinics, SMEs, institutes, and growing firms.',
     features: [
       '5–10 Custom Responsive Pages',
-      'Figma UI Prototype & Clean Design System',
-      'Structured Schema Markup & Dynamic Sitemap',
-      'Inquiry Capture with WhatsApp / Email Routing',
-      'Full Repository & 100% Code Ownership',
-      '14–30 Days Post-Launch Support',
+      'Contact Form, WhatsApp & Email Lead Routing',
+      'Technical SEO, Schema Markup & Sitemap',
+      'Up to 3 Structured Revision Rounds',
+      '30 Days Post-Launch Support & Code Handover',
+      'Domain & Hosting Billed Separately (Client-Owned)',
     ],
     cta: 'Start Business Website',
     popular: true,
@@ -67,12 +67,12 @@ const ONETIME_TIERS: PricingTier[] = [
     timeline: '⏱ 2-5 Weeks',
     description: 'Custom portals, CRM/ERP workflows, E-commerce (₹39,999+), email automation (₹12,999+), and API integrations.',
     features: [
-      'Tailored Relational Database & REST APIs',
-      'Role-Based Authentication & Admin Panels',
-      'WhatsApp, Email & Payment Gateway Workflows',
-      'Automated Invoice / Document Generation',
-      'Zero Software Lock-In Architecture',
-      'Milestone-Based Delivery & Handover',
+      'Custom Multi-Screen App / Admin Dashboard',
+      'Role-Based Auth, APIs & Payment Gateways',
+      'WhatsApp, Email & Database Workflow Automation',
+      'Milestone-Based Revisions & Written SOW',
+      '30 Days Post-Launch Support + 100% Code Ownership',
+      'Domain, Cloud & 3rd-Party APIs Billed Separately',
     ],
     cta: 'Discuss Custom Scope',
     popular: false,
@@ -419,13 +419,13 @@ export default function PricingTable() {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-          <div style={{ fontSize: '1.8rem' }}>🇮🇳</div>
+          <div style={{ fontSize: '1.8rem' }}>📋</div>
           <div>
             <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-main)' }}>
-              Domestic Indian Clients
+              Milestone Payment Terms (India)
             </div>
             <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-              GST compliant e-invoices with full 18% Input Tax Credit. UPI, NEFT, IMPS &amp; Net Banking.
+              50% Advance &bull; 30% Staging Approval &bull; 20% Final Handover. UPI, NEFT &amp; IMPS accepted. Domain &amp; hosting billed separately.
             </div>
           </div>
         </div>
