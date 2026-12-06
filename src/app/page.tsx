@@ -10,7 +10,14 @@ import HeroBackdrop from '@/src/components/HeroBackdrop';
 import MetaHeroShowcase from '@/src/components/MetaHeroShowcase';
 
 export default function HomePage() {
-  const featuredServices = servicesData.slice(0, 6);
+  const primarySlugs = [
+    'website-development',
+    'software-development',
+    'ecommerce-development',
+    'ui-ux-design',
+    'digital-marketing-seo',
+  ];
+  const featuredServices = servicesData.filter((s) => primarySlugs.includes(s.slug));
 
   return (
     <main>
@@ -301,11 +308,10 @@ export default function HomePage() {
       <section className="bento-section" id="services">
         <div className="bento-container">
           <div className="bento-section-header">
-            <span className="bento-section-eyebrow">Layered Digital Capabilities</span>
-            <h2 className="bento-section-title">Engineering Solutions Across 16 Disciplines</h2>
+            <span className="bento-section-eyebrow">Core Client Services</span>
+            <h2 className="bento-section-title">5 Primary Services for Growing Businesses</h2>
             <p className="bento-section-subtitle">
-              Explore our complete catalog of high-speed web platforms, enterprise dashboards,
-              cloud engineering, and modern UI/UX design systems.
+              Focused delivery across Websites, Custom Software, E-Commerce, UI/UX Design, and Digital Growth — backed by clear timelines and transparent pricing.
             </p>
           </div>
 
@@ -340,7 +346,7 @@ export default function HomePage() {
 
           <div style={{ textAlign: 'center', marginTop: '40px' }}>
             <Link className="bento-btn-primary" href="/services">
-              View All 16 Services &amp; Packages &rarr;
+              Explore All Services &amp; Details &rarr;
             </Link>
           </div>
         </div>
