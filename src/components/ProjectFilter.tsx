@@ -11,6 +11,20 @@ interface ProjectFilterProps {
   showSearch?: boolean;
 }
 
+type ProjectClassification = 'all' | 'live' | 'internal' | 'demo';
+
+function getProjectClassification(project: ProjectItem): 'live' | 'internal' | 'demo' {
+  if (project.liveUrl) return 'live';
+  if (
+    project.id.includes('analytics') ||
+    project.id.includes('internal') ||
+    project.urlPreview.startsWith('abssnexus.in/')
+  ) {
+    return 'internal';
+  }
+  return 'demo';
+}
+
 export default function ProjectFilter({
   projects,
   maxItems,
@@ -19,6 +33,7 @@ export default function ProjectFilter({
 }: ProjectFilterProps) {
   // Option 1 Mode: 'featured' (Top 8 Flagships) by default, or 'all' (All 33)
   const [viewMode, setViewMode] = useState<'featured' | 'all'>('featured');
+  const [typeFilter, setTypeFilter] = useState<ProjectClassification>('all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [serviceFilter, setServiceFilter] = useState<string>(initialService || 'all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -38,13 +53,18 @@ export default function ProjectFilter({
     }));
   }, [projects]);
 
-  // Is user actively searching or filtering by a category/service?
+  // Is user actively searching or filtering by a category/service/type?
   const isCustomFiltered =
-    categoryFilter !== 'all' || serviceFilter !== 'all' || searchQuery.trim().length > 0;
+    typeFilter !== 'all' || categoryFilter !== 'all' || serviceFilter !== 'all' || searchQuery.trim().length > 0;
 
   // Filter projects dynamically
   const filteredProjects = useMemo(() => {
     return projects.filter((project) => {
+      // 0. Project Classification Filter (Live / Internal / Demo)
+      if (typeFilter !== 'all' && getProjectClassification(project) !== typeFilter) {
+        return false;
+      }
+
       // 1. Service Filter
       if (serviceFilter !== 'all' && project.serviceSlug !== serviceFilter) {
         return false;
@@ -81,7 +101,7 @@ export default function ProjectFilter({
 
       return true;
     });
-  }, [projects, categoryFilter, serviceFilter, searchQuery, isCustomFiltered, viewMode]);
+  }, [projects, typeFilter, categoryFilter, serviceFilter, searchQuery, isCustomFiltered, viewMode]);
 
   const displayedProjects = maxItems ? filteredProjects.slice(0, maxItems) : filteredProjects;
 
@@ -96,6 +116,7 @@ export default function ProjectFilter({
               className={`portfolio-mode-btn ${viewMode === 'featured' && !isCustomFiltered ? 'active' : ''}`}
               onClick={() => {
                 setViewMode('featured');
+                setTypeFilter('all');
                 setCategoryFilter('all');
                 setServiceFilter('all');
                 setSearchQuery('');
@@ -112,8 +133,31 @@ export default function ProjectFilter({
               role="tab"
               aria-selected={viewMode === 'all' || isCustomFiltered}
             >
-              <span>Browse All 33 Projects (16 Services)</span>
+              <span>Browse Full Archive (33)</span>
             </button>
+          </div>
+
+          {/* 3-Category Classification Filter: Live/Client, Internal, Demo/Concept */}
+          <div style={{ display: 'flex', justifyContent: 'center', gap: '8px', flexWrap: 'wrap', marginTop: '14px' }} role="group" aria-label="Filter by project classification">
+            {[
+              { id: 'all', label: 'All Project Types' },
+              { id: 'live', label: '● Live & Client Projects' },
+              { id: 'internal', label: '◆ ABSS Internal Products' },
+              { id: 'demo', label: '◇ Demo & Concept Blueprints' },
+            ].map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => {
+                  setTypeFilter(t.id as ProjectClassification);
+                  if (t.id !== 'all') setViewMode('all');
+                }}
+                className={`filter-btn ${typeFilter === t.id ? 'active' : ''}`}
+                style={{ fontSize: '0.8rem', padding: '6px 14px' }}
+              >
+                {t.label}
+              </button>
+            ))}
           </div>
         </div>
       )}
