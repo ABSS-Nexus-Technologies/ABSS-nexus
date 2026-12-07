@@ -38,7 +38,7 @@ interface SlideMeta {
 
 const SLIDES: SlideMeta[] = [
   { num: 1, shortLabel: 'Cover', eyebrow: 'Academic Project Presentation • 2025 – 2026', title: 'ABSS Nexus Technologies', kicker: 'Full-Stack Web Platform, Live Clinical Portal & Modular Business Ecosystem' },
-  { num: 2, shortLabel: 'Problem & Solution', eyebrow: 'Chapter 01 • Context', title: 'Problem Statement vs. ABSS Nexus Solution' },
+  { num: 2, shortLabel: 'Problem & Solution', eyebrow: 'Chapter 01 • Context', title: 'Why We Built ABSS Nexus (Problems & Solutions)' },
   { num: 3, shortLabel: 'Objectives', eyebrow: 'Chapter 02 • Scope', title: 'Core Engineering Objectives & Deliverables' },
   { num: 4, shortLabel: 'Ecosystem', eyebrow: 'Chapter 03 • Architecture', title: 'ABSS Nexus 3-Pillar Ecosystem Overview' },
   { num: 5, shortLabel: 'Tech Stack', eyebrow: 'Chapter 04 • Engineering', title: 'Technology Stack & Production Tooling' },
@@ -197,7 +197,7 @@ export default function PresentationPage() {
               <span>All Slides (G)</span>
             </button>
             <a
-              href="/ABSS_NEXUS_COLLEGE_PPT.pptx?v=2"
+              href="/ABSS_NEXUS_COLLEGE_PPT.pptx?v=3"
               download="ABSS_Nexus_College_Presentation_2026.pptx"
               className="bento-btn-primary"
               style={{ padding: '8px 15px', fontSize: '0.84rem', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -566,50 +566,55 @@ export default function PresentationPage() {
               </div>
             )}
 
-            {/* SLIDE 2: PROBLEM VS SOLUTION MATRIX */}
+            {/* SLIDE 2: PROBLEM VS SOLUTION MATRIX (USER-FRIENDLY) */}
             {current === 1 && (
-              <div style={{ padding: '28px 36px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '22px' }}>
-                <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '16px', padding: '24px' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-                    <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: '#fee2e2', color: '#dc2626', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                      <AlertTriangle size={18} />
-                    </div>
-                    <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 800, color: '#991b1b' }}>Market &amp; Academic Gaps</h3>
-                  </div>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                    {[
-                      { title: 'High Agency Retainers', desc: 'SMEs and coaching institutes face steep upfront fees for basic web presence.' },
-                      { title: 'Manual Spreadsheets & Paperwork', desc: 'Clinics and small offices rely on fragmented WhatsApp chats and paper registers.' },
-                      { title: 'Slow Bloated Templates', desc: 'Legacy sites suffer from weak mobile UX, opaque pricing, and broken lead capture.' },
-                      { title: 'Theory-Practice Skill Gap', desc: 'Students rarely ship real Next.js, TypeScript, Git, and live subdomain deployments.' },
-                    ].map((item) => (
-                      <div key={item.title} style={{ background: '#ffffff', border: '1px solid #fecaca', borderRadius: '10px', padding: '12px 14px' }}>
-                        <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.94rem' }}>{item.title}</div>
-                        <div style={{ color: '#52525b', fontSize: '0.86rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
-                      </div>
-                    ))}
-                  </div>
+              <div style={{ padding: '22px 36px 28px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: '12px', padding: '11px 16px', fontSize: '0.9rem', color: '#78350f', fontWeight: 600 }}>
+                  In simple words: Local businesses, clinics, and students need reliable digital tools without confusing tech jargon or heavy fees.
                 </div>
-
-                <div style={{ background: '#ecfdf5', border: '1px solid #a7f3d0', borderRadius: '16px', padding: '24px' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-                    <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: '#d1fae5', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                      <CheckCircle2 size={18} />
-                    </div>
-                    <h3 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 800, color: '#065f46' }}>ABSS Nexus Engineering Solution</h3>
-                  </div>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                    {[
-                      { title: 'Static-First Edge Speed', desc: 'Pre-rendered Next.js 16 export (86+ routes) delivering instant loads without server bloat.' },
-                      { title: 'Live Role-Based Clinical Portal', desc: 'Working Hospital Management System live at hospital.abssnexus.in (Admin, Patient, Pharmacy).' },
-                      { title: 'Transparent Commercial Engine', desc: 'Clear ₹7,999+ starter packages, interactive cost estimator, and 50/30/20 milestone billing.' },
-                      { title: 'IntenNexus Practical Hub', desc: 'Live learning portal (intennexus.com) bridging student training with real production builds.' },
-                    ].map((item) => (
-                      <div key={item.title} style={{ background: '#ffffff', border: '1px solid #a7f3d0', borderRadius: '10px', padding: '12px 14px' }}>
-                        <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.94rem' }}>{item.title}</div>
-                        <div style={{ color: '#52525b', fontSize: '0.86rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '20px' }}>
+                  <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '16px', padding: '20px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
+                      <div style={{ width: '34px', height: '34px', borderRadius: '10px', background: '#fee2e2', color: '#dc2626', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <AlertTriangle size={18} />
                       </div>
-                    ))}
+                      <h3 style={{ margin: 0, fontSize: '1.08rem', fontWeight: 800, color: '#991b1b' }}>Everyday Challenges People Face</h3>
+                    </div>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                      {[
+                        { title: '1. Expensive Agencies', desc: 'Small shops and coaching centers are quoted huge fees just for a simple website.' },
+                        { title: '2. Manual Paperwork & Registers', desc: 'Clinics still manage patient appointments, records, and bills on paper or messy sheets.' },
+                        { title: '3. Slow & Confusing Websites', desc: 'Many old sites load slowly on phones, hide pricing, and make contacting hard.' },
+                        { title: '4. No Real Project Practice', desc: 'College students learn theory in class, but rarely get to build and launch live websites.' },
+                      ].map((item) => (
+                        <div key={item.title} style={{ background: '#ffffff', border: '1px solid #fecaca', borderRadius: '10px', padding: '11px 14px' }}>
+                          <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.92rem' }}>{item.title}</div>
+                          <div style={{ color: '#52525b', fontSize: '0.84rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div style={{ background: '#ecfdf5', border: '1px solid #a7f3d0', borderRadius: '16px', padding: '20px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
+                      <div style={{ width: '34px', height: '34px', borderRadius: '10px', background: '#d1fae5', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <CheckCircle2 size={18} />
+                      </div>
+                      <h3 style={{ margin: 0, fontSize: '1.08rem', fontWeight: 800, color: '#065f46' }}>How ABSS Nexus Makes It Easy</h3>
+                    </div>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                      {[
+                        { title: '1. Fast, Mobile-First Websites', desc: 'Clean Next.js websites that open quickly on every phone and laptop without bloat.' },
+                        { title: '2. Ready-to-Use Hospital Portal', desc: 'A live Hospital System (hospital.abssnexus.in) for doctors, staff, pharmacy, and patients.' },
+                        { title: '3. Clear & Honest Pricing', desc: 'Simple starter plans from ₹7,999 with an instant Cost Calculator and easy step payments.' },
+                        { title: '4. Learn by Building (IntenNexus)', desc: 'Our intennexus.com hub helps students practice coding on real live projects.' },
+                      ].map((item) => (
+                        <div key={item.title} style={{ background: '#ffffff', border: '1px solid #a7f3d0', borderRadius: '10px', padding: '11px 14px' }}>
+                          <div style={{ fontWeight: 700, color: '#18181b', fontSize: '0.92rem' }}>{item.title}</div>
+                          <div style={{ color: '#52525b', fontSize: '0.84rem', marginTop: '2px', lineHeight: 1.45 }}>{item.desc}</div>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
